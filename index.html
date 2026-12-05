@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>London Classical Concerts</title>
+<title>London Classical and Carols</title>
 <style>
 :root{--bg:#faf9f5;--panel:#fff;--fg:#1f1e1d;--muted:#6b6a66;--line:#e6e3da;--ok:#2f7d4f}
 @media (prefers-color-scheme:dark){:root{--bg:#1f1e1d;--panel:#2a2927;--fg:#f0eee6;--muted:#a8a59c;--line:#3d3b37;--ok:#5fbf86}}
@@ -11,6 +11,14 @@
 body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
 .wrap{max-width:1000px;margin:0 auto;padding:24px 16px 48px;display:flex;flex-direction:column;gap:20px}
 h1{font:400 30px/1.2 Georgia,"Times New Roman",serif;margin:0}
+.xmas{position:relative;overflow:hidden;border-radius:12px;padding:22px 20px 18px;background:radial-gradient(circle at 12% 30%,rgba(255,255,255,.35) 0 1.5px,transparent 2px) 0 0/90px 70px,radial-gradient(circle at 60% 70%,rgba(255,255,255,.25) 0 1.2px,transparent 1.7px) 0 0/130px 90px,linear-gradient(135deg,#1f4d36 0%,#163a29 100%);color:#fbf7ee}
+.xmas h1{color:#fbf7ee;position:relative;z-index:1;padding-right:120px}
+.xmas .lede{padding-right:60px}
+.xmas .lede{color:#d9e6dc;position:relative;z-index:1}.xmas .lede b{color:#fff}
+.xmas .holly{position:absolute;pointer-events:none}
+.xmas .holly.r{right:-6px;top:-14px;width:190px}
+.garland{height:6px;border-radius:3px;margin-top:14px;position:relative;z-index:1;background:repeating-linear-gradient(90deg,#c8102e 0 14px,#f3e9d2 14px 18px,#2e7d4f 18px 32px,#f3e9d2 32px 36px)}
+@media (max-width:520px){.xmas .holly.r{width:120px;right:-16px;top:-16px}.xmas h1{font-size:26px;padding-right:70px}.xmas .lede{padding-right:0}}
 .lede{color:var(--muted);margin:6px 0 0}.lede b{color:var(--fg);font-weight:600}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;min-width:0}
@@ -35,9 +43,11 @@ tr.today td{background:color-mix(in srgb,var(--ok) 9%,transparent)}
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <h1>London Classical Concerts</h1>
+  <header class="xmas">
+    <div class="holly r"><svg viewBox="0 0 150 110" aria-hidden="true"><g transform="translate(40 30) rotate(-20)"><path d="M0 0c6-6 10-3 13-10 2 6 9 6 11 1-1 6 4 10 10 9-6 3-4 9 1 12-7 1-9 6-8 12-4-5-10-4-13 1-1-6-8-8-12-4 1-7-4-10-10-10 5-3 4-8 8-11z" fill="#2e7d4f" stroke="#1b5e3a" stroke-width="1.2"/></g><g transform="translate(78 22) rotate(35)"><path d="M0 0c6-6 10-3 13-10 2 6 9 6 11 1-1 6 4 10 10 9-6 3-4 9 1 12-7 1-9 6-8 12-4-5-10-4-13 1-1-6-8-8-12-4 1-7-4-10-10-10 5-3 4-8 8-11z" fill="#3a8f5c" stroke="#1b5e3a" stroke-width="1.2"/></g><g transform="translate(70 58) rotate(100)"><path d="M0 0c6-6 10-3 13-10 2 6 9 6 11 1-1 6 4 10 10 9-6 3-4 9 1 12-7 1-9 6-8 12-4-5-10-4-13 1-1-6-8-8-12-4 1-7-4-10-10-10 5-3 4-8 8-11z" fill="#2e7d4f" stroke="#1b5e3a" stroke-width="1.2"/></g><circle cx="74" cy="45" r="7" fill="#c8102e"/><circle cx="85" cy="50" r="6.5" fill="#d42a3f"/><circle cx="72" cy="57" r="6" fill="#b30d27"/><circle cx="72" cy="42" r="2" fill="#fff" opacity=".6"/><circle cx="83" cy="47.5" r="1.8" fill="#fff" opacity=".6"/></svg></div>
+    <h1>London Classical and Carols</h1>
     <p class="lede">There are <b id="l7">—</b> concerts in the next 7 days and <b id="lop">—</b> opera productions running now, across orchestral, chamber, choral and opera listings for the next three months.</p>
+    <div class="garland" aria-hidden="true"></div>
   </header>
   <section class="tiles">
     <div class="card"><h3>Next 7 days</h3><div class="big" id="t7">—</div><div class="sub">concerts (excl. opera runs)</div></div>
