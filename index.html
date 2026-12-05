@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>London Classical Concerts</title>
+<style>
+:root{--bg:#faf9f5;--panel:#fff;--fg:#1f1e1d;--muted:#6b6a66;--line:#e6e3da;--ok:#2f7d4f}
+@media (prefers-color-scheme:dark){:root{--bg:#1f1e1d;--panel:#2a2927;--fg:#f0eee6;--muted:#a8a59c;--line:#3d3b37;--ok:#5fbf86}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:24px 16px 48px;display:flex;flex-direction:column;gap:20px}
+h1{font:400 30px/1.2 Georgia,"Times New Roman",serif;margin:0}
+.lede{color:var(--muted);margin:6px 0 0}.lede b{color:var(--fg);font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;min-width:0}
+.card h3{margin:0 0 4px;font-size:13px;color:var(--muted);font-weight:500}
+.big{font:400 30px Georgia,serif;font-variant-numeric:tabular-nums}
+.sub{font-size:13px;color:var(--muted)}
+h2{font-size:18px;font-weight:600;margin:0 0 10px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+select{flex:1 1 140px;min-width:0;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg);font:inherit}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:13px;color:var(--muted);font-weight:500;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.d{white-space:nowrap;font-variant-numeric:tabular-nums}
+.t{font-weight:600}.t a{color:inherit}
+.p,.n{font-size:13px;color:var(--muted);margin-top:2px}
+.pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+tr.today td{background:color-mix(in srgb,var(--ok) 9%,transparent)}
+.note{font-size:13px;color:var(--muted);margin:10px 0 0}
+@media (max-width:620px){.cat{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>London Classical Concerts</h1>
+    <p class="lede">There are <b id="l7">—</b> concerts in the next 7 days and <b id="lop">—</b> opera productions running now, across orchestral, chamber, choral and opera listings for the next three months.</p>
+  </header>
+  <section class="tiles">
+    <div class="card"><h3>Next 7 days</h3><div class="big" id="t7">—</div><div class="sub">concerts (excl. opera runs)</div></div>
+    <div class="card"><h3>Tonight</h3><div class="big" id="tt">—</div><div class="sub">concerts today</div></div>
+    <div class="card"><h3>Upcoming</h3><div class="big" id="tu">—</div><div class="sub">concerts listed</div></div>
+    <div class="card"><h3>Opera on now</h3><div class="big" id="to">—</div><div class="sub">productions in their run</div></div>
+  </section>
+  <section class="card">
+    <h2>Listings</h2>
+    <div class="filters">
+      <select id="fw" aria-label="When"><option value="7">Next 7 days</option><option value="30">Next 30 days</option><option value="all" selected>Everything upcoming</option></select>
+      <select id="fc" aria-label="Type"><option value="">All types</option><option>Orchestral</option><option>Chamber &amp; recitals</option><option>Choral &amp; carols</option><option>Opera</option></select>
+      <select id="fv" aria-label="Venue"><option value="">All venues</option></select>
+    </div>
+    <div class="tw"><table>
+      <thead><tr><th>Date</th><th>Time</th><th>Concert</th><th>Venue</th><th class="cat">Type</th></tr></thead>
+      <tbody id="list"><tr><td colspan="5" class="n">Loading listings…</td></tr></tbody>
+    </table></div>
+    <p class="note">Each concert links to its own page on the venue's or promoter's site. Listings are refreshed weekly<span id="upd"></span>. Always confirm times and availability with the venue before you go.</p>
+  </section>
+</div>
+<script>
+const today = new Date().toLocaleDateString('en-CA',{timeZone:'Europe/London'});
+const addDays=(iso,n)=>{const d=new Date(iso+'T00:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
+const P=s=>new Date(s+'T00:00:00Z');
+const fDay=s=>P(s).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'});
+const fShort=s=>P(s).toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
+const $=id=>document.getElementById(id);
+let data=[];
+function draw(){
+  const w=$('fw').value,c=$('fc').value,v=$('fv').value;
+  const end=w==='all'?'9999-12-31':addDays(today,+w-1);
+  const rows=data.filter(r=>{const last=r.end_date||r.date;return last>=today&&r.date<=end&&(!c||r.category===c)&&(!v||r.venue===v)})
+    .sort((a,b)=>{const ad=a.kind==='run'&&a.date<today?today:a.date,bd=b.kind==='run'&&b.date<today?today:b.date;return ad<bd?-1:ad>bd?1:(a.time||'').localeCompare(b.time||'')});
+  const tb=$('list');tb.replaceChildren();
+  if(!rows.length){tb.innerHTML='<tr><td colspan="5" class="n">Nothing matches these filters.</td></tr>';return}
+  for(const r of rows){
+    const tr=document.createElement('tr');if(r.kind==='concert'&&r.date===today)tr.className='today';
+    const cell=(cls,txt)=>{const td=document.createElement('td');if(cls)td.className=cls;if(txt!=null)td.textContent=txt;tr.append(td);return td};
+    cell('d',r.kind==='run'?fShort(r.date)+' – '+fShort(r.end_date):fDay(r.date));
+    cell('d',r.time||'TBC');
+    const t=cell('');const ti=document.createElement('div');ti.className='t';
+    if(/^https?:\/\//.test(r.url||'')){const a=document.createElement('a');a.href=r.url;a.target='_blank';a.rel='noopener';a.textContent=r.title;ti.append(a)}else ti.textContent=r.title;
+    t.append(ti);
+    for(const [k,cls] of [['performers','p'],['programme','p'],['note','n']]) if(r[k]){const d=document.createElement('div');d.className=cls;d.textContent=r[k];t.append(d)}
+    cell('',r.venue);
+    const ct=cell('cat');const p=document.createElement('span');p.className='pill';p.textContent=r.category;ct.append(p);
+    tb.append(tr);
+  }
+}
+fetch('concerts.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+  data=d;
+  const n7=d.filter(r=>r.kind==='concert'&&r.date>=today&&r.date<=addDays(today,6)).length;
+  const op=d.filter(r=>r.kind==='run'&&r.category==='Opera'&&r.date<=today&&r.end_date>=today).length;
+  $('l7').textContent=$('t7').textContent=n7;$('lop').textContent=$('to').textContent=op;
+  $('tt').textContent=d.filter(r=>r.kind==='concert'&&r.date===today).length;
+  $('tu').textContent=d.filter(r=>r.kind==='concert'&&r.date>=today).length;
+  [...new Set(d.map(r=>r.venue))].sort().forEach(v=>$('fv').append(new Option(v,v)));
+  draw();
+}).catch(()=>{$('list').innerHTML='<tr><td colspan="5" class="n">Could not load the listings.</td></tr>'});
+['fw','fc','fv'].forEach(id=>$(id).addEventListener('change',draw));
+</script>
+</body>
+</html>
