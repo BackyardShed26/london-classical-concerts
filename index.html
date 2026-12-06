@@ -85,6 +85,7 @@ tr.today td{background:color-mix(in srgb,var(--ok) 9%,transparent)}
       <select id="fw" aria-label="When"><option value="7">Next 7 days</option><option value="30">Next 30 days</option><option value="all" selected>Everything upcoming</option></select>
       <select id="fc" aria-label="Type"><option value="">All types</option><option>Orchestral</option><option>Chamber &amp; recitals</option><option>Choral &amp; carols</option><option>Opera</option></select>
       <select id="fv" aria-label="Venue"><option value="">All venues</option></select>
+      <select id="fg" aria-label="Group"><option value="">All groups</option></select>
     </div>
     <div class="tw"><table>
       <thead><tr><th>Date</th><th>Time</th><th>Concert</th><th>Venue</th><th class="cat">Type</th></tr></thead>
@@ -99,12 +100,51 @@ const addDays=(iso,n)=>{const d=new Date(iso+'T00:00:00Z');d.setUTCDate(d.getUTC
 const P=s=>new Date(s+'T00:00:00Z');
 const fDay=s=>P(s).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'});
 const fShort=s=>P(s).toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
+const GROUPS=[
+ ["London",[
+  ["Academy of St Martin in the Fields",/academy of st\.? martin|\bASMF\b/i],
+  ["Arcangelo",/arcangelo/i],
+  ["Aurora Orchestra",/aurora orchestra/i],
+  ["BBC Singers",/bbc singers/i],
+  ["BBC Symphony Orchestra",/bbc symphony/i],
+  ["Chineke! Orchestra",/chineke/i],
+  ["English Chamber Orchestra",/english chamber orchestra/i],
+  ["English National Opera",/english national opera|\bENO\b/i,r=>r.venue==="London Coliseum"],
+  ["English Touring Opera",/english touring opera/i],
+  ["Gabrieli",/gabrieli/i],
+  ["London Mozart Players",/london mozart players/i],
+  ["London Philharmonic Orchestra",/london philharmonic orchestra|\bLPO\b/i],
+  ["London Sinfonietta",/london sinfonietta/i],
+  ["London Symphony Orchestra",/london symphony orchestra|\bLSO\b/i],
+  ["Monteverdi Choir & Orchestras",/monteverdi choir|english baroque soloists|orchestre r[ée]volutionnaire/i],
+  ["Orchestra of the Age of Enlightenment",/age of enlightenment|\bOAE\b/i],
+  ["Philharmonia Orchestra",/(^|[^l] )philharmonia orchestra|^philharmonia\b/i],
+  ["Polyphony",/(^|; )polyphony\b/i],
+  ["The Royal Opera",/the royal opera|royal opera chorus/i,r=>r.venue==="Royal Opera House"],
+  ["Royal Philharmonic Orchestra",/royal philharmonic orchestra|\bRPO\b/i],
+  ["Sinfonia of London",/sinfonia of london/i],
+  ["The English Concert",/english concert/i],
+  ["The Mozartists",/mozartists/i],
+  ["The Sixteen",/the sixteen/i],
+  ["VOCES8",/voces ?8/i]]],
+ ["Oxford",[
+  ["The Tallis Scholars",/tallis scholars/i],
+  ["Oxford Philharmonic Orchestra",/oxford philharmonic/i],
+  ["Choir of New College, Oxford",/new college/i],
+  ["Choir of Christ Church Cathedral, Oxford",/christ church cathedral/i]]],
+ ["Cambridge",[
+  ["Academy of Ancient Music",/academy of ancient music|\bAAM\b/i],
+  ["Britten Sinfonia",/britten sinfonia/i],
+  ["Choir of King's College, Cambridge",/king'?s college/i],
+  ["Choir of St John's College, Cambridge",/st john'?s college/i]]]];
+const inGroup=(r,g)=>{const [,re,extra]=g;return re.test(r.performers||'')||re.test(r.title||'')||(extra?extra(r):false)};
+const GMAP={};GROUPS.forEach(([,list])=>list.forEach(g=>GMAP[g[0]]=g));
 const $=id=>document.getElementById(id);
 let data=[];
 function draw(){
-  const w=$('fw').value,c=$('fc').value,v=$('fv').value;
+  const w=$('fw').value,c=$('fc').value,v=$('fv').value,g=$('fg').value;
   const end=w==='all'?'9999-12-31':addDays(today,+w-1);
-  const rows=data.filter(r=>{const last=r.end_date||r.date;return last>=today&&r.date<=end&&(!c||r.category===c)&&(!v||r.venue===v)})
+  const rows=data.filter(r=>{const last=r.end_date||r.date;return last>=today&&r.date<=end&&(!c||r.category===c)&&(!v||r.venue===v)&&(!g||inGroup(r,GMAP[g]))})
     .sort((a,b)=>{const ad=a.kind==='run'&&a.date<today?today:a.date,bd=b.kind==='run'&&b.date<today?today:b.date;return ad<bd?-1:ad>bd?1:(a.time||'').localeCompare(b.time||'')});
   const tb=$('list');tb.replaceChildren();
   if(!rows.length){tb.innerHTML='<tr><td colspan="5" class="n">Nothing matches these filters.</td></tr>';return}
@@ -130,9 +170,13 @@ fetch('concerts.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   $('tt').textContent=d.filter(r=>r.kind==='concert'&&r.date===today).length;
   $('tu').textContent=d.filter(r=>r.kind==='concert'&&r.date>=today).length;
   [...new Set(d.map(r=>r.venue))].sort().forEach(v=>$('fv').append(new Option(v,v)));
+  const up=d.filter(r=>(r.end_date||r.date)>=today);
+  GROUPS.forEach(([region,list])=>{const og=document.createElement('optgroup');og.label=region;
+    list.forEach(g=>{const n=up.filter(r=>inGroup(r,g)).length;const o=new Option(g[0]+(n?` (${n})`:' – none listed'),g[0]);if(!n)o.disabled=true;og.append(o);});
+    $('fg').append(og);});
   draw();
 }).catch(()=>{$('list').innerHTML='<tr><td colspan="5" class="n">Could not load the listings.</td></tr>'});
-['fw','fc','fv'].forEach(id=>$(id).addEventListener('change',draw));
+['fw','fc','fv','fg'].forEach(id=>$(id).addEventListener('change',draw));
 </script>
 </body>
 </html>
