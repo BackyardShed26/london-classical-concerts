@@ -14,62 +14,6 @@
   "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
  },
  {
-  "id": "2026-12-07-st-lunchtime-recital-rcm-at-st-james-s",
-  "date": "2026-12-07",
-  "end_date": null,
-  "kind": "concert",
-  "time": "13:10",
-  "venue": "St James's Piccadilly",
-  "category": "Chamber & recitals",
-  "title": "Lunchtime recital: Roselle String Quartet",
-  "performers": "Roselle String Quartet",
-  "programme": "Haydn: Quartet Op 64 No 5 'The Lark'; Mendelssohn: Quartet Op 44 No 2",
-  "note": "Free; with Royal College of Music",
-  "url": "https://www.sjp.org.uk/whats-on/roselle-string-quartet-2/"
- },
- {
-  "id": "2026-12-07-royal-christmas-with-the-royal-choral-so",
-  "date": "2026-12-07",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Royal Albert Hall",
-  "category": "Choral & carols",
-  "title": "Christmas with the Royal Choral Society",
-  "performers": "Royal Choral Society; Royal Philharmonic Orchestra; British Imperial Military Band; Richard Cooke; Alexander Armstrong (presenter)",
-  "programme": "Carols old and new, sing-alongs",
-  "note": "Also 2.30pm",
-  "url": "https://www.royalchoralsociety.co.uk/concertdetail.htm?event=681"
- },
- {
-  "id": "2026-12-07-st-christmas-with-st-martin-s-voices",
-  "date": "2026-12-07",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "St Martin-in-the-Fields",
-  "category": "Choral & carols",
-  "title": "Christmas with St Martin's Voices",
-  "performers": "St Martin's Voices",
-  "programme": "Carols",
-  "note": "",
-  "url": "https://www.stmartinsvoices.com/event-details-registration/christmas-with-st-martins-voices-3"
- },
- {
-  "id": "2026-12-07-wigmore-nevermind",
-  "date": "2026-12-07",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Wigmore Hall",
-  "category": "Chamber & recitals",
-  "title": "Nevermind",
-  "performers": "Nevermind (baroque ensemble)",
-  "programme": "",
-  "note": "",
-  "url": "https://www.wigmore-hall.org.uk/whats-on/202612071930"
- },
- {
   "id": "2026-12-08-london-immaculate-conception-solemn-mass",
   "date": "2026-12-08",
   "end_date": null,
@@ -560,6 +504,20 @@
   "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar"
  },
  {
+  "id": "2026-12-14-st-a-renaissance-christmas",
+  "date": "2026-12-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "St Martin-in-the-Fields",
+  "category": "Choral & carols",
+  "title": "A Renaissance Christmas",
+  "performers": "St Martin's Voices; Andrew Earis (conductor)",
+  "programme": "Renaissance choral music by Byrd, Tallis, Victoria and Lassus, from Advent to Christmas",
+  "note": "About 60 minutes, no interval",
+  "url": "https://www.stmartinsvoices.com/event-details-registration/a-renaissance-christmas"
+ },
+ {
   "id": "2026-12-14-st-lunchtime-recital-follia-4",
   "date": "2026-12-14",
   "end_date": null,
@@ -572,6 +530,20 @@
   "programme": "Recorder quartet: Leonarda, Parsons, Dowland, Inglis, Wishart",
   "note": "Free; with Royal Academy of Music",
   "url": "https://www.sjp.org.uk/whats-on/follia-4/"
+ },
+ {
+  "id": "2026-12-14-blackheath-lunchtime-recital-sara-trick",
+  "date": "2026-12-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:10",
+  "venue": "Blackheath Halls",
+  "category": "Chamber & recitals",
+  "title": "Lunchtime Recital: Sara Trickey & Daniel Tong",
+  "performers": "Sara Trickey (violin); Daniel Tong (piano)",
+  "programme": "Beethoven: Violin Sonatas No. 4 in A minor, Op. 23 and No. 5 in F, Op. 24 'Spring'",
+  "note": "Hearn Recital Room; £10",
+  "url": "https://www.blackheathhalls.com/whats-on/lunchtime-recital-sara-trickey-daniel-tong-3/"
  },
  {
   "id": "2026-12-14-temple-christmas-carol-service",
@@ -600,6 +572,20 @@
   "programme": "Seasonal music, carols and readings",
   "note": "",
   "url": "https://excathedra.co.uk/event/2627-christmas-london/"
+ },
+ {
+  "id": "2026-12-14-blackheath-matthew-rose-friends-richard",
+  "date": "2026-12-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:00",
+  "venue": "Blackheath Halls",
+  "category": "Chamber & recitals",
+  "title": "Matthew Rose & Friends: Richard Stoker",
+  "performers": "Matthew Rose (bass); Emma Johnson (clarinet); Iain Burnside (piano); Waldstein Trio; alumni of the Tosti International Singing Academy",
+  "programme": "Music by Richard Stoker (string quartet, Shakespeare songs, piano sonata movement, clarinet sonatina) plus Purcell arr. Britten, Lennox Berkeley and Britten",
+  "note": "Hearn Recital Room; guest talk by Lord Michael Berkeley",
+  "url": "https://www.blackheathhalls.com/whats-on/matthew-rose-friends/"
  },
  {
   "id": "2026-12-14-barbican-trees-live-in-concert",
@@ -1243,7 +1229,7 @@
   "performers": "St Bride's Choir; Onyx Brass",
   "programme": "Carol service",
   "note": "Repeat of the noon service; free",
-  "url": "https://www.stbrides.com/events/fleet-street-carols/"
+  "url": "https://www.stbrides.com/events/fleet-street-carols-2/"
  },
  {
   "id": "2026-12-21-southwark-southwark-cathedral-carol-serv",
@@ -1680,6 +1666,20 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202701041930"
  },
  {
+  "id": "2027-01-05-st-lunchtime-recital-sungbin-ch",
+  "date": "2027-01-05",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:15",
+  "venue": "St Bride's, Fleet Street",
+  "category": "Chamber & recitals",
+  "title": "Lunchtime recital: Sungbin Cho (classical guitar)",
+  "performers": "Sungbin Cho (classical guitar)",
+  "programme": "",
+  "note": "Free, retiring collection",
+  "url": "https://www.stbrides.com/events/sungbin-cho-classical-guitar-2/"
+ },
+ {
   "id": "2027-01-06-barbican-lso-half-six-fix-john-adams-at",
   "date": "2027-01-06",
   "end_date": null,
@@ -1720,6 +1720,20 @@
   "programme": "",
   "note": "Free",
   "url": "https://www.lso.co.uk/whats-on/free-friday-lunchtime-concert-8-jan-27/"
+ },
+ {
+  "id": "2027-01-08-st-lunchtime-recital-veronica-h",
+  "date": "2027-01-08",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:15",
+  "venue": "St Bride's, Fleet Street",
+  "category": "Chamber & recitals",
+  "title": "Lunchtime recital: Veronica Henderson (cello) & Elizabeth Mucha (piano)",
+  "performers": "Veronica Henderson (cello); Elizabeth Mucha (piano)",
+  "programme": "",
+  "note": "Free, retiring collection",
+  "url": "https://www.stbrides.com/events/veronica-henderson-cello-elizabeth-mucha-piano/"
  },
  {
   "id": "2027-01-08-barbican-nyo-zimmer-tchaikovsky",
@@ -1814,7 +1828,7 @@
   "venue": "Leighton House",
   "category": "Chamber & recitals",
   "title": "A Night at the Opera with Opera Holland Park",
-  "performers": "Opera Holland Park",
+  "performers": "Soloists from Opera Holland Park; William Vann (piano)",
   "programme": "Opera arias and ensembles",
   "note": "Kensington and Chelsea Music Society",
   "url": "https://leightonhouse.digitickets.co.uk/event-tickets/81776?catID=43345"
@@ -2324,6 +2338,20 @@
   "url": "https://www.southbankcentre.co.uk/whats-on/philip-glass-at-90-brooklyn-rider-quartets/"
  },
  {
+  "id": "2027-01-31-purcell-philip-glass-at-90-mancheste",
+  "date": "2027-01-31",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:30",
+  "venue": "Purcell Room",
+  "category": "Chamber & recitals",
+  "title": "Philip Glass at 90: Manchester Collective",
+  "performers": "Manchester Collective; Rylan Gleave (vocals)",
+  "programme": "Trad. Kyrie eleison arr. Gleave; Glass String Quartet No.1 (Part 1); Edmund Finnis String Quartet No.3 'Devotions'; Rylan Gleave new work (London premiere); Glass String Quartet No.5",
+  "note": "Part of Philip Glass at 90 weekend",
+  "url": "https://www.southbankcentre.co.uk/whats-on/philip-glass-at-90-manchester-collective/"
+ },
+ {
   "id": "2027-01-31-royal-philip-glass-symphony-no-15-lincol",
   "date": "2027-01-31",
   "end_date": null,
@@ -2626,9 +2654,9 @@
   "venue": "Leighton House",
   "category": "Chamber & recitals",
   "title": "An Evening of Chamber Music for Flute and Piano",
-  "performers": "Kensington and Chelsea Music Society",
-  "programme": "",
-  "note": "",
+  "performers": "Sofía Patterson-Gutiérrez (flute); Jack Redman (piano)",
+  "programme": "Schubert: Introduction and Variations on 'Trockne Blumen', D802; Barber: Canzone; Poulenc: Flute Sonata; Saint-Saëns: Romance; Torke: Sprite; Kennan: Night Soliloquy; Franck: Sonata in A (arr. flute)",
+  "note": "Kensington and Chelsea Music Society",
   "url": "https://leightonhouse.digitickets.co.uk/event-tickets/81778?catID=43345"
  },
  {
@@ -3750,6 +3778,20 @@
   "programme": "Bendel, Viardot, Tchaikovsky, Liszt, Beethoven 'Hammerklavier' Sonata",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703051930"
+ },
+ {
+  "id": "2027-03-05-royal-il-trittico",
+  "date": "2027-03-05",
+  "end_date": "2027-03-18",
+  "kind": "run",
+  "time": "various",
+  "venue": "Royal Opera House",
+  "category": "Opera",
+  "title": "Il trittico",
+  "performers": "The Royal Opera; Orchestra of the Royal Opera House; Speranza Scappucci (conductor); Natalya Romaniw, Ermonela Jaho, Étienne Dupuis, SeokJong Baek, Bryn Terfel",
+  "programme": "Puccini: Il tabarro, Suor Angelica, Gianni Schicchi (dir. Richard Jones)",
+  "note": "Main Stage; performances incl. Fri 5 Mar 6.30pm, Sun 7 Mar 3pm, Tue 9 Mar 6.30pm",
+  "url": "https://www.rbo.org.uk/production/il-trittico-richard-jones"
  },
  {
   "id": "2027-03-06-wigmore-jack-quartet",
