@@ -14,90 +14,6 @@
   "url": "https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl"
  },
  {
-  "id": "2026-12-08-london-immaculate-conception-solemn-mass",
-  "date": "2026-12-08",
-  "end_date": null,
-  "kind": "concert",
-  "time": "18:30",
-  "venue": "London Oratory",
-  "category": "Choral & carols",
-  "title": "Immaculate Conception: Solemn Mass",
-  "performers": "Choir of the London Oratory; cornetts and sackbuts",
-  "programme": "Lassus Missa Osculetur me; Victoria Ave Maria; Hassler O sacrum convivium",
-  "note": "Sung liturgy",
-  "url": "https://www.bromptonoratory.co.uk/blog/music-for-december-2026"
- },
- {
-  "id": "2026-12-08-st-the-times-carol-service",
-  "date": "2026-12-08",
-  "end_date": null,
-  "kind": "concert",
-  "time": "18:45",
-  "venue": "St Bride's, Fleet Street",
-  "category": "Choral & carols",
-  "title": "The Times Carol Service",
-  "performers": "St Bride's Choir",
-  "programme": "Carols; readings by Times journalists",
-  "note": "Free; donations to The Times Christmas appeal",
-  "url": "https://www.stbrides.com/events/times-christmas-carol-service/"
- },
- {
-  "id": "2026-12-08-smith-mr-handel-s-christmas-story",
-  "date": "2026-12-08",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:00",
-  "venue": "Smith Square Hall",
-  "category": "Choral & carols",
-  "title": "Mr Handel's Christmas Story",
-  "performers": "Gabrieli Roar",
-  "programme": "Handel",
-  "note": "",
-  "url": "https://www.sinfoniasmithsq.org.uk/event/mr-handels-christmas-story/"
- },
- {
-  "id": "2026-12-08-cadogan-christmas-fanfare",
-  "date": "2026-12-08",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Cadogan Hall",
-  "category": "Choral & carols",
-  "title": "Christmas Fanfare",
-  "performers": "City of London Choir; RPO Brass & Percussion; Daniel Hyde",
-  "programme": "Carols and festive music",
-  "note": "",
-  "url": "https://cadoganhall.com/whats-on/christmas-fanfare-with-the-city-of-london-choir/"
- },
- {
-  "id": "2026-12-08-royal-anna-lapwood-s-christmas",
-  "date": "2026-12-08",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Royal Albert Hall",
-  "category": "Orchestral",
-  "title": "Anna Lapwood's Christmas",
-  "performers": "Anna Lapwood (organ); Royal Philharmonic Concert Orchestra; London Youth Choir; Charlotte Corderoy",
-  "programme": "",
-  "note": "",
-  "url": "https://www.royalalberthall.com/tickets/events/2026/anna-lapwoods-christmas"
- },
- {
-  "id": "2026-12-08-wigmore-yunchan-lim-piano-recital",
-  "date": "2026-12-08",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Wigmore Hall",
-  "category": "Chamber & recitals",
-  "title": "Yunchan Lim piano recital",
-  "performers": "Yunchan Lim (piano)",
-  "programme": "",
-  "note": "",
-  "url": "https://www.wigmore-hall.org.uk/whats-on/202612081930"
- },
- {
   "id": "2026-12-08-london-adriana-mater",
   "date": "2026-12-08",
   "end_date": "2026-12-12",
@@ -110,6 +26,20 @@
   "programme": "Saariaho: Adriana Mater",
   "note": "Final performances of run that opened 28 Nov",
   "url": "https://www.eno.org/events/adriana-mater/"
+ },
+ {
+  "id": "2026-12-09-st-carols-for-printers",
+  "date": "2026-12-09",
+  "end_date": null,
+  "kind": "concert",
+  "time": "18:00",
+  "venue": "St Bride's, Fleet Street",
+  "category": "Choral & carols",
+  "title": "Carols for Printers",
+  "performers": "",
+  "programme": "",
+  "note": "",
+  "url": "https://www.stbrides.com/events/carols-for-printers/"
  },
  {
   "id": "2026-12-09-barbican-lso-half-six-fix-prokofiev",
@@ -306,6 +236,20 @@
   "programme": "",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202612111930"
+ },
+ {
+  "id": "2026-12-12-wigmore-janine-jansen-alexandre-kantorow",
+  "date": "2026-12-12",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Janine Jansen & Alexandre Kantorow",
+  "performers": "Janine Jansen (violin); Alexandre Kantorow (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202612121300"
  },
  {
   "id": "2026-12-12-st-britten-a-ceremony-of-carols",
@@ -518,20 +462,6 @@
   "url": "https://www.stmartinsvoices.com/event-details-registration/a-renaissance-christmas"
  },
  {
-  "id": "2026-12-14-st-lunchtime-recital-follia-4",
-  "date": "2026-12-14",
-  "end_date": null,
-  "kind": "concert",
-  "time": "13:10",
-  "venue": "St James's Piccadilly",
-  "category": "Chamber & recitals",
-  "title": "Lunchtime recital: Follia 4",
-  "performers": "Follia 4",
-  "programme": "Recorder quartet: Leonarda, Parsons, Dowland, Inglis, Wishart",
-  "note": "Free; with Royal Academy of Music",
-  "url": "https://www.sjp.org.uk/whats-on/follia-4/"
- },
- {
   "id": "2026-12-14-blackheath-lunchtime-recital-sara-trick",
   "date": "2026-12-14",
   "end_date": null,
@@ -544,6 +474,20 @@
   "programme": "Beethoven: Violin Sonatas No. 4 in A minor, Op. 23 and No. 5 in F, Op. 24 'Spring'",
   "note": "Hearn Recital Room; £10",
   "url": "https://www.blackheathhalls.com/whats-on/lunchtime-recital-sara-trickey-daniel-tong-3/"
+ },
+ {
+  "id": "2026-12-14-st-lunchtime-recital-follia-4",
+  "date": "2026-12-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:10",
+  "venue": "St James's Piccadilly",
+  "category": "Chamber & recitals",
+  "title": "Lunchtime recital: Follia 4",
+  "performers": "Follia 4",
+  "programme": "Recorder quartet: Leonarda, Parsons, Dowland, Inglis, Wishart",
+  "note": "Free; with Royal Academy of Music",
+  "url": "https://www.sjp.org.uk/whats-on/follia-4/"
  },
  {
   "id": "2026-12-14-temple-christmas-carol-service",
@@ -560,18 +504,18 @@
   "url": "https://www.templechurch.com/224150"
  },
  {
-  "id": "2026-12-14-st-ex-cathedra-christmas-music-by-candle",
+  "id": "2026-12-14-st-journalists-carols",
   "date": "2026-12-14",
   "end_date": null,
   "kind": "concert",
-  "time": "19:00",
-  "venue": "St Martin-in-the-Fields",
+  "time": "18:30",
+  "venue": "St Bride's, Fleet Street",
   "category": "Choral & carols",
-  "title": "Ex Cathedra: Christmas Music by Candlelight",
-  "performers": "Ex Cathedra; Jeffrey Skidmore",
-  "programme": "Seasonal music, carols and readings",
+  "title": "Journalists' Carols",
+  "performers": "",
+  "programme": "",
   "note": "",
-  "url": "https://excathedra.co.uk/event/2627-christmas-london/"
+  "url": "https://www.stbrides.com/events/journalists-carols/"
  },
  {
   "id": "2026-12-14-blackheath-matthew-rose-friends-richard",
@@ -588,6 +532,20 @@
   "url": "https://www.blackheathhalls.com/whats-on/matthew-rose-friends/"
  },
  {
+  "id": "2026-12-14-st-ex-cathedra-christmas-music-by-candle",
+  "date": "2026-12-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:00",
+  "venue": "St Martin-in-the-Fields",
+  "category": "Choral & carols",
+  "title": "Ex Cathedra: Christmas Music by Candlelight",
+  "performers": "Ex Cathedra; Jeffrey Skidmore",
+  "programme": "Seasonal music, carols and readings",
+  "note": "",
+  "url": "https://excathedra.co.uk/event/2627-christmas-london/"
+ },
+ {
   "id": "2026-12-14-barbican-trees-live-in-concert",
   "date": "2026-12-14",
   "end_date": null,
@@ -600,6 +558,20 @@
   "programme": "Caroline Shaw: new score for Sam Green's documentary Trees (world premiere)",
   "note": "Live documentary with orchestra; part of the Barbican's Caroline Shaw residency",
   "url": "https://www.barbican.org.uk/whats-on/2026/event/caroline-shaw-trees-with-london-symphony-orchestra"
+ },
+ {
+  "id": "2026-12-14-smith-a-ceremony-of-carols",
+  "date": "2026-12-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Smith Square Hall",
+  "category": "Choral & carols",
+  "title": "A Ceremony of Carols",
+  "performers": "Choir of Merton College, Oxford; Florilegium; Benjamin Nicholas (conductor); Cecily Beer (harp)",
+  "programme": "Britten: A Ceremony of Carols, Festival Te Deum; Purcell: Te Deum and Jubilate in D, Behold, I bring you glad tidings",
+  "note": "",
+  "url": "https://www.sinfoniasmithsq.org.uk/event/a-ceremony-of-carols/"
  },
  {
   "id": "2026-12-14-wigmore-timothy-ridout-jonathan-ware",
@@ -642,6 +614,20 @@
   "programme": "King's College-style Lessons and Carols",
   "note": "Free but ticketed",
   "url": "https://greatstbarts.churchsuite.com/events/s7db0ihi"
+ },
+ {
+  "id": "2026-12-15-st-the-book-trade-carol-service",
+  "date": "2026-12-15",
+  "end_date": null,
+  "kind": "concert",
+  "time": "18:30",
+  "venue": "St Bride's, Fleet Street",
+  "category": "Choral & carols",
+  "title": "The Book Trade Carol Service",
+  "performers": "",
+  "programme": "",
+  "note": "",
+  "url": "https://www.stbrides.com/events/the-book-trade-carol-service/"
  },
  {
   "id": "2026-12-15-barbican-bach-collegium-japan-handel-s-m",
@@ -742,6 +728,20 @@
   "url": "https://www.templechurch.com/224145"
  },
  {
+  "id": "2026-12-16-barbican-arcadi-volodos-in-recital",
+  "date": "2026-12-16",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Barbican Hall",
+  "category": "Chamber & recitals",
+  "title": "Arcadi Volodos in Recital",
+  "performers": "Arcadi Volodos (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.barbican.org.uk/whats-on/2026/event/arcadi-volodos-in-recital"
+ },
+ {
   "id": "2026-12-16-cadogan-the-sixteen-a-ceremony-of-carols",
   "date": "2026-12-16",
   "end_date": null,
@@ -754,6 +754,20 @@
   "programme": "Britten A Ceremony of Carols and seasonal music",
   "note": "",
   "url": "https://cadoganhall.com/whats-on/choral-at-cadogan-2026-27-the-sixteen-a-ceremony-of-carols-1/"
+ },
+ {
+  "id": "2026-12-16-smith-on-christmas-night",
+  "date": "2026-12-16",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Smith Square Hall",
+  "category": "Choral & carols",
+  "title": "On Christmas Night",
+  "performers": "London Choral Sinfonia",
+  "programme": "Christmas music",
+  "note": "",
+  "url": "https://www.sinfoniasmithsq.org.uk/event/on-christmas-night-2/"
  },
  {
   "id": "2026-12-16-westminster-a-christmas-celebration-at-w",
@@ -812,20 +826,6 @@
   "url": "https://www.sinfoniasmithsq.org.uk/book-online/108201"
  },
  {
-  "id": "2026-12-17-st-stille-nacht-german-carols",
-  "date": "2026-12-17",
-  "end_date": null,
-  "kind": "concert",
-  "time": "18:30",
-  "venue": "St Bartholomew the Great",
-  "category": "Choral & carols",
-  "title": "'Stille Nacht': German Carols",
-  "performers": "Choir of St Bartholomew the Great",
-  "programme": "Lessons and carols from German-speaking traditions",
-  "note": "Free, unticketed",
-  "url": "https://www.greatstbarts.com/christmas-2026"
- },
- {
   "id": "2026-12-17-st-london-ambulance-carol-service",
   "date": "2026-12-17",
   "end_date": null,
@@ -838,6 +838,20 @@
   "programme": "Carols and readings",
   "note": "Ticketed charity service",
   "url": "https://www.stbrides.com/events/london-ambulance-carol-service/"
+ },
+ {
+  "id": "2026-12-17-st-stille-nacht-german-carols",
+  "date": "2026-12-17",
+  "end_date": null,
+  "kind": "concert",
+  "time": "18:30",
+  "venue": "St Bartholomew the Great",
+  "category": "Choral & carols",
+  "title": "'Stille Nacht': German Carols",
+  "performers": "Choir of St Bartholomew the Great",
+  "programme": "Lessons and carols from German-speaking traditions",
+  "note": "Free, unticketed",
+  "url": "https://www.greatstbarts.com/christmas-2026"
  },
  {
   "id": "2026-12-17-barbican-mussorgsky-bart-k-and-tchaikovs",
@@ -904,8 +918,8 @@
   "venue": "St Martin-in-the-Fields",
   "category": "Choral & carols",
   "title": "Monteverdi Choir: A Venetian Christmas",
-  "performers": "Monteverdi Choir; English Baroque Soloists; Francesco Corti",
-  "programme": "Gabrieli, Monteverdi, Schütz",
+  "performers": "Monteverdi Choir; English Baroque Soloists; Francesco Corti; Jiayu Jin; Sonia Tedla Chebreab; Nicholas Scott; Jacob Lawrence; Hugo Herman-Wilson; Alessandro Ravasio",
+  "programme": "G. Gabrieli: Canzon duodecimi toni, Quem vidistis pastores, Sonata pian e forte, O magnum mysterium, Magnificat a 14; Monteverdi: Messa a 4, Confitebor III, Beatus vir I; Schütz: Hodie Christus natus est; Grandi",
   "note": "",
   "url": "https://monteverdi.co.uk/venetian-christmas"
  },
@@ -952,6 +966,20 @@
   "url": "https://www.greatstbarts.com/christmas-2026"
  },
  {
+  "id": "2026-12-18-wigmore-1742-dublin-messiah",
+  "date": "2026-12-18",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:00",
+  "venue": "Wigmore Hall",
+  "category": "Choral & carols",
+  "title": "1742 Dublin Messiah",
+  "performers": "Irish Baroque Orchestra; Peter Whelan (director)",
+  "programme": "Handel: Messiah (1742 Dublin version)",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202612181900"
+ },
+ {
   "id": "2026-12-18-kings-london-virtuosi-ensemble-a-winter",
   "date": "2026-12-18",
   "end_date": null,
@@ -964,6 +992,20 @@
   "programme": "Shostakovich, Pärt, Sibelius, Grieg, Tchaikovsky",
   "note": "",
   "url": "https://www.kingsplace.co.uk/whats-on/classical/a-winters-tale-a-solstice-journey/"
+ },
+ {
+  "id": "2026-12-18-smith-the-tallis-scholars-hail-mary",
+  "date": "2026-12-18",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Smith Square Hall",
+  "category": "Choral & carols",
+  "title": "The Tallis Scholars: Hail Mary!",
+  "performers": "The Tallis Scholars; Peter Phillips",
+  "programme": "Praetorius: Magnificat; Schütz: Magnificat",
+  "note": "",
+  "url": "https://www.sinfoniasmithsq.org.uk/event/hail-mary/"
  },
  {
   "id": "2026-12-18-southwark-southwark-cathedral-christmas",
@@ -1204,6 +1246,20 @@
   "url": "https://www.stbrides.com/events/fleet-street-carols/"
  },
  {
+  "id": "2026-12-21-wigmore-the-cardinall-s-musick-heaven-and",
+  "date": "2026-12-21",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Choral & carols",
+  "title": "The Cardinall's Musick: Heaven and Earth in Little Space",
+  "performers": "The Cardinall's Musick",
+  "programme": "Christmas choral music",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202612211300"
+ },
+ {
   "id": "2026-12-21-st-lunchtime-recital-estelle-gonzalez-vi",
   "date": "2026-12-21",
   "end_date": null,
@@ -1288,6 +1344,20 @@
   "url": "https://thehanoverband.com/concert/handel-messiah-kings-place-dec-2026/"
  },
  {
+  "id": "2026-12-21-smith-angelus-ad-virginem",
+  "date": "2026-12-21",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Smith Square Hall",
+  "category": "Choral & carols",
+  "title": "Angelus ad Virginem",
+  "performers": "Choir of Clare College, Cambridge; Graham Ross (conductor)",
+  "programme": "Cheryl Frances-Hoad: The Nativity; carols from the 14th century onward",
+  "note": "",
+  "url": "https://www.sinfoniasmithsq.org.uk/event/angelus-ad-virginem/"
+ },
+ {
   "id": "2026-12-21-wigmore-jean-efflam-bavouzet-piano-recit",
   "date": "2026-12-21",
   "end_date": null,
@@ -1370,6 +1440,20 @@
   "programme": "Christmas choral music and carols",
   "note": "",
   "url": "https://www.sjp.org.uk/whats-on/on-christmas-night-christmas-with-english-chamber-choir/"
+ },
+ {
+  "id": "2026-12-22-wigmore-britten-s-canticles",
+  "date": "2026-12-22",
+  "end_date": null,
+  "kind": "concert",
+  "time": "21:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Britten's Canticles",
+  "performers": "Allan Clayton (tenor); Iestyn Davies (countertenor); Peter Brathwaite (baritone); James Baillieu (piano); Olivia Jageurs (harp); Richard Watkins (horn)",
+  "programme": "Britten: Canticles I-V",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202612222100"
  },
  {
   "id": "2026-12-23-st-christmas-carol-service",
@@ -1645,8 +1729,8 @@
   "time": "19:00",
   "venue": "Wigmore Hall",
   "category": "Choral & carols",
-  "title": "VOCES8: New Year's Eve",
-  "performers": "VOCES8",
+  "title": "VOCES8 & Jonathan Dove: The Passing of the Year",
+  "performers": "VOCES8; Jonathan Dove",
   "programme": "",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202612311900"
@@ -1758,8 +1842,8 @@
   "venue": "Wigmore Hall",
   "category": "Chamber & recitals",
   "title": "Arcangelo: An English Baroque Journey",
-  "performers": "Arcangelo",
-  "programme": "",
+  "performers": "Arcangelo; Jonathan Cohen (director); Carolyn Sampson (soprano); Hugo Hymas (tenor)",
+  "programme": "Blow, Purcell, Eccles, Sammartini, Handel, Arne, Corelli, Croft",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202701081930"
  },
@@ -1890,6 +1974,20 @@
   "url": "https://www.barbican.org.uk/whats-on/2027/event/beatrice-rana-in-recital"
  },
  {
+  "id": "2027-01-15-kings-fretwork-iestyn-davies-nico-muhly-o",
+  "date": "2027-01-15",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Kings Place",
+  "category": "Chamber & recitals",
+  "title": "Fretwork, Iestyn Davies & Nico Muhly: Origins Unwrapped",
+  "performers": "Fretwork; Iestyn Davies (countertenor); Nico Muhly",
+  "programme": "Byrd; Purcell; Muhly: My Days, Slow, Four Traditional Songs, Old Bones; Tavener: In nomine; Ferrabosco II",
+  "note": "",
+  "url": "https://www.kingsplace.co.uk/whats-on/classical/fretwork-iestyn-davies-nico-muhly/"
+ },
+ {
   "id": "2027-01-15-wigmore-james-newby",
   "date": "2027-01-15",
   "end_date": null,
@@ -1916,6 +2014,20 @@
   "programme": "Music for wellbeing (BBC Radio 3 Night Tracks live)",
   "note": "BBC SO Total Immersion day",
   "url": "https://www.barbican.org.uk/whats-on/2027/event/total-immersion-music-for-wellbeing-night-tracks-live"
+ },
+ {
+  "id": "2027-01-16-kings-beethoven-by-heart-string-quartet-n",
+  "date": "2027-01-16",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Kings Place",
+  "category": "Chamber & recitals",
+  "title": "Beethoven by Heart: String Quartet No.14, Op.131",
+  "performers": "Sacconi Quartet; Tom Morris (director)",
+  "programme": "Beethoven: String Quartet No.14 in C sharp minor, Op.131 (performed from memory)",
+  "note": "Repeated Sun 17 Jan at 3pm",
+  "url": "https://www.kingsplace.co.uk/whats-on/classical/bbh-string-quartet-no-14-b/"
  },
  {
   "id": "2027-01-16-royal-rpo-stravinsky-s-the-firebird",
@@ -1981,8 +2093,8 @@
   "time": "18:30",
   "venue": "Queen Elizabeth Hall",
   "category": "Orchestral",
-  "title": "LPO with Martin Fröst",
-  "performers": "London Philharmonic Orchestra; Anja Bihlmaier; Martin Fröst (clarinet)",
+  "title": "Sibelius's First",
+  "performers": "London Philharmonic Orchestra; Anja Bihlmaier (conductor); Martin Fröst (clarinet/director)",
   "programme": "Tarrodi; Mühlrad Kavanah (world premiere); Fröst Nomadic Dances; Sibelius Symphony No.1",
   "note": "",
   "url": "https://lpo.org.uk/event/sibeliuss-first/"
@@ -2192,7 +2304,7 @@
   "venue": "Cadogan Hall",
   "category": "Opera",
   "title": "The Mozartists: The Truth about Love",
-  "performers": "The Mozartists; Ian Page",
+  "performers": "The Mozartists; Ian Page (conductor); Ava Dodd (soprano); Bella Marslen (soprano); Ellen Pearson (mezzo-soprano); Hugo Brady (tenor); Sam Hird (baritone)",
   "programme": "Arias and ensembles from Mozart's operas",
   "note": "",
   "url": "https://cadoganhall.com/whats-on/the-mozartists-the-truth-about-love/"
@@ -2324,6 +2436,20 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202701291930"
  },
  {
+  "id": "2027-01-30-kings-the-tallis-scholars-nico-muhly-pale",
+  "date": "2027-01-30",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Kings Place",
+  "category": "Choral & carols",
+  "title": "The Tallis Scholars: Nico Muhly, Palestrina and Phinot",
+  "performers": "The Tallis Scholars; Peter Phillips (director)",
+  "programme": "Phinot: Lamentations; Muhly: No Resting Place, Recordare, A Glorious Creature; Palestrina: Lamentations; Sheppard: Ave maris stella",
+  "note": "",
+  "url": "https://www.kingsplace.co.uk/whats-on/classical/the-tallis-scholars/"
+ },
+ {
   "id": "2027-01-31-queen-philip-glass-at-90-brooklyn-rider",
   "date": "2027-01-31",
   "end_date": null,
@@ -2392,6 +2518,20 @@
   "programme": "Schubert songs; Trojahn Abendröte",
   "note": "Schubert birthday",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202701311930"
+ },
+ {
+  "id": "2027-01-31-barbican-symphonic-cinema-the-planets-2",
+  "date": "2027-01-31",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:45",
+  "venue": "Barbican Hall",
+  "category": "Orchestral",
+  "title": "Symphonic Cinema: The Planets",
+  "performers": "London Symphony Orchestra; Matteo dal Maso (conductor); Lucas van Woerkum (film-maker & image soloist)",
+  "programme": "Holst The Planets with film (UK premiere of LOSS)",
+  "note": "",
+  "url": "https://www.lso.co.uk/whats-on/symphonic-cinema-31-jan-27-7-45pm/"
  },
  {
   "id": "2027-02-01-blackheath-lunchtime-st-james-s-chamber",
@@ -2612,7 +2752,7 @@
   "venue": "St Martin-in-the-Fields",
   "category": "Choral & carols",
   "title": "Monteverdi Choir: Bach St Matthew Passion",
-  "performers": "Monteverdi Choir & Orchestras; Masaaki Suzuki; Carolyn Sampson; Nick Pritchard; Florian Störtz",
+  "performers": "Monteverdi Choir; English Baroque Soloists; Masaaki Suzuki; Nick Pritchard (Evangelist); Florian Störtz (Christus); Carolyn Sampson; Jone Martínez; Alexander Chance; Matthias Dähling; Hugo Hymas; Timothy Edlin",
   "programme": "Bach St Matthew Passion",
   "note": "",
   "url": "https://monteverdi.co.uk/bach-st-matthew-passion"
@@ -2641,7 +2781,7 @@
   "category": "Orchestral",
   "title": "RPO: Beethoven 200: I",
   "performers": "Royal Philharmonic Orchestra; Michalis Economou; Elizabeth Sombart (piano)",
-  "programme": "Beethoven",
+  "programme": "Beethoven: Leonore Overture No.3; Piano Concerto No.5 'Emperor'; Symphony No.8",
   "note": "",
   "url": "https://cadoganhall.com/whats-on/beethoven-200-i-with-the-royal-philharmonic-orchestra/"
  },
@@ -3052,6 +3192,20 @@
   "url": "https://oae.co.uk/event/the-rite-of-spring/"
  },
  {
+  "id": "2027-02-18-smith-london-handel-festival-israel-in-eg",
+  "date": "2027-02-18",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:00",
+  "venue": "Smith Square Hall",
+  "category": "Choral & carols",
+  "title": "London Handel Festival: Israel in Egypt",
+  "performers": "Arcangelo; Jonathan Cohen (director); Daisy Livesey; Emma Walshe; Christopher Lowrey; Guy Cutting; Ashley Riches; Alexander Bower-Brown",
+  "programme": "Handel: Israel in Egypt (1756 version)",
+  "note": "",
+  "url": "https://www.london-handel-festival.com/whats-on/wx-israel-in-egypt/"
+ },
+ {
   "id": "2027-02-18-1901-music-among-friends",
   "date": "2027-02-18",
   "end_date": null,
@@ -3150,6 +3304,20 @@
   "url": "https://lpo.org.uk/event/goreckis-third-symphony/"
  },
  {
+  "id": "2027-02-19-st-asmf-conrad-tao",
+  "date": "2027-02-19",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "St Martin-in-the-Fields",
+  "category": "Orchestral",
+  "title": "ASMF & Conrad Tao",
+  "performers": "Academy of St Martin in the Fields; Conrad Tao (piano)",
+  "programme": "Ruth Crawford Seeger Music for Small Orchestra; Mozart Piano Concerto No.23 K488; Conrad Tao new work (world premiere); Copland Appalachian Spring (original chamber version)",
+  "note": "",
+  "url": "https://www.asmf.org/whats-on/asmf-conrad-tao/"
+ },
+ {
   "id": "2027-02-19-wigmore-la-nuova-musica-la-musica-finita",
   "date": "2027-02-19",
   "end_date": null,
@@ -3176,6 +3344,20 @@
   "programme": "Beethoven",
   "note": "",
   "url": "https://www.lso.co.uk/whats-on/fidelio-orchestra-triple-beethoven/"
+ },
+ {
+  "id": "2027-02-20-milton-robert-levin-in-residence-bach-rei",
+  "date": "2027-02-20",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Milton Court",
+  "category": "Chamber & recitals",
+  "title": "Robert Levin in Residence: Bach Reimagined",
+  "performers": "Robert Levin (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.barbican.org.uk/whats-on/2027/event/robert-levin-in-residence-bach-reimagined"
  },
  {
   "id": "2027-02-20-wigmore-igor-levit-beethoven-sonatas-1-4",
@@ -3290,6 +3472,20 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202702231930"
  },
  {
+  "id": "2027-02-24-lso-ligeti-quartet-different-trains",
+  "date": "2027-02-24",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "LSO St Luke's",
+  "category": "Chamber & recitals",
+  "title": "Ligeti Quartet: Different Trains",
+  "performers": "Ligeti Quartet",
+  "programme": "John Adams John's Book of Alleged Dances (selections); Sokolović Commedia dell'arte; Ben Nobuto new work (world premiere); Reich Different Trains",
+  "note": "",
+  "url": "https://www.lso.co.uk/whats-on/ligeti-quartet-different-trains/"
+ },
+ {
   "id": "2027-02-24-royal-pekka-kuusisto-plays-sibelius",
   "date": "2027-02-24",
   "end_date": null,
@@ -3326,7 +3522,7 @@
   "venue": "St George's, Hanover Square",
   "category": "Opera",
   "title": "London Handel Festival: Admeto, re di Tessaglia",
-  "performers": "The English Concert; Harry Bicket",
+  "performers": "The English Concert; Harry Bicket; Beth Taylor; Isobel Anthony; Emy Gazeilles; James Atkinson; Amy Holyland; Callum Thorpe",
   "programme": "Handel: Admeto",
   "note": "London Handel Festival",
   "url": "https://www.london-handel-festival.com/whats-on/8R-admeto-re-di-tessaglia/"
@@ -3500,6 +3696,20 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202702281930"
  },
  {
+  "id": "2027-03-01-cadogan-haydn-the-creation",
+  "date": "2027-03-01",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Cadogan Hall",
+  "category": "Choral & carols",
+  "title": "Haydn: The Creation",
+  "performers": "London Concert Choir; Mark Forkgen (conductor)",
+  "programme": "Haydn: The Creation",
+  "note": "",
+  "url": "https://cadoganhall.com/whats-on/haydn-the-creation-with-london-concert-choir-2027/"
+ },
+ {
   "id": "2027-03-01-wigmore-viktoria-mullova-alasdair-beatso",
   "date": "2027-03-01",
   "end_date": null,
@@ -3640,20 +3850,6 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703041930"
  },
  {
-  "id": "2027-03-04-lse-lse-lunchtime-concert-yoanna-prodano",
-  "date": "2027-03-04",
-  "end_date": null,
-  "kind": "concert",
-  "time": "",
-  "venue": "LSE (Shaw Library)",
-  "category": "Chamber & recitals",
-  "title": "LSE lunchtime concert: Yoanna Prodanova & Can Cakmur",
-  "performers": "Yoanna Prodanova (cello); Can Cakmur (piano)",
-  "programme": "Cello and piano",
-  "note": "Free lunchtime concert",
-  "url": "https://www.lse.ac.uk/events/yoanna-prodanova-and-can-cakmur"
- },
- {
   "id": "2027-03-04-london-trial-by-jury-the-zoo",
   "date": "2027-03-04",
   "end_date": "2027-03-12",
@@ -3666,6 +3862,20 @@
   "programme": "Sullivan: Trial by Jury; The Zoo",
   "note": "Dir. John Savournin; runs to 12 Mar",
   "url": "https://www.eno.org/events/trial-by-jury-the-zoo/"
+ },
+ {
+  "id": "2027-03-04-lse-lse-lunchtime-concert-yoanna-prodano",
+  "date": "2027-03-04",
+  "end_date": null,
+  "kind": "concert",
+  "time": "",
+  "venue": "LSE (Shaw Library)",
+  "category": "Chamber & recitals",
+  "title": "LSE lunchtime concert: Yoanna Prodanova & Can Cakmur",
+  "performers": "Yoanna Prodanova (cello); Can Cakmur (piano)",
+  "programme": "Cello and piano",
+  "note": "Free lunchtime concert",
+  "url": "https://www.lse.ac.uk/events/yoanna-prodanova-and-can-cakmur"
  },
  {
   "id": "2027-03-04-royal-les-bor-ades-first-staging-at-cove",
@@ -3794,6 +4004,20 @@
   "url": "https://www.rbo.org.uk/production/il-trittico-richard-jones"
  },
  {
+  "id": "2027-03-06-lso-figure-a-restless-heart",
+  "date": "2027-03-06",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "LSO St Luke's",
+  "category": "Chamber & recitals",
+  "title": "FIGURE: A Restless Heart",
+  "performers": "FIGURE; Charlotte Spruit (violin)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.lso.co.uk/whats-on/figure-a-restless-heart-6-mar-27/"
+ },
+ {
   "id": "2027-03-06-wigmore-jack-quartet",
   "date": "2027-03-06",
   "end_date": null,
@@ -3820,5 +4044,61 @@
   "programme": "Janáček Sonata, Colin Matthews, Stravinsky Duo concertant, Adams Road Movies",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703071930"
+ },
+ {
+  "id": "2027-03-08-wigmore-signum-quartet",
+  "date": "2027-03-08",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Signum Quartet",
+  "performers": "Signum Quartet",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703081300"
+ },
+ {
+  "id": "2027-03-08-wigmore-rowan-hellier-jonathan-ware",
+  "date": "2027-03-08",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Rowan Hellier & Jonathan Ware",
+  "performers": "Rowan Hellier (mezzo-soprano); Jonathan Ware (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703081930"
+ },
+ {
+  "id": "2027-03-09-cadogan-rpo-beethoven-200-ii",
+  "date": "2027-03-09",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Cadogan Hall",
+  "category": "Orchestral",
+  "title": "RPO: Beethoven 200: II",
+  "performers": "Royal Philharmonic Orchestra; Michalis Economou; Elizabeth Sombart (piano)",
+  "programme": "Beethoven: Fidelio Overture; Piano Concerto No.4; Symphony No.3 'Eroica'",
+  "note": "",
+  "url": "https://cadoganhall.com/whats-on/beethoven-200-ii-with-the-royal-philharmonic-orchestra/"
+ },
+ {
+  "id": "2027-03-09-wigmore-samuel-hasselhorn-philippe-cassar",
+  "date": "2027-03-09",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Samuel Hasselhorn & Philippe Cassard",
+  "performers": "Samuel Hasselhorn (baritone); Philippe Cassard (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703091930"
  }
 ]
