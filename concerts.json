@@ -28,62 +28,6 @@
   "url": "https://www.eno.org/events/adriana-mater/"
  },
  {
-  "id": "2026-12-09-st-carols-for-printers",
-  "date": "2026-12-09",
-  "end_date": null,
-  "kind": "concert",
-  "time": "18:00",
-  "venue": "St Bride's, Fleet Street",
-  "category": "Choral & carols",
-  "title": "Carols for Printers",
-  "performers": "",
-  "programme": "",
-  "note": "",
-  "url": "https://www.stbrides.com/events/carols-for-printers/"
- },
- {
-  "id": "2026-12-09-barbican-lso-half-six-fix-prokofiev",
-  "date": "2026-12-09",
-  "end_date": null,
-  "kind": "concert",
-  "time": "18:30",
-  "venue": "Barbican Hall",
-  "category": "Orchestral",
-  "title": "LSO Half Six Fix: Prokofiev",
-  "performers": "London Symphony Orchestra; Gianandrea Noseda",
-  "programme": "Prokofiev",
-  "note": "Short early-evening concert",
-  "url": "https://www.lso.co.uk/whats-on/half-six-fix-prokofiev-9-dec-26/"
- },
- {
-  "id": "2026-12-09-1901-winter-reveries",
-  "date": "2026-12-09",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:00",
-  "venue": "1901 Arts Club",
-  "category": "Chamber & recitals",
-  "title": "Winter Reveries",
-  "performers": "Maiko Mori; Liubov Ulybysheva",
-  "programme": "Bach, Beethoven, Tchaikovsky, Rubinstein, Dvořák, Schumann",
-  "note": "",
-  "url": "https://www.1901artsclub.com/9-dec-2026-winter-reveries.html"
- },
- {
-  "id": "2026-12-09-wigmore-yunchan-lim-piano-recital",
-  "date": "2026-12-09",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Wigmore Hall",
-  "category": "Chamber & recitals",
-  "title": "Yunchan Lim piano recital",
-  "performers": "Yunchan Lim (piano)",
-  "programme": "",
-  "note": "",
-  "url": "https://www.wigmore-hall.org.uk/whats-on/202612091930"
- },
- {
   "id": "2026-12-09-london-tosca",
   "date": "2026-12-09",
   "end_date": "2026-12-11",
@@ -194,6 +138,20 @@
   "programme": "Heine settings",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202612101930"
+ },
+ {
+  "id": "2026-12-11-sjp-lunchtime-thomas-kelly",
+  "date": "2026-12-11",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:10",
+  "venue": "St James's Piccadilly",
+  "category": "Chamber & recitals",
+  "title": "Lunchtime recital: Thomas Kelly (piano)",
+  "performers": "Thomas Kelly (piano)",
+  "programme": "Tchaikovsky/Liszt: Polonaise from Eugene Onegin; Tchaikovsky/Pletnev: Nutcracker Suite; Ravel: Danse légère et gracieuse from Daphnis et Chloé; Falla: two dances from El sombrero de tres picos; Stravinsky: three movements from Petrushka",
+  "note": "Free (donations welcome); presented with Talent Unlimited; also streamed live",
+  "url": "https://www.sjp.org.uk/whats-on/thomas-kelly-piano-3/"
  },
  {
   "id": "2026-12-11-st-ex-cathedra-christmas-music-by-candle",
@@ -826,20 +784,6 @@
   "url": "https://www.sinfoniasmithsq.org.uk/book-online/108201"
  },
  {
-  "id": "2026-12-17-st-london-ambulance-carol-service",
-  "date": "2026-12-17",
-  "end_date": null,
-  "kind": "concert",
-  "time": "18:30",
-  "venue": "St Bride's, Fleet Street",
-  "category": "Choral & carols",
-  "title": "London Ambulance Carol Service",
-  "performers": "St Bride's Choir",
-  "programme": "Carols and readings",
-  "note": "Ticketed charity service",
-  "url": "https://www.stbrides.com/events/london-ambulance-carol-service/"
- },
- {
   "id": "2026-12-17-st-stille-nacht-german-carols",
   "date": "2026-12-17",
   "end_date": null,
@@ -852,6 +796,20 @@
   "programme": "Lessons and carols from German-speaking traditions",
   "note": "Free, unticketed",
   "url": "https://www.greatstbarts.com/christmas-2026"
+ },
+ {
+  "id": "2026-12-17-st-london-ambulance-carol-service",
+  "date": "2026-12-17",
+  "end_date": null,
+  "kind": "concert",
+  "time": "18:30",
+  "venue": "St Bride's, Fleet Street",
+  "category": "Choral & carols",
+  "title": "London Ambulance Carol Service",
+  "performers": "St Bride's Choir",
+  "programme": "Carols and readings",
+  "note": "Ticketed charity service",
+  "url": "https://www.stbrides.com/events/london-ambulance-carol-service/"
  },
  {
   "id": "2026-12-17-barbican-mussorgsky-bart-k-and-tchaikovs",
@@ -1800,7 +1758,7 @@
   "venue": "LSO St Luke's",
   "category": "Chamber & recitals",
   "title": "LSO Free Friday Lunchtime Concert",
-  "performers": "LSO Discovery",
+  "performers": "LSO Conservatoire Scholars; Rachel Leach (presenter)",
   "programme": "",
   "note": "Free",
   "url": "https://www.lso.co.uk/whats-on/free-friday-lunchtime-concert-8-jan-27/"
@@ -1846,20 +1804,6 @@
   "programme": "Blow, Purcell, Eccles, Sammartini, Handel, Arne, Corelli, Croft",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202701081930"
- },
- {
-  "id": "2027-01-09-royal-classical-spectacular",
-  "date": "2027-01-09",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Royal Festival Hall",
-  "category": "Orchestral",
-  "title": "Classical Spectacular",
-  "performers": "Royal Philharmonic Concert Orchestra; Anthony Inglis",
-  "programme": "Popular classics with lights and lasers",
-  "note": "Also 2.30pm; popular classics",
-  "url": "https://www.southbankcentre.co.uk/whats-on/classical-spectacular/"
  },
  {
   "id": "2027-01-10-st-epiphany-carols",
@@ -1954,7 +1898,7 @@
   "venue": "LSO St Luke's",
   "category": "Chamber & recitals",
   "title": "Dutch Masters: Lucie Horsch",
-  "performers": "Lucie Horsch (recorder)",
+  "performers": "Lucie Horsch (recorder); Jonathan Cohen (harpsichord)",
   "programme": "",
   "note": "BBC Radio 3 lunchtime",
   "url": "https://www.lso.co.uk/whats-on/dutch-masters-lucie-horsch-15-jan-27/"
@@ -2920,9 +2864,9 @@
   "venue": "Milton Court",
   "category": "Chamber & recitals",
   "title": "AAM: Septet — Beethoven & Hummel",
-  "performers": "Academy of Ancient Music; Laurence Cummings (director & fortepiano)",
-  "programme": "Beethoven Septet; Hummel Piano Septet",
-  "note": "",
+  "performers": "Academy of Ancient Music; Alexandra Nepomnyashchaya (fortepiano)",
+  "programme": "Hummel: Piano Septet No 1 in D minor, Op 74; Beethoven: Septet in E-flat, Op 20",
+  "note": "Free pre-concert talk 6.30pm",
   "url": "https://aam.co.uk/concerts/septet-beethoven-hummel/"
  },
  {
@@ -2996,6 +2940,20 @@
   "url": "https://www.barbican.org.uk/whats-on/2027/event/christian-karlsen-conducts-stravinsky-shostakovich"
  },
  {
+  "id": "2027-02-12-union-chapel-britten-sinfonia-vivaldi-recomposed",
+  "date": "2027-02-12",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Union Chapel",
+  "category": "Orchestral",
+  "title": "Britten Sinfonia: Max Richter's Vivaldi Recomposed",
+  "performers": "Britten Sinfonia; Zoë Beyers (violin/director)",
+  "programme": "Max Richter: Vivaldi Recomposed (The New Four Seasons); works by Jonathan Dove, Joby Talbot and Missy Mazzoli",
+  "note": "",
+  "url": "https://www.brittensinfonia.com/events/max-richters-vivaldi-recomposed-union-chapel"
+ },
+ {
   "id": "2027-02-13-fairfield-lmp-mozart-s-requiem",
   "date": "2027-02-13",
   "end_date": null,
@@ -3050,6 +3008,20 @@
   "programme": "Beethoven: Kakadu Variations Op.121a, Grosse Fuge (piano duet), String Quartet Op.74 'Harp'",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202702141130"
+ },
+ {
+  "id": "2027-02-14-barbican-martha-argerich-plays-ravel",
+  "date": "2027-02-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:00",
+  "venue": "Barbican Hall",
+  "category": "Orchestral",
+  "title": "Martha Argerich plays Ravel",
+  "performers": "Oxford Philharmonic Orchestra; Marios Papadopoulos (conductor); Martha Argerich (piano); Annie Dutoit-Argerich (narrator)",
+  "programme": "Saint-Saëns The Carnival of the Animals; Ravel Piano Concerto in G; Beethoven Symphony No.7",
+  "note": "Sold out; Barbican date per the orchestra's page (12 Feb is at the Sheldonian, Oxford)",
+  "url": "https://oxfordphil.com/event/martha-argerich-plays-ravel-3/"
  },
  {
   "id": "2027-02-14-wigmore-robert-levin-ya-fei-chuang",
@@ -3256,7 +3228,7 @@
   "venue": "LSO St Luke's",
   "category": "Chamber & recitals",
   "title": "LSO Free Friday Lunchtime Concert",
-  "performers": "LSO Discovery",
+  "performers": "Guildhall Saxophone Ensemble; Rachel Leach (presenter)",
   "programme": "",
   "note": "Free",
   "url": "https://www.lso.co.uk/whats-on/free-friday-lunchtime-concert-19-feb-27/"
@@ -3850,20 +3822,6 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703041930"
  },
  {
-  "id": "2027-03-04-london-trial-by-jury-the-zoo",
-  "date": "2027-03-04",
-  "end_date": "2027-03-12",
-  "kind": "run",
-  "time": "various",
-  "venue": "London Coliseum",
-  "category": "Opera",
-  "title": "Trial by Jury & The Zoo",
-  "performers": "English National Opera; Peter Whelan; Mary Bevan; Robert Murray; Neal Davies",
-  "programme": "Sullivan: Trial by Jury; The Zoo",
-  "note": "Dir. John Savournin; runs to 12 Mar",
-  "url": "https://www.eno.org/events/trial-by-jury-the-zoo/"
- },
- {
   "id": "2027-03-04-lse-lse-lunchtime-concert-yoanna-prodano",
   "date": "2027-03-04",
   "end_date": null,
@@ -3876,6 +3834,20 @@
   "programme": "Cello and piano",
   "note": "Free lunchtime concert",
   "url": "https://www.lse.ac.uk/events/yoanna-prodanova-and-can-cakmur"
+ },
+ {
+  "id": "2027-03-04-london-trial-by-jury-the-zoo",
+  "date": "2027-03-04",
+  "end_date": "2027-03-12",
+  "kind": "run",
+  "time": "various",
+  "venue": "London Coliseum",
+  "category": "Opera",
+  "title": "Trial by Jury & The Zoo",
+  "performers": "English National Opera; Peter Whelan; Mary Bevan; Robert Murray; Neal Davies",
+  "programme": "Sullivan: Trial by Jury; The Zoo",
+  "note": "Dir. John Savournin; runs to 12 Mar",
+  "url": "https://www.eno.org/events/trial-by-jury-the-zoo/"
  },
  {
   "id": "2027-03-04-royal-les-bor-ades-first-staging-at-cove",
@@ -4100,5 +4072,47 @@
   "programme": "",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703091930"
+ },
+ {
+  "id": "2027-03-10-qeh-oae-bach-st-john-passion",
+  "date": "2027-03-10",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:00",
+  "venue": "Queen Elizabeth Hall",
+  "category": "Choral & carols",
+  "title": "OAE: Bach's St John Passion",
+  "performers": "Orchestra of the Age of Enlightenment; Choir of the Age of Enlightenment; John Butt (conductor); Nick Pritchard (Evangelist); Hilary Cronin (soprano); Helen Charlston (mezzo-soprano); Hugo Hymas (tenor); Florian Störtz (bass-baritone)",
+  "programme": "J.S. Bach: St John Passion",
+  "note": "",
+  "url": "https://www.southbankcentre.co.uk/whats-on/st-john-passion/"
+ },
+ {
+  "id": "2027-03-10-leighton-kcms-international-womens-day",
+  "date": "2027-03-10",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Leighton House",
+  "category": "Chamber & recitals",
+  "title": "A Musical Celebration: International Women's Day",
+  "performers": "Madeleine Mitchell (violin), students of the Royal College of Music",
+  "programme": "Clara Schumann: Piano Trio; Errollyn Wallen: Sojourner Truth; Mel Bonis: Serenade for flute, violin and piano; Judith Weir: Atlantic Drift; Rebecca Clarke: Piano Trio",
+  "note": "Kensington and Chelsea Music Society",
+  "url": "https://leightonhouse.digitickets.co.uk/event-tickets/81781?catID=43345"
+ },
+ {
+  "id": "2027-03-10-royal-festival-renee-fleming-dvorak-new-world",
+  "date": "2027-03-10",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Royal Festival Hall",
+  "category": "Orchestral",
+  "title": "Renée Fleming & Dvořák's New World Symphony",
+  "performers": "London Philharmonic Orchestra; Tianyi Lu (conductor); Renée Fleming (soprano); Lucas Meachem (baritone)",
+  "programme": "Kevin Puts: The Brightness of Light (European premiere); Dvořák: Symphony No.9 'From the New World'",
+  "note": "",
+  "url": "https://lpo.org.uk/event/renee-fleming/"
  }
 ]
