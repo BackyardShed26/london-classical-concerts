@@ -28,76 +28,6 @@
   "url": "https://www.eno.org/events/adriana-mater/"
  },
  {
-  "id": "2026-12-09-london-tosca",
-  "date": "2026-12-09",
-  "end_date": "2026-12-11",
-  "kind": "run",
-  "time": "various",
-  "venue": "London Coliseum",
-  "category": "Opera",
-  "title": "Tosca",
-  "performers": "English National Opera; Ben Glassberg; Axelle Fanyo; Chaz'men Williams-Ali; Craig Colclough",
-  "programme": "Puccini: Tosca",
-  "note": "Final performances of run that opened 30 Oct",
-  "url": "https://www.eno.org/events/tosca/"
- },
- {
-  "id": "2026-12-11-sjp-lunchtime-thomas-kelly",
-  "date": "2026-12-11",
-  "end_date": null,
-  "kind": "concert",
-  "time": "13:10",
-  "venue": "St James's Piccadilly",
-  "category": "Chamber & recitals",
-  "title": "Lunchtime recital: Thomas Kelly (piano)",
-  "performers": "Thomas Kelly (piano)",
-  "programme": "Tchaikovsky/Liszt: Polonaise from Eugene Onegin; Tchaikovsky/Pletnev: Nutcracker Suite; Ravel: Danse légère et gracieuse from Daphnis et Chloé; Falla: two dances from El sombrero de tres picos; Stravinsky: three movements from Petrushka",
-  "note": "Free (donations welcome); presented with Talent Unlimited; also streamed live",
-  "url": "https://www.sjp.org.uk/whats-on/thomas-kelly-piano-3/"
- },
- {
-  "id": "2026-12-11-st-ex-cathedra-christmas-music-by-candle",
-  "date": "2026-12-11",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:00",
-  "venue": "St Martin-in-the-Fields",
-  "category": "Choral & carols",
-  "title": "Ex Cathedra: Christmas Music by Candlelight",
-  "performers": "Ex Cathedra; Jeffrey Skidmore",
-  "programme": "Seasonal music, carols and readings",
-  "note": "Repeated 14 Dec",
-  "url": "https://excathedra.co.uk/event/2627-christmas-london/"
- },
- {
-  "id": "2026-12-11-barbican-alena-baeva-plays-tchaikovsky-s",
-  "date": "2026-12-11",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Barbican Hall",
-  "category": "Orchestral",
-  "title": "Alena Baeva plays Tchaikovsky's Violin Concerto",
-  "performers": "BBC Symphony Orchestra; Nil Venditti (conductor); Alena Baeva (violin); Axelle Saint-Cirel (mezzo-soprano)",
-  "programme": "Gabriela Ortiz; Tchaikovsky Violin Concerto; Falla The Three-Cornered Hat",
-  "note": "",
-  "url": "https://www.barbican.org.uk/whats-on/2026/event/alena-baeva-plays-tchaikovskys-violin-concerto"
- },
- {
-  "id": "2026-12-11-wigmore-tenebrae",
-  "date": "2026-12-11",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Wigmore Hall",
-  "category": "Choral & carols",
-  "title": "Tenebrae",
-  "performers": "Tenebrae; Nigel Short",
-  "programme": "",
-  "note": "",
-  "url": "https://www.wigmore-hall.org.uk/whats-on/202612111930"
- },
- {
   "id": "2026-12-12-wigmore-janine-jansen-alexandre-kantorow",
   "date": "2026-12-12",
   "end_date": null,
@@ -4464,5 +4394,19 @@
   "programme": "",
   "note": "From LSE 2027 lunchtime programme page; time not stated there",
   "url": "https://www.lse.ac.uk/events/linos-piano-trio-1"
+ },
+ {
+  "id": "2027-03-12-wigmore-hall-yunchan-lim-piano-recital-2",
+  "date": "2027-03-12",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Yunchan Lim piano recital",
+  "performers": "Yunchan Lim (piano)",
+  "programme": "",
+  "note": "Second of two recitals this week (also 10 March)",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703121930"
  }
 ]
