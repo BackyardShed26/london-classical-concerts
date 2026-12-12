@@ -455,8 +455,8 @@
   "time": "19:00",
   "venue": "Smith Square Hall",
   "category": "Choral & carols",
-  "title": "O Magnum Mysterium",
-  "performers": "Owain Park (director)",
+  "title": "The Gesualdo Six: O Magnum Mysterium",
+  "performers": "The Gesualdo Six; Owain Park (director)",
   "programme": "Palestrina, Byrd, Morgan",
   "note": "",
   "url": "https://www.sinfoniasmithsq.org.uk/event/o-magnum-mysterium/"
@@ -1596,6 +1596,20 @@
   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrahalf-six-fix-john-adams"
  },
  {
+  "id": "2027-01-06-wigmore-hall-vidala-traditional-south-american-music",
+  "date": "2027-01-06",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Vidala: Traditional South American music",
+  "performers": "Luciana Mancini (mezzo-soprano); Bach Consort Wien",
+  "programme": "Traditional South American songs",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701061930"
+ },
+ {
   "id": "2027-01-07-barbican-john-adams-at-80",
   "date": "2027-01-07",
   "end_date": null,
@@ -1764,6 +1778,20 @@
   "url": "https://leightonhouse.digitickets.co.uk/event-tickets/81776?catID=43345"
  },
  {
+  "id": "2027-01-14-wigmore-hall-armonico-consort-the-forgotten-scarlatti",
+  "date": "2027-01-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Armonico Consort: The Forgotten Scarlatti",
+  "performers": "Armonico Consort",
+  "programme": "F. Scarlatti and Vivaldi",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701141300"
+ },
+ {
   "id": "2027-01-14-st-free-lunchtime-purcell-school-chamber",
   "date": "2027-01-14",
   "end_date": null,
@@ -1776,6 +1804,20 @@
   "programme": "",
   "note": "Free; City Music Society",
   "url": "https://citymusicsociety.org/concerts/2027-01-14"
+ },
+ {
+  "id": "2027-01-14-st-martin-in-the-fields-dunedin-consort-handel-belshazzar",
+  "date": "2027-01-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:00",
+  "venue": "St Martin-in-the-Fields",
+  "category": "Choral & carols",
+  "title": "Dunedin Consort: Handel Belshazzar",
+  "performers": "Dunedin Consort; John Butt; Ed Lyon; Nardus Williams; Beth Taylor; Alexander Chance; Matthew Brook",
+  "programme": "Handel: Belshazzar, HWV 61",
+  "note": "",
+  "url": "https://www.stmartin-in-the-fields.org/whats-on/dunedin-consort-handel-belshazzar/"
  },
  {
   "id": "2027-01-14-lse-lse-lunchtime-concert-daniel-tong",
@@ -1916,6 +1958,34 @@
   "programme": "",
   "note": "",
   "url": "https://www.lso.co.uk/whats-on/figure-contented-rest-16-jan-27/"
+ },
+ {
+  "id": "2027-01-16-st-martin-in-the-fields-stile-antico-towards-the-dawn",
+  "date": "2027-01-16",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "St Martin-in-the-Fields",
+  "category": "Choral & carols",
+  "title": "Stile Antico: Towards the Dawn",
+  "performers": "Stile Antico",
+  "programme": "Wilbye, Tallis, Byrd, Sheppard, Allegri, Lobo, Lassus, Nico Muhly, Monteverdi, Taverner",
+  "note": "",
+  "url": "https://www.stmartin-in-the-fields.org/whats-on/stile-antico-towards-the-dawn/"
+ },
+ {
+  "id": "2027-01-17-smith-square-hall-vache-baroque-epiphanies",
+  "date": "2027-01-17",
+  "end_date": null,
+  "kind": "concert",
+  "time": "16:00",
+  "venue": "Smith Square Hall",
+  "category": "Choral & carols",
+  "title": "Vache Baroque: Epiphanies",
+  "performers": "Vache Baroque; The VB Band and Singers; Intesa; Toby Carr; Jonathan Darbourne",
+  "programme": "Chant, Lassus, J.L. Bach, 20th-century choral music and Middle Eastern folk songs",
+  "note": "",
+  "url": "https://www.continuoconnect.com/events/vache-baroque-intesa-epiphanies-smith-square-london-2027"
  },
  {
   "id": "2027-01-17-conway-hall-sunday-concerts-trio-kairo",
@@ -2492,6 +2562,20 @@
   "url": "https://www.barbican.org.uk/whats-on/2027/event/lawrence-power-and-vilde-frang-travellers-tales"
  },
  {
+  "id": "2027-02-01-wigmore-hall-jupiter-ensemble-kristian-bezuidenhout-bach",
+  "date": "2027-02-01",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Jupiter Ensemble & Kristian Bezuidenhout: Bach",
+  "performers": "Jupiter Ensemble; Kristian Bezuidenhout (keyboard)",
+  "programme": "J.S. Bach",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702011930"
+ },
+ {
   "id": "2027-02-02-cadogan-voces8-let-s-fly-away",
   "date": "2027-02-02",
   "end_date": null,
@@ -2574,6 +2658,20 @@
   "programme": "",
   "note": "Free; City Music Society",
   "url": "https://citymusicsociety.org/concerts/2027-02-04"
+ },
+ {
+  "id": "2027-02-04-wigmore-hall-vox-luminis-purcell-s-dido-and-aeneas",
+  "date": "2027-02-04",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Opera",
+  "title": "Vox Luminis: Purcell's Dido and Aeneas",
+  "performers": "Vox Luminis",
+  "programme": "Purcell: Dido and Aeneas (concert performance)",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702041930"
  },
  {
   "id": "2027-02-04-lse-lse-lunchtime-concert-tim-horton",
@@ -2688,6 +2786,34 @@
   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestraalain-altinoglu"
  },
  {
+  "id": "2027-02-08-wigmore-hall-i-fagiolini",
+  "date": "2027-02-08",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Choral & carols",
+  "title": "I Fagiolini",
+  "performers": "I Fagiolini",
+  "programme": "Weelkes, Monteverdi, Joanna Marsh, Daniel-Lesur and more",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702081300"
+ },
+ {
+  "id": "2027-02-09-handel-hendrix-house-handel-s-salon-julian-perkins-handel-s-",
+  "date": "2027-02-09",
+  "end_date": null,
+  "kind": "concert",
+  "time": "18:00",
+  "venue": "Handel Hendrix House",
+  "category": "Chamber & recitals",
+  "title": "Handel's Salon: Julian Perkins — Handel's Attick",
+  "performers": "Julian Perkins (clavichord)",
+  "programme": "Solo clavichord music linked to Handel's studies with Zachow",
+  "note": "",
+  "url": "https://handelhendrix.org/events/handels-salon-with-julian-perkins"
+ },
+ {
   "id": "2027-02-09-st-monteverdi-choir-bach-st-matthew-pass",
   "date": "2027-02-09",
   "end_date": null,
@@ -2744,6 +2870,34 @@
   "url": "https://leightonhouse.digitickets.co.uk/event-tickets/81778?catID=43345"
  },
  {
+  "id": "2027-02-09-wigmore-hall-voces-suaves-ensemble-ad-fontes-carissimi-and-c",
+  "date": "2027-02-09",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Choral & carols",
+  "title": "Voces Suaves & Ensemble Ad Fontes: Carissimi and Charpentier",
+  "performers": "Voces Suaves; Ensemble Ad Fontes",
+  "programme": "Carissimi and Charpentier",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702091930"
+ },
+ {
+  "id": "2027-02-10-wigmore-hall-jordi-savall-hesp-rion-xxi-musica-nova",
+  "date": "2027-02-10",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Jordi Savall & Hespèrion XXI: Musica Nova",
+  "performers": "Jordi Savall (viol); Hespèrion XXI",
+  "programme": "Venetian influences on musical Europe, 1500–1700",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702101300"
+ },
+ {
   "id": "2027-02-10-1901-bridget-yee-piano",
   "date": "2027-02-10",
   "end_date": null,
@@ -2798,6 +2952,20 @@
   "programme": "",
   "note": "BBC Radio 3 lunchtime",
   "url": "https://www.lso.co.uk/whats-on/mahan-esfahani-friends-solo-concert-11-feb-27/"
+ },
+ {
+  "id": "2027-02-11-wigmore-hall-jordi-savall-hesp-rion-xxi-musica-nova",
+  "date": "2027-02-11",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Jordi Savall & Hespèrion XXI: Musica Nova",
+  "performers": "Jordi Savall (viol); Hespèrion XXI",
+  "programme": "Venetian influences on musical Europe, 1500–1700",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702111300"
  },
  {
   "id": "2027-02-11-st-free-lunchtime-trio-kurt-g",
@@ -3346,6 +3514,20 @@
   "url": "https://www.lso.co.uk/whats-on/fidelio-orchestra-triple-beethoven/"
  },
  {
+  "id": "2027-02-20-st-bartholomew-s-hospital-great-hall-london-handel-festival-",
+  "date": "2027-02-20",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:00",
+  "venue": "St Bartholomew's Hospital (Great Hall)",
+  "category": "Orchestral",
+  "title": "London Handel Festival: Il Pomo d'Oro & Emelyanychev",
+  "performers": "Il Pomo d'Oro; Maxim Emelyanychev; Ivan Podyomov (oboe)",
+  "programme": "Handel",
+  "note": "",
+  "url": "https://www.continuoconnect.com/events/il-pomo-doro-and-emelyanychev-london-handel-festival-2027"
+ },
+ {
   "id": "2027-02-20-milton-robert-levin-in-residence-bach-rei",
   "date": "2027-02-20",
   "end_date": null,
@@ -3470,6 +3652,20 @@
   "programme": "Beethoven: Sonatas Nos.5, 19, 20, 22, 23 'Appassionata'",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202702221930"
+ },
+ {
+  "id": "2027-02-23-the-charterhouse-london-handel-festival-lunchtime-at-the-cha",
+  "date": "2027-02-23",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "The Charterhouse",
+  "category": "Chamber & recitals",
+  "title": "London Handel Festival: Lunchtime at the Charterhouse — The Portrait Players",
+  "performers": "The Portrait Players",
+  "programme": "Handel and contemporaries",
+  "note": "",
+  "url": "https://www.continuoconnect.com/events/the-portrait-players-lunchtime-at-the-charterhouse-london-handel-festival-2027"
  },
  {
   "id": "2027-02-23-wigmore-igor-levit-beethoven-sonatas-4-4",
@@ -3598,6 +3794,20 @@
   "url": "https://www.lse.ac.uk/events/matteo-cimatti-and-francesco-granata"
  },
  {
+  "id": "2027-02-26-wigmore-hall-spunicunifait-mozart-string-quintets",
+  "date": "2027-02-26",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Spunicunifait: Mozart String Quintets",
+  "performers": "Spunicunifait",
+  "programme": "Mozart: String Quintets",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702261300"
+ },
+ {
   "id": "2027-02-26-st-lmp-vaughan-williams-s-fantasia",
   "date": "2027-02-26",
   "end_date": null,
@@ -3640,6 +3850,20 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202702261930"
  },
  {
+  "id": "2027-02-27-wigmore-hall-spunicunifait-mozart-string-quintets",
+  "date": "2027-02-27",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Spunicunifait: Mozart String Quintets",
+  "performers": "Spunicunifait",
+  "programme": "Mozart: String Quintets",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702271300"
+ },
+ {
   "id": "2027-02-27-milton-quatuor-diotima-beethoven-ligeti",
   "date": "2027-02-27",
   "end_date": null,
@@ -3680,6 +3904,20 @@
   "programme": "Scarlatti, Bach Partita No.4, Chopin Mazurkas Op.50, Fantasy, Scherzo No.2",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202702271930"
+ },
+ {
+  "id": "2027-02-28-wigmore-hall-spunicunifait-mozart-string-quintets",
+  "date": "2027-02-28",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Spunicunifait: Mozart String Quintets",
+  "performers": "Spunicunifait",
+  "programme": "Mozart: String Quintets",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702281130"
  },
  {
   "id": "2027-02-28-royal-beethoven-2-tavener-s-the-protecti",
@@ -3794,6 +4032,34 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703021300"
  },
  {
+  "id": "2027-03-02-the-charterhouse-london-handel-festival-lunchtime-at-the-cha",
+  "date": "2027-03-02",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "The Charterhouse",
+  "category": "Chamber & recitals",
+  "title": "London Handel Festival: Lunchtime at the Charterhouse — Handel Singing Competition finalists",
+  "performers": "2026 International Handel Singing Competition finalists",
+  "programme": "Handel",
+  "note": "",
+  "url": "https://www.continuoconnect.com/events/2026-international-handel-singing-competition-finalists-lunchtime-at-the-charterhouse-london-handel-festival-2027"
+ },
+ {
+  "id": "2027-03-02-handel-hendrix-house-handel-s-salon-nathaniel-mander-musical",
+  "date": "2027-03-02",
+  "end_date": null,
+  "kind": "concert",
+  "time": "18:00",
+  "venue": "Handel Hendrix House",
+  "category": "Chamber & recitals",
+  "title": "Handel's Salon: Nathaniel Mander — Musical Labyrinths",
+  "performers": "Nathaniel Mander (harpsichord)",
+  "programme": "Handel fugues; Bach: Well-Tempered Clavier (extracts); Kirnberger preludes and fugues",
+  "note": "",
+  "url": "https://handelhendrix.org/events/handels-salon-with-nathaniel-mander-handel-through-mozarts-eyes-2-2"
+ },
+ {
   "id": "2027-03-02-cadogan-london-firebird-orchestra-15-yea",
   "date": "2027-03-02",
   "end_date": null,
@@ -3904,6 +4170,20 @@
   "programme": "Vaughan Williams Songs of Travel, Dove, Schoenberg Op.2, Mahler Lieder eines fahrenden Gesellen",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703031930"
+ },
+ {
+  "id": "2027-03-04-st-george-s-hanover-square-london-handel-festival-arcangelo-",
+  "date": "2027-03-04",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:00",
+  "venue": "St George's, Hanover Square",
+  "category": "Chamber & recitals",
+  "title": "London Handel Festival: Arcangelo: A Handelian Love Story",
+  "performers": "Arcangelo; Jonathan Cohen",
+  "programme": "Handel",
+  "note": "",
+  "url": "https://www.continuoconnect.com/events/arcangelo-a-handelian-love-story-london-handel-festival-2027"
  },
  {
   "id": "2027-03-04-royal-beethoven-3-lindberg-s-violin-conc",
@@ -4074,6 +4354,20 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703051930"
  },
  {
+  "id": "2027-03-05-st-martin-in-the-fields-echo-vocal-ensemble-cozzolani-unboun",
+  "date": "2027-03-05",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "St Martin-in-the-Fields",
+  "category": "Choral & carols",
+  "title": "Echo Vocal Ensemble: Cozzolani Unbound!",
+  "performers": "Echo Vocal Ensemble; Sarah Latto",
+  "programme": "Cozzolani: Magnificat primo, Dixit Dominus and more; new works by Héloïse Werner, Shruthi Rajasekar and Anna Rocławska-Musiałczyk",
+  "note": "",
+  "url": "https://www.continuoconnect.com/events/cozzolani-unbound-echo-vocal-ensemble-london-march-2027"
+ },
+ {
   "id": "2027-03-05-royal-il-trittico",
   "date": "2027-03-05",
   "end_date": "2027-03-18",
@@ -4158,6 +4452,20 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703071130"
  },
  {
+  "id": "2027-03-07-stationers-hall-london-handel-festival-arcangelo-new-ensembl",
+  "date": "2027-03-07",
+  "end_date": null,
+  "kind": "concert",
+  "time": "16:00",
+  "venue": "Stationers' Hall",
+  "category": "Chamber & recitals",
+  "title": "London Handel Festival: Arcangelo New Ensemblists",
+  "performers": "Arcangelo New Ensemblists",
+  "programme": "Handel",
+  "note": "",
+  "url": "https://www.continuoconnect.com/events/arcangelo-new-ensemblists-london-handel-festival-2027"
+ },
+ {
   "id": "2027-03-07-conway-hall-sunday-concerts-engegard-quartet",
   "date": "2027-03-07",
   "end_date": null,
@@ -4226,6 +4534,34 @@
   "programme": "",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703081930"
+ },
+ {
+  "id": "2027-03-09-the-charterhouse-london-handel-festival-lunchtime-at-the-cha",
+  "date": "2027-03-09",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "The Charterhouse",
+  "category": "Chamber & recitals",
+  "title": "London Handel Festival: Lunchtime at the Charterhouse — Florilegium",
+  "performers": "Florilegium",
+  "programme": "Handel",
+  "note": "",
+  "url": "https://www.continuoconnect.com/events/florilegium-lunchtime-at-the-charterhouse-london-handel-festival-2027"
+ },
+ {
+  "id": "2027-03-09-handel-hendrix-house-handel-s-salon-palisander-the-cryes-of-",
+  "date": "2027-03-09",
+  "end_date": null,
+  "kind": "concert",
+  "time": "18:00",
+  "venue": "Handel Hendrix House",
+  "category": "Chamber & recitals",
+  "title": "Handel's Salon: Palisander — The Cryes of London",
+  "performers": "Palisander (recorder quartet)",
+  "programme": "Handel, Purcell, Dowland, Holst and others",
+  "note": "",
+  "url": "https://handelhendrix.org/events/handels-salon-with-palisander"
  },
  {
   "id": "2027-03-09-cadogan-rpo-beethoven-200-ii",
@@ -4408,5 +4744,19 @@
   "programme": "",
   "note": "Second of two recitals this week (also 10 March)",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703121930"
+ },
+ {
+  "id": "2027-03-12-st-martin-in-the-fields-the-gesualdo-six-bill-barclay-death-",
+  "date": "2027-03-12",
+  "end_date": null,
+  "kind": "concert",
+  "time": "20:00",
+  "venue": "St Martin-in-the-Fields",
+  "category": "Choral & carols",
+  "title": "The Gesualdo Six & Bill Barclay: Death of Gesualdo",
+  "performers": "The Gesualdo Six; Owain Park; Bill Barclay (director); six dancers",
+  "programme": "Gesualdo (theatrical concert)",
+  "note": "Also 13 March, 7pm",
+  "url": "https://www.stmartin-in-the-fields.org/whats-on/the-gesualdo-six-and-bill-barclay-death-of-gesualdo/"
  }
 ]
