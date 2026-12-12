@@ -266,6 +266,20 @@
   "url": "https://www.stmartinsvoices.com/event-details-registration/a-renaissance-christmas"
  },
  {
+  "id": "2026-12-14-st-michaels-cornhill-lessons-and-carols",
+  "date": "2026-12-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "St Michael's Cornhill",
+  "category": "Choral & carols",
+  "title": "Festival of Lessons & Carols",
+  "performers": "Choir of St Michael's Cornhill",
+  "programme": "Lessons and carols (King James Version readings)",
+  "note": "Free, no booking",
+  "url": "https://www.st-michaels.org.uk/carol-services/"
+ },
+ {
   "id": "2026-12-14-blackheath-lunchtime-recital-sara-trick",
   "date": "2026-12-14",
   "end_date": null,
@@ -1554,6 +1568,20 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202701021100"
  },
  {
+  "id": "2027-01-04-st-michaels-cornhill-organ-collyer",
+  "date": "2027-01-04",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "St Michael's Cornhill",
+  "category": "Chamber & recitals",
+  "title": "Lunchtime organ recital: Benjamin Collyer",
+  "performers": "Benjamin Collyer (organ, Manchester Cathedral)",
+  "programme": "Bach: Prelude & Fugue in E flat, BWV 552; In Dir ist Freude; Dupré: Cortège et Litanie, Nativité; Langlais: Pièce modale 1; Clara Schumann: Prelude in G minor; Demessieux: Te Deum",
+  "note": "Free, retiring collection",
+  "url": "https://www.st-michaels.org.uk/organ-recitals/"
+ },
+ {
   "id": "2027-01-04-wigmore-benjamin-appl-james-baillieu",
   "date": "2027-01-04",
   "end_date": null,
@@ -2014,6 +2042,20 @@
   "programme": "Beethoven: Egmont Overture; Dvořák: Violin Concerto; Mendelssohn: Symphony No. 3 'Scottish'",
   "note": "Sold out",
   "url": "https://cadoganhall.com/whats-on/academy-of-st-martin-in-the-fields-and-joshua-bell-perform-dvorak-and-mendelssohn/"
+ },
+ {
+  "id": "2027-01-18-st-michaels-cornhill-organ-hogan",
+  "date": "2027-01-18",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "St Michael's Cornhill",
+  "category": "Chamber & recitals",
+  "title": "Lunchtime organ recital: Simon Hogan",
+  "performers": "Simon Hogan (organ, Southwark Cathedral)",
+  "programme": "Ayres: Toccata; Saint-Saëns: Prelude & Fugue in B; Bach: Allein Gott, BWV 676; Cheryl Frances-Hoad: 2 Voluntaries; Willan: Introduction, Passacaglia & Fugue",
+  "note": "Free, retiring collection",
+  "url": "https://www.st-michaels.org.uk/organ-recitals/"
  },
  {
   "id": "2027-01-18-wigmore-avi-avital",
