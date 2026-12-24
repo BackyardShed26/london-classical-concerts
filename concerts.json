@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-12-all-all-souls-carols",
-  "date": "2026-12-12",
-  "end_date": "2026-12-23",
-  "kind": "run",
-  "time": "various",
-  "venue": "All Souls Langham Place",
-  "category": "Choral & carols",
-  "title": "All Souls Carols",
-  "performers": "Live choir and orchestra with soloists",
-  "programme": "Hour-long carol services at 3.30, 5.30 and 7.30pm on 12, 13, 16, 17, 19, 20, 22 and 23 Dec",
-  "note": "Free; arrive early",
-  "url": "https://www.carolservice.com/"
- },
- {
   "id": "2026-12-13-royal-the-magic-flute",
   "date": "2026-12-13",
   "end_date": "2027-02-17",
@@ -40,62 +26,6 @@
   "programme": "Sing-along carols, 15 performances",
   "note": "Run of 15 performances",
   "url": "https://www.rpo.co.uk/tickets-memberships/event/2026/carols-at-the-royal-albert-hall"
- },
- {
-  "id": "2026-12-23-st-christmas-carol-service",
-  "date": "2026-12-23",
-  "end_date": null,
-  "kind": "concert",
-  "time": "16:00",
-  "venue": "St Paul's Cathedral",
-  "category": "Choral & carols",
-  "title": "Christmas Carol Service",
-  "performers": "St Paul's Cathedral Choir",
-  "programme": "Lessons and Carols",
-  "note": "Free with ticket",
-  "url": "https://www.stpauls.co.uk/whats-on/christmas-carol-service-3"
- },
- {
-  "id": "2026-12-23-westminster-service-of-lessons-and-carol",
-  "date": "2026-12-23",
-  "end_date": null,
-  "kind": "concert",
-  "time": "18:00",
-  "venue": "Westminster Abbey",
-  "category": "Choral & carols",
-  "title": "Service of Lessons and Carols",
-  "performers": "Choir of Westminster Abbey",
-  "programme": "Lessons and Carols",
-  "note": "Free, booking required",
-  "url": "https://www.westminster-abbey.org/abbey-events/advent-and-christmas/2026/december/lessons-carols-abbey-2026"
- },
- {
-  "id": "2026-12-23-smith-handel-s-messiah",
-  "date": "2026-12-23",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:00",
-  "venue": "Smith Square Hall",
-  "category": "Choral & carols",
-  "title": "Handel's Messiah",
-  "performers": "Polyphony; Orchestra of the Age of Enlightenment; Stephen Layton; Hilary Cronin; Helen Charlston; Iestyn Davies; James Gilchrist; Neal Davies",
-  "programme": "Handel Messiah",
-  "note": "Christmas Festival",
-  "url": "https://www.sinfoniasmithsq.org.uk/event/handels-messiah-2026/"
- },
- {
-  "id": "2026-12-23-wigmore-dunedin-consort",
-  "date": "2026-12-23",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Wigmore Hall",
-  "category": "Choral & carols",
-  "title": "Dunedin Consort",
-  "performers": "Dunedin Consort; John Butt; Lucy Crowe; Joanna Songi; Sarah Anne Champion; Guy Cutting; Chris Webb",
-  "programme": "",
-  "note": "",
-  "url": "https://www.wigmore-hall.org.uk/whats-on/202612231930"
  },
  {
   "id": "2026-12-24-st-christmas-carol-service",
@@ -404,6 +334,20 @@
   "programme": "Traditional South American songs",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202701061930"
+ },
+ {
+  "id": "2027-01-07-foundling-fellow-recital-gatti-comini-pasquariello",
+  "date": "2027-01-07",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Foundling Museum",
+  "category": "Chamber & recitals",
+  "title": "Philharmonia Fellow Lunchtime Recital",
+  "performers": "Clara Gatti Comini (harp); Alexia Pasquariello (flute); Philharmonia Orchestra fellows",
+  "programme": "",
+  "note": "Free with museum admission",
+  "url": "https://philharmonia.co.uk/whats-on/foundling-museum-fellow-lunchtime-recital-13/"
  },
  {
   "id": "2027-01-07-barbican-john-adams-at-80",
@@ -1748,6 +1692,20 @@
   "programme": "",
   "note": "BBC Radio 3 lunchtime",
   "url": "https://www.lso.co.uk/whats-on/mahan-esfahani-friends-mahan-esfahani-and-tamsin-waley-cohen-4-feb-27/"
+ },
+ {
+  "id": "2027-02-04-foundling-fellow-recital-beniston",
+  "date": "2027-02-04",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Foundling Museum",
+  "category": "Chamber & recitals",
+  "title": "Philharmonia Fellow Lunchtime Recital",
+  "performers": "Annabel Beniston (double bass); Philharmonia Orchestra fellows",
+  "programme": "",
+  "note": "Free with museum admission",
+  "url": "https://philharmonia.co.uk/whats-on/foundling-museum-fellow-lunchtime-recital-14/"
  },
  {
   "id": "2027-02-04-st-free-lunchtime-piano-duet",
@@ -3470,6 +3428,20 @@
   "programme": "Vaughan Williams Songs of Travel, Dove, Schoenberg Op.2, Mahler Lieder eines fahrenden Gesellen",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703031930"
+ },
+ {
+  "id": "2027-03-04-foundling-fellow-recital-bulyha",
+  "date": "2027-03-04",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Foundling Museum",
+  "category": "Chamber & recitals",
+  "title": "Philharmonia Fellow Lunchtime Recital",
+  "performers": "Stefan Bulyha (clarinet); Philharmonia Orchestra fellows",
+  "programme": "",
+  "note": "Free with museum admission",
+  "url": "https://philharmonia.co.uk/whats-on/foundling-museum-fellow-lunchtime-recital-15/"
  },
  {
   "id": "2027-03-04-london-trial-by-jury-the-zoo",
