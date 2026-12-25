@@ -14,90 +14,6 @@
   "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar"
  },
  {
-  "id": "2026-12-19-royal-carols-at-the-royal-albert-hall",
-  "date": "2026-12-19",
-  "end_date": "2026-12-24",
-  "kind": "run",
-  "time": "various",
-  "venue": "Royal Albert Hall",
-  "category": "Choral & carols",
-  "title": "Carols at the Royal Albert Hall",
-  "performers": "Royal Philharmonic Orchestra; Royal Choral Society; National Youth Choir; British Imperial Military Band; Richard Cooke; Nicholas Chalmers; Jess Gillam (presenter)",
-  "programme": "Sing-along carols, 15 performances",
-  "note": "Run of 15 performances",
-  "url": "https://www.rpo.co.uk/tickets-memberships/event/2026/carols-at-the-royal-albert-hall"
- },
- {
-  "id": "2026-12-24-st-christmas-carol-service",
-  "date": "2026-12-24",
-  "end_date": null,
-  "kind": "concert",
-  "time": "16:00",
-  "venue": "St Paul's Cathedral",
-  "category": "Choral & carols",
-  "title": "Christmas Carol Service",
-  "performers": "St Paul's Cathedral Choir",
-  "programme": "Lessons and Carols",
-  "note": "Free with ticket",
-  "url": "https://www.stpauls.co.uk/whats-on/christmas-carol-service-4"
- },
- {
-  "id": "2026-12-24-westminster-service-of-lessons-and-carol",
-  "date": "2026-12-24",
-  "end_date": null,
-  "kind": "concert",
-  "time": "16:00",
-  "venue": "Westminster Abbey",
-  "category": "Choral & carols",
-  "title": "Service of Lessons and Carols",
-  "performers": "Choir of Westminster Abbey",
-  "programme": "Lessons and Carols",
-  "note": "Free, booking required",
-  "url": "https://www.westminster-abbey.org/abbey-events/advent-and-christmas/2026/december/lessons-carols-abbey-2026"
- },
- {
-  "id": "2026-12-24-st-sing-choirs-of-angels",
-  "date": "2026-12-24",
-  "end_date": null,
-  "kind": "concert",
-  "time": "16:30",
-  "venue": "St Bride's, Fleet Street",
-  "category": "Choral & carols",
-  "title": "Sing Choirs of Angels",
-  "performers": "St Bride's Choir",
-  "programme": "Christmas Eve carols, Praetorius to Helen Neeves",
-  "note": "Free; early-admission registration available",
-  "url": "https://www.stbrides.com/events/sing-choirs-of-angels/"
- },
- {
-  "id": "2026-12-24-st-service-of-lessons-and-carols",
-  "date": "2026-12-24",
-  "end_date": null,
-  "kind": "concert",
-  "time": "18:00",
-  "venue": "St Margaret's Church, Westminster",
-  "category": "Choral & carols",
-  "title": "Service of Lessons and Carols",
-  "performers": "",
-  "programme": "Lessons and Carols",
-  "note": "Free, no booking required; choir for this service not named on the page",
-  "url": "https://www.westminster-abbey.org/abbey-events/advent-and-christmas/2026/december/lessons-carols-abbey-2026"
- },
- {
-  "id": "2026-12-24-london-midnight-mass-of-christmas-with-o",
-  "date": "2026-12-24",
-  "end_date": null,
-  "kind": "concert",
-  "time": "23:30",
-  "venue": "London Oratory",
-  "category": "Choral & carols",
-  "title": "Midnight Mass of Christmas (with orchestra)",
-  "performers": "Choir of the London Oratory; orchestra",
-  "programme": "Mozart Coronation Mass K.317; Handel 'For unto us'; Victoria; Vierne Final",
-  "note": "Christmas carols and Midnight Mass with Choir and Orchestra",
-  "url": "https://www.bromptonoratory.co.uk/blog/music-for-december-2026"
- },
- {
   "id": "2026-12-25-london-christmas-day-solemn-mass",
   "date": "2026-12-25",
   "end_date": null,
@@ -3430,20 +3346,6 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703031930"
  },
  {
-  "id": "2027-03-04-foundling-fellow-recital-bulyha",
-  "date": "2027-03-04",
-  "end_date": null,
-  "kind": "concert",
-  "time": "13:00",
-  "venue": "Foundling Museum",
-  "category": "Chamber & recitals",
-  "title": "Philharmonia Fellow Lunchtime Recital",
-  "performers": "Stefan Bulyha (clarinet); Philharmonia Orchestra fellows",
-  "programme": "",
-  "note": "Free with museum admission",
-  "url": "https://philharmonia.co.uk/whats-on/foundling-museum-fellow-lunchtime-recital-15/"
- },
- {
   "id": "2027-03-04-london-trial-by-jury-the-zoo",
   "date": "2027-03-04",
   "end_date": "2027-03-12",
@@ -3470,6 +3372,20 @@
   "programme": "Rameau",
   "note": "Run",
   "url": "https://www.rbo.org.uk/production/les-boreades-rb-schlather"
+ },
+ {
+  "id": "2027-03-04-foundling-fellow-recital-bulyha",
+  "date": "2027-03-04",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Foundling Museum",
+  "category": "Chamber & recitals",
+  "title": "Philharmonia Fellow Lunchtime Recital",
+  "performers": "Stefan Bulyha (clarinet); Philharmonia Orchestra fellows",
+  "programme": "",
+  "note": "Free with museum admission",
+  "url": "https://philharmonia.co.uk/whats-on/foundling-museum-fellow-lunchtime-recital-15/"
  },
  {
   "id": "2027-03-04-st-free-lunchtime-maria-linares",
@@ -4438,6 +4354,20 @@
   "url": "https://www.lso.co.uk/whats-on/half-six-fix-shostakovich-8-17-mar-27/"
  },
  {
+  "id": "2027-03-17-st-the-sixteen-the-choral-pilgrimage-202",
+  "date": "2027-03-17",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:00",
+  "venue": "St James's Piccadilly",
+  "category": "Choral & carols",
+  "title": "The Sixteen: The Choral Pilgrimage 2027 — Into Paradise",
+  "performers": "The Sixteen; Harry Christophers (conductor)",
+  "programme": "Weelkes, Sheppard (Te Deum, Audivi vocem), Howells: Requiem, Galina Grigorjeva and Lucy Walker: In paradisum (new commission)",
+  "note": "",
+  "url": "https://thesixteen.com/event/the-choral-pilgrimage-2027-london/"
+ },
+ {
   "id": "2027-03-17-cadogan-young-musicians-symphony-orchest",
   "date": "2027-03-17",
   "end_date": null,
@@ -4464,6 +4394,20 @@
   "programme": "Rodrigo: Concierto de Aranjuez",
   "note": "",
   "url": "https://lpo.org.uk/event/concierto-de-aranjuez/"
+ },
+ {
+  "id": "2027-03-17-wigmore-paula-murrihy-tanya-blaich",
+  "date": "2027-03-17",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Paula Murrihy & Tanya Blaich",
+  "performers": "Paula Murrihy (mezzo-soprano); Tanya Blaich (piano)",
+  "programme": "Songs by Ina Boyle, Brahms, Mahler (Des Knaben Wunderhorn), Sibelius (5 Songs Op. 37), Grieg (6 Songs Op. 48), Britten, Larchet and Irish traditional songs",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703171930"
  },
  {
   "id": "2027-03-18-st-giles-free-lunchtime-suma-quartet-alice-abram",
@@ -4536,6 +4480,48 @@
   "url": "https://englishtouringopera.org.uk/productions/orpheus-and-eurydice"
  },
  {
+  "id": "2027-03-19-wigmore-boris-giltburg-piano-recital",
+  "date": "2027-03-19",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Boris Giltburg piano recital",
+  "performers": "Boris Giltburg (piano)",
+  "programme": "Prokofiev: Visions fugitives; Schumann: Carnaval; Musorgsky: Pictures from an Exhibition",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703191930"
+ },
+ {
+  "id": "2027-03-20-wigmore-arditti-quartet-jake-arditti",
+  "date": "2027-03-20",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Arditti Quartet & Jake Arditti",
+  "performers": "Arditti Quartet; Jake Arditti (countertenor)",
+  "programme": "Cathy Milliken: In Speak (UK premiere); Isabel Mundry: Lost Voices (UK premiere); Andrzej Kwieciński: \"Opulenza!\" (world premiere)",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703201300"
+ },
+ {
+  "id": "2027-03-20-cadogan-chelsea-opera-group-weber-der-fr",
+  "date": "2027-03-20",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:00",
+  "venue": "Cadogan Hall",
+  "category": "Opera",
+  "title": "Chelsea Opera Group: Weber Der Freischütz",
+  "performers": "Chelsea Opera Group",
+  "programme": "Weber: Der Freischütz",
+  "note": "",
+  "url": "https://cadoganhall.com/whats-on/chelsea-opera-group-weber-der-freischutz/"
+ },
+ {
   "id": "2027-03-20-rfh-lpo-roots-and-revolutions",
   "date": "2027-03-20",
   "end_date": null,
@@ -4548,6 +4534,34 @@
   "programme": "Ligeti, Shostakovich and Bartók",
   "note": "",
   "url": "https://lpo.org.uk/event/roots-and-revolutions/"
+ },
+ {
+  "id": "2027-03-20-wigmore-will-liverman-myra-huang",
+  "date": "2027-03-20",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Will Liverman & Myra Huang",
+  "performers": "Will Liverman (baritone); Myra Huang (piano)",
+  "programme": "Price, Poulenc (4 poèmes de Guillaume Apollinaire), Loewe, Liverman: Four Private Parables, Rachmaninov, spirituals",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703201930"
+ },
+ {
+  "id": "2027-03-21-wigmore-orsino-ensemble",
+  "date": "2027-03-21",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Orsino Ensemble",
+  "performers": "Orsino Ensemble",
+  "programme": "Mendelssohn: A Midsummer Night's Dream (arr. wind quintet); Ravel: Le tombeau de Couperin (selection, arr.); Françaix: Wind Quintet No. 1",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703211130"
  },
  {
   "id": "2027-03-21-rfh-rpo-rachmaninoff-symphonic-dances",
@@ -4634,6 +4648,20 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703221930"
  },
  {
+  "id": "2027-03-22-cadogan-goldsmiths-choral-union-a-child",
+  "date": "2027-03-22",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Cadogan Hall",
+  "category": "Choral & carols",
+  "title": "Goldsmiths Choral Union: A Child of Our Time",
+  "performers": "Goldsmiths Choral Union; Sir Willard White",
+  "programme": "Tippett: A Child of Our Time",
+  "note": "",
+  "url": "https://cadoganhall.com/whats-on/goldsmiths-choral-union-a-child-of-our-time/"
+ },
+ {
   "id": "2027-03-23-wigmore-hall-nathan-amaral-jonathan-ware",
   "date": "2027-03-23",
   "end_date": null,
@@ -4646,6 +4674,20 @@
   "programme": "Bosísio Aboio e Dança Negra; Cassadó Violin Sonata; Villa-Lobos Élégie, Violin Sonata No.3",
   "note": "YCAT Lunchtime Series",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703231300"
+ },
+ {
+  "id": "2027-03-23-cadogan-handel-messiah",
+  "date": "2027-03-23",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:00",
+  "venue": "Cadogan Hall",
+  "category": "Choral & carols",
+  "title": "Handel: Messiah",
+  "performers": "City of London Choir; The Hanover Band; Daniel Hyde (conductor); Hilary Cronin; Alasdair Austin; Harry Gant; Daniel D'Souza",
+  "programme": "Handel: Messiah",
+  "note": "",
+  "url": "https://cadoganhall.com/whats-on/handels-messiah-with-city-of-london-choir/"
  },
  {
   "id": "2027-03-23-wigmore-hall-les-talens-lyriques-le-ons-de-t-n-bre",
@@ -4674,5 +4716,75 @@
   "programme": "Whyte Christe qui lux est IV; Chilcott My Prayer; Byrd Ne irascaris, Domine; Stainer God So Loved the World; Casals O vos omnes; Richter On the Nature of Daylight; Poulenc Lenten motets; Owain Park Canticles for a Passion (world premiere)",
   "note": "",
   "url": "https://www.continuoconnect.com/events/holy-week-with-tenebrae-london-march-2027"
+ },
+ {
+  "id": "2027-03-24-wigmore-daniel-barenboim-boulez-ensemble",
+  "date": "2027-03-24",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Daniel Barenboim & Boulez Ensemble",
+  "performers": "Boulez Ensemble; Daniel Barenboim (conductor)",
+  "programme": "Boulez: Dérive 1; Mozart: Serenade in B flat K361 \"Gran Partita\"",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703241300"
+ },
+ {
+  "id": "2027-03-24-wigmore-solomon-s-knot-zelenka",
+  "date": "2027-03-24",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Choral & carols",
+  "title": "Solomon's Knot: Zelenka",
+  "performers": "Solomon's Knot",
+  "programme": "Zelenka: Miserere ZWV 57; Statio quadruplex pro processione Theophorica ZWV 158; Hipocondrie à 7 ZWV 187; Miserere ZWV 56",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703241930"
+ },
+ {
+  "id": "2027-03-24-royal-mitsuko-uchida-plays-beethoven",
+  "date": "2027-03-24",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Royal Festival Hall",
+  "category": "Orchestral",
+  "title": "Mitsuko Uchida plays Beethoven",
+  "performers": "London Philharmonic Orchestra; Vladimir Jurowski (conductor); Mitsuko Uchida (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://lpo.org.uk/event/mitsuko-uchida-plays-beethoven/"
+ },
+ {
+  "id": "2027-03-25-wigmore-louis-lortie-piano-recital",
+  "date": "2027-03-25",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Louis Lortie piano recital",
+  "performers": "Louis Lortie (piano)",
+  "programme": "Skryabin: 24 Preludes Op. 11; Piano Sonata No. 5; Le Poème de l'extase (transcr. Pavchinsky)",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703251930"
+ },
+ {
+  "id": "2027-03-25-royal-dvo-k-cello-concerto-with-sol-gabe",
+  "date": "2027-03-25",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Royal Festival Hall",
+  "category": "Orchestral",
+  "title": "Dvořák Cello Concerto with Sol Gabetta",
+  "performers": "Philharmonia Orchestra; Tugan Sokhiev (conductor); Sol Gabetta (cello)",
+  "programme": "Dvořák: Cello Concerto",
+  "note": "",
+  "url": "https://philharmonia.co.uk/whats-on/dvorak-cello-concerto-with-sol-gabetta/"
  }
 ]
