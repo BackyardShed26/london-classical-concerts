@@ -14,20 +14,6 @@
   "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar"
  },
  {
-  "id": "2026-12-25-london-christmas-day-solemn-mass",
-  "date": "2026-12-25",
-  "end_date": null,
-  "kind": "concert",
-  "time": "11:00",
-  "venue": "London Oratory",
-  "category": "Choral & carols",
-  "title": "Christmas Day Solemn Mass",
-  "performers": "Choir of the London Oratory",
-  "programme": "Mozart Spatzenmesse K.220; Sheppard Verbum caro; A. Gabrieli",
-  "note": "Sung Latin Mass",
-  "url": "https://www.bromptonoratory.co.uk/blog/music-for-december-2026"
- },
- {
   "id": "2026-12-27-barbican-the-planets",
   "date": "2026-12-27",
   "end_date": null,
@@ -4760,6 +4746,20 @@
   "url": "https://lpo.org.uk/event/mitsuko-uchida-plays-beethoven/"
  },
  {
+  "id": "2027-03-25-burgh-house-consone-quartet-late-quartets",
+  "date": "2027-03-25",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:00",
+  "venue": "Burgh House",
+  "category": "Chamber & recitals",
+  "title": "Consone Quartet: Late Quartets",
+  "performers": "Consone Quartet",
+  "programme": "Late Quartets",
+  "note": "Vermeer Chamber Concerts, Burgh House, Hampstead NW3",
+  "url": "https://www.continuoconnect.com/events/consone-quartet-late-quartets-burgh-house-london-2027"
+ },
+ {
   "id": "2027-03-25-wigmore-louis-lortie-piano-recital",
   "date": "2027-03-25",
   "end_date": null,
@@ -4786,5 +4786,75 @@
   "programme": "Dvořák: Cello Concerto",
   "note": "",
   "url": "https://philharmonia.co.uk/whats-on/dvorak-cello-concerto-with-sol-gabetta/"
+ },
+ {
+  "id": "2027-03-26-rfh-bach-choir-st-matthew-passion",
+  "date": "2027-03-26",
+  "end_date": null,
+  "kind": "concert",
+  "time": "14:30",
+  "venue": "Royal Festival Hall",
+  "category": "Choral & carols",
+  "title": "The Bach Choir: St Matthew Passion",
+  "performers": "The Bach Choir; London Youth Choir; Florilegium; David Hill (conductor); Ed Lyon (Evangelist); James Platt (Christ); Carolyn Sampson (soprano); Reginald Mobley (countertenor); Benjamin Hulett (tenor); Gareth Brynmor John (bass)",
+  "programme": "Bach St Matthew Passion (sung in English)",
+  "note": "Good Friday",
+  "url": "https://www.southbankcentre.co.uk/whats-on/the-bach-choir-st-matthew-passion/"
+ },
+ {
+  "id": "2027-03-26-barbican-aam-handel-brockes-passion",
+  "date": "2027-03-26",
+  "end_date": null,
+  "kind": "concert",
+  "time": "15:00",
+  "venue": "Barbican Hall",
+  "category": "Choral & carols",
+  "title": "AAM: Handel Brockes-Passion",
+  "performers": "Academy of Ancient Music; Laurence Cummings (director, harpsichord); Elizabeth Watts (soprano); Claire Lees (soprano); Jake Ingbar (countertenor); Christopher Willoughby (tenor); Stuart Jackson (tenor); Edward Grint (bass)",
+  "programme": "Handel Brockes-Passion",
+  "note": "Good Friday; sung in German with English titles",
+  "url": "https://www.barbican.org.uk/whats-on/2027/event/handel-brockes-passion"
+ },
+ {
+  "id": "2027-03-26-st-georges-hanover-square-lhf-bach-st-matthew-passion",
+  "date": "2027-03-26",
+  "end_date": null,
+  "kind": "concert",
+  "time": "16:00",
+  "venue": "St George's, Hanover Square",
+  "category": "Choral & carols",
+  "title": "London Handel Festival: Bach St Matthew Passion",
+  "performers": "London Handel Orchestra",
+  "programme": "Bach St Matthew Passion BWV 244 (sung in German)",
+  "note": "Good Friday Vespers, with sermon and congregational hymns",
+  "url": "https://www.continuoconnect.com/events/london-handel-orchestra-bach-st-matthew-passion-london-handel-festival-2027"
+ },
+ {
+  "id": "2027-03-26-wigmore-fretwork-theile-st-matthew-passion",
+  "date": "2027-03-26",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Choral & carols",
+  "title": "Fretwork: Johann Theile St Matthew Passion",
+  "performers": "Fretwork; Richard Boothby (director); Jan Kobow (Evangelist); Jimmy Holliday (Jesus); Lucy Cox (soprano); Eleanor Minnie (soprano); Elisabeth Paul (alto); Simon Wall (tenor); Tom Herring (bass); Silas Wollston (organ)",
+  "programme": "Johann Theile St Matthew Passion",
+  "note": "Early Music at Wigmore Hall",
+  "url": "https://www.continuoconnect.com/events/johann-theile-st-matthew-passion-26-march-2027"
+ },
+ {
+  "id": "2027-03-26-st-martin-in-the-fields-asmf-bach-st-john-passion",
+  "date": "2027-03-26",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "St Martin-in-the-Fields",
+  "category": "Choral & carols",
+  "title": "Academy of St Martin in the Fields: Bach St John Passion",
+  "performers": "Academy of St Martin in the Fields; St Martin's Voices",
+  "programme": "Bach St John Passion",
+  "note": "Good Friday",
+  "url": "https://www.stmartin-in-the-fields.org/whats-on/bach-st-john-passion-by-candlelight/"
  }
 ]
