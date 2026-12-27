@@ -4856,5 +4856,33 @@
   "programme": "Bach St John Passion",
   "note": "Good Friday",
   "url": "https://www.stmartin-in-the-fields.org/whats-on/bach-st-john-passion-by-candlelight/"
+ },
+ {
+  "id": "2027-03-27-wigmore-english-concert-bach-st-matthew-passion",
+  "date": "2027-03-27",
+  "end_date": null,
+  "kind": "concert",
+  "time": "15:00",
+  "venue": "Wigmore Hall",
+  "category": "Choral & carols",
+  "title": "The English Concert: Bach St Matthew Passion",
+  "performers": "The English Concert; Harry Bicket (director); Jonathan Hanley (Evangelist); Drew Santini (Jesus); Rachel Redmond (soprano); Sofia Kirwan-Baez (soprano); Rebecca Leggett (alto); Amy Holyland (alto); Philippe Durrant (tenor)",
+  "programme": "Bach St Matthew Passion",
+  "note": "Early Music at Wigmore Hall; sold out (per The English Concert)",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703271500"
+ },
+ {
+  "id": "2027-03-27-st-martin-in-the-fields-encyclopedie-pergolesi-stabat-mater",
+  "date": "2027-03-27",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "St Martin-in-the-Fields",
+  "category": "Choral & carols",
+  "title": "Ensemble l'Encyclopédie: Pergolesi Stabat Mater",
+  "performers": "Ensemble l'Encyclopédie; Florent Albrecht (director); Sandrine Piau (soprano); Stéphanie d'Oustrac (mezzo-soprano)",
+  "programme": "Hasse: Sinfonia in G minor Op.5 No.6, Salve Regina in G, Gentes Barbarae, Alta nubes illustrata; Pergolesi: Sinfonia in G minor, Stabat Mater",
+  "note": "",
+  "url": "https://www.continuoconnect.com/events/pergolesi-stabat-mater-ensemble-l'encyclop%C3%A9die-london-march-2027"
  }
 ]
