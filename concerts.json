@@ -14,34 +14,6 @@
   "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar"
  },
  {
-  "id": "2026-12-27-barbican-the-planets",
-  "date": "2026-12-27",
-  "end_date": null,
-  "kind": "concert",
-  "time": "15:00",
-  "venue": "Barbican Hall",
-  "category": "Orchestral",
-  "title": "The Planets",
-  "performers": "Philharmonia Orchestra; Lee Reynolds",
-  "programme": "Holst The Planets",
-  "note": "",
-  "url": "https://philharmonia.co.uk/whats-on/the-planets-barbican/"
- },
- {
-  "id": "2026-12-27-wigmore-leonore-piano-trio",
-  "date": "2026-12-27",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Wigmore Hall",
-  "category": "Chamber & recitals",
-  "title": "Leonore Piano Trio",
-  "performers": "Leonore Piano Trio",
-  "programme": "",
-  "note": "",
-  "url": "https://www.wigmore-hall.org.uk/whats-on/202612271930"
- },
- {
   "id": "2026-12-28-st-lunchtime-recital-alexander-tristan-h",
   "date": "2026-12-28",
   "end_date": null,
@@ -1986,6 +1958,20 @@
   "programme": "",
   "note": "Free; City Music Society",
   "url": "https://citymusicsociety.org/concerts/2027-02-11"
+ },
+ {
+  "id": "2027-02-11-royal-festival-hall-philharmonia-chamber-players-reich-at-90",
+  "date": "2027-02-11",
+  "end_date": null,
+  "kind": "concert",
+  "time": "18:00",
+  "venue": "Royal Festival Hall",
+  "category": "Chamber & recitals",
+  "title": "Philharmonia Chamber Players: Steve Reich at 90",
+  "performers": "Philharmonia Chamber Players; Philharmonia Orchestra percussion",
+  "programme": "Reich: Six Marimbas; Dance Patterns; Drumming Part 1",
+  "note": "Free (ticketed), 45 minutes; before the 7.30pm Beethoven 1 & Reich's Desert Music concert",
+  "url": "https://philharmonia.co.uk/whats-on/steve-reich-at-90/"
  },
  {
   "id": "2027-02-11-barbican-brett-dean-and-bart-k",
@@ -4620,20 +4606,6 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703221300"
  },
  {
-  "id": "2027-03-22-wigmore-hall-ning-feng-adrien-la-marca-julian-stec",
-  "date": "2027-03-22",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Wigmore Hall",
-  "category": "Chamber & recitals",
-  "title": "Ning Feng, Adrien La Marca, Julian Steckel & Frank Dupree",
-  "performers": "Ning Feng (violin); Adrien La Marca (viola); Julian Steckel (cello); Frank Dupree (piano)",
-  "programme": "Mahler Piano Quartet Movement in A minor; Mozart Piano Quartet No.1 K478; Schumann Piano Quartet Op.47",
-  "note": "",
-  "url": "https://www.wigmore-hall.org.uk/whats-on/202703221930"
- },
- {
   "id": "2027-03-22-cadogan-goldsmiths-choral-union-a-child",
   "date": "2027-03-22",
   "end_date": null,
@@ -4646,6 +4618,20 @@
   "programme": "Tippett: A Child of Our Time",
   "note": "",
   "url": "https://cadoganhall.com/whats-on/goldsmiths-choral-union-a-child-of-our-time/"
+ },
+ {
+  "id": "2027-03-22-wigmore-hall-ning-feng-adrien-la-marca-julian-stec",
+  "date": "2027-03-22",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Ning Feng, Adrien La Marca, Julian Steckel & Frank Dupree",
+  "performers": "Ning Feng (violin); Adrien La Marca (viola); Julian Steckel (cello); Frank Dupree (piano)",
+  "programme": "Mahler Piano Quartet Movement in A minor; Mozart Piano Quartet No.1 K478; Schumann Piano Quartet Op.47",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703221930"
  },
  {
   "id": "2027-03-23-wigmore-hall-nathan-amaral-jonathan-ware",
@@ -4676,20 +4662,6 @@
   "url": "https://cadoganhall.com/whats-on/handels-messiah-with-city-of-london-choir/"
  },
  {
-  "id": "2027-03-23-wigmore-hall-les-talens-lyriques-le-ons-de-t-n-bre",
-  "date": "2027-03-23",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Wigmore Hall",
-  "category": "Choral & carols",
-  "title": "Les Talens Lyriques: Leçons de Ténèbres",
-  "performers": "Les Talens Lyriques; Christophe Rousset (harpsichord, organ, director); Michèle Bréant (soprano); Marie Lys (soprano); Atsushi Sakaï (viola da gamba)",
-  "programme": "Charpentier: Seconde leçon du jeudi H103 and répons H117, H115, H126; Couperin: Leçons de Ténèbres pour le Mercredi Saint",
-  "note": "",
-  "url": "https://www.wigmore-hall.org.uk/whats-on/202703231930"
- },
- {
   "id": "2027-03-23-st-martin-in-the-fields-holy-week-with-tenebrae",
   "date": "2027-03-23",
   "end_date": null,
@@ -4702,6 +4674,20 @@
   "programme": "Whyte Christe qui lux est IV; Chilcott My Prayer; Byrd Ne irascaris, Domine; Stainer God So Loved the World; Casals O vos omnes; Richter On the Nature of Daylight; Poulenc Lenten motets; Owain Park Canticles for a Passion (world premiere)",
   "note": "",
   "url": "https://www.continuoconnect.com/events/holy-week-with-tenebrae-london-march-2027"
+ },
+ {
+  "id": "2027-03-23-wigmore-hall-les-talens-lyriques-le-ons-de-t-n-bre",
+  "date": "2027-03-23",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Choral & carols",
+  "title": "Les Talens Lyriques: Leçons de Ténèbres",
+  "performers": "Les Talens Lyriques; Christophe Rousset (harpsichord, organ, director); Michèle Bréant (soprano); Marie Lys (soprano); Atsushi Sakaï (viola da gamba)",
+  "programme": "Charpentier: Seconde leçon du jeudi H103 and répons H117, H115, H126; Couperin: Leçons de Ténèbres pour le Mercredi Saint",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703231930"
  },
  {
   "id": "2027-03-24-wigmore-daniel-barenboim-boulez-ensemble",
@@ -4718,20 +4704,6 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703241300"
  },
  {
-  "id": "2027-03-24-wigmore-solomon-s-knot-zelenka",
-  "date": "2027-03-24",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Wigmore Hall",
-  "category": "Choral & carols",
-  "title": "Solomon's Knot: Zelenka",
-  "performers": "Solomon's Knot",
-  "programme": "Zelenka: Miserere ZWV 57; Statio quadruplex pro processione Theophorica ZWV 158; Hipocondrie à 7 ZWV 187; Miserere ZWV 56",
-  "note": "",
-  "url": "https://www.wigmore-hall.org.uk/whats-on/202703241930"
- },
- {
   "id": "2027-03-24-royal-mitsuko-uchida-plays-beethoven",
   "date": "2027-03-24",
   "end_date": null,
@@ -4744,6 +4716,20 @@
   "programme": "",
   "note": "",
   "url": "https://lpo.org.uk/event/mitsuko-uchida-plays-beethoven/"
+ },
+ {
+  "id": "2027-03-24-wigmore-solomon-s-knot-zelenka",
+  "date": "2027-03-24",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Choral & carols",
+  "title": "Solomon's Knot: Zelenka",
+  "performers": "Solomon's Knot",
+  "programme": "Zelenka: Miserere ZWV 57; Statio quadruplex pro processione Theophorica ZWV 158; Hipocondrie à 7 ZWV 187; Miserere ZWV 56",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703241930"
  },
  {
   "id": "2027-03-25-burgh-house-consone-quartet-late-quartets",
@@ -4760,20 +4746,6 @@
   "url": "https://www.continuoconnect.com/events/consone-quartet-late-quartets-burgh-house-london-2027"
  },
  {
-  "id": "2027-03-25-wigmore-louis-lortie-piano-recital",
-  "date": "2027-03-25",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Wigmore Hall",
-  "category": "Chamber & recitals",
-  "title": "Louis Lortie piano recital",
-  "performers": "Louis Lortie (piano)",
-  "programme": "Skryabin: 24 Preludes Op. 11; Piano Sonata No. 5; Le Poème de l'extase (transcr. Pavchinsky)",
-  "note": "",
-  "url": "https://www.wigmore-hall.org.uk/whats-on/202703251930"
- },
- {
   "id": "2027-03-25-royal-dvo-k-cello-concerto-with-sol-gabe",
   "date": "2027-03-25",
   "end_date": null,
@@ -4786,6 +4758,20 @@
   "programme": "Dvořák: Cello Concerto",
   "note": "",
   "url": "https://philharmonia.co.uk/whats-on/dvorak-cello-concerto-with-sol-gabetta/"
+ },
+ {
+  "id": "2027-03-25-wigmore-louis-lortie-piano-recital",
+  "date": "2027-03-25",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Louis Lortie piano recital",
+  "performers": "Louis Lortie (piano)",
+  "programme": "Skryabin: 24 Preludes Op. 11; Piano Sonata No. 5; Le Poème de l'extase (transcr. Pavchinsky)",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703251930"
  },
  {
   "id": "2027-03-26-rfh-bach-choir-st-matthew-passion",
@@ -4830,20 +4816,6 @@
   "url": "https://www.continuoconnect.com/events/london-handel-orchestra-bach-st-matthew-passion-london-handel-festival-2027"
  },
  {
-  "id": "2027-03-26-wigmore-fretwork-theile-st-matthew-passion",
-  "date": "2027-03-26",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Wigmore Hall",
-  "category": "Choral & carols",
-  "title": "Fretwork: Johann Theile St Matthew Passion",
-  "performers": "Fretwork; Richard Boothby (director); Jan Kobow (Evangelist); Jimmy Holliday (Jesus); Lucy Cox (soprano); Eleanor Minnie (soprano); Elisabeth Paul (alto); Simon Wall (tenor); Tom Herring (bass); Silas Wollston (organ)",
-  "programme": "Johann Theile St Matthew Passion",
-  "note": "Early Music at Wigmore Hall",
-  "url": "https://www.continuoconnect.com/events/johann-theile-st-matthew-passion-26-march-2027"
- },
- {
   "id": "2027-03-26-st-martin-in-the-fields-asmf-bach-st-john-passion",
   "date": "2027-03-26",
   "end_date": null,
@@ -4856,6 +4828,20 @@
   "programme": "Bach St John Passion",
   "note": "Good Friday",
   "url": "https://www.stmartin-in-the-fields.org/whats-on/bach-st-john-passion-by-candlelight/"
+ },
+ {
+  "id": "2027-03-26-wigmore-fretwork-theile-st-matthew-passion",
+  "date": "2027-03-26",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Choral & carols",
+  "title": "Fretwork: Johann Theile St Matthew Passion",
+  "performers": "Fretwork; Richard Boothby (director); Jan Kobow (Evangelist); Jimmy Holliday (Jesus); Lucy Cox (soprano); Eleanor Minnie (soprano); Elisabeth Paul (alto); Simon Wall (tenor); Tom Herring (bass); Silas Wollston (organ)",
+  "programme": "Johann Theile St Matthew Passion",
+  "note": "Early Music at Wigmore Hall",
+  "url": "https://www.continuoconnect.com/events/johann-theile-st-matthew-passion-26-march-2027"
  },
  {
   "id": "2027-03-27-wigmore-english-concert-bach-st-matthew-passion",
@@ -4884,5 +4870,33 @@
   "programme": "Hasse: Sinfonia in G minor Op.5 No.6, Salve Regina in G, Gentes Barbarae, Alta nubes illustrata; Pergolesi: Sinfonia in G minor, Stabat Mater",
   "note": "",
   "url": "https://www.continuoconnect.com/events/pergolesi-stabat-mater-ensemble-l'encyclop%C3%A9die-london-march-2027"
+ },
+ {
+  "id": "2027-03-28-wigmore-stile-antico-sorrow-turned-to-joy",
+  "date": "2027-03-28",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Wigmore Hall",
+  "category": "Choral & carols",
+  "title": "Stile Antico: Sorrow turned to joy",
+  "performers": "Stile Antico",
+  "programme": "Sulpitia Cesis: Stabat Mater; Rogier: Caligaverunt oculi mei; Monteverdi: Stabat Virgo Maria; Palestrina: Stabat mater; Rusca: Adoramus te, Christe; Taverner: Dum transisset sabbatum; Guerrero: Maria Magdalene; Philips: Regina caeli laetare; Crecquillon: Congratulamini mihi",
+  "note": "Sunday morning concert",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703281130"
+ },
+ {
+  "id": "2027-03-28-conway-hall-sunday-concerts-fidelio-trio",
+  "date": "2027-03-28",
+  "end_date": null,
+  "kind": "concert",
+  "time": "18:30",
+  "venue": "Conway Hall",
+  "category": "Chamber & recitals",
+  "title": "Sunday Concerts: Fidelio Trio",
+  "performers": "Fidelio Trio; Darragh Morgan (violin); Tim Gill (cello); Mary Dullea (piano)",
+  "programme": "Takemitsu: Between Tides; Smetana: Piano Trio in G minor Op 15; Schubert: Piano Trio in B flat D898",
+  "note": "",
+  "url": "https://www.conwayhall.org.uk/whats-on/event/fidelio-trio-2/"
  }
 ]
