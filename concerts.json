@@ -14,34 +14,6 @@
   "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar"
  },
  {
-  "id": "2026-12-28-st-lunchtime-recital-alexander-tristan-h",
-  "date": "2026-12-28",
-  "end_date": null,
-  "kind": "concert",
-  "time": "13:10",
-  "venue": "St James's Piccadilly",
-  "category": "Chamber & recitals",
-  "title": "Lunchtime recital: Alexander Tristan Hermanto & Teresa Nonnato",
-  "performers": "Alexander Tristan Hermanto (piano); Teresa Nonnato (cello)",
-  "programme": "",
-  "note": "Free",
-  "url": "https://www.sjp.org.uk/whats-on/alexander-tristan-hermanto-piano-teresa-nonnato-cello/"
- },
- {
-  "id": "2026-12-28-wigmore-ed-lyon-iain-farrington",
-  "date": "2026-12-28",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Wigmore Hall",
-  "category": "Chamber & recitals",
-  "title": "Ed Lyon & Iain Farrington",
-  "performers": "Ed Lyon (tenor); Iain Farrington (piano)",
-  "programme": "",
-  "note": "",
-  "url": "https://www.wigmore-hall.org.uk/whats-on/202612281930"
- },
- {
   "id": "2026-12-29-barbican-beethoven-s-ninth",
   "date": "2026-12-29",
   "end_date": null,
