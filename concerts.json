@@ -14,34 +14,6 @@
   "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar"
  },
  {
-  "id": "2026-12-29-barbican-beethoven-s-ninth",
-  "date": "2026-12-29",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Barbican Hall",
-  "category": "Orchestral",
-  "title": "Beethoven's Ninth",
-  "performers": "Philharmonia Orchestra; Christopher Warren-Green; Martin James Bartlett (piano); Coro Spezzato; Goldsmiths Choral Union; Highgate Choral Society",
-  "programme": "Beethoven Symphony No.9",
-  "note": "",
-  "url": "https://philharmonia.co.uk/whats-on/beethovens-ninth-barbican/"
- },
- {
-  "id": "2026-12-29-wigmore-jonathan-leibovitz-eylam-keshet",
-  "date": "2026-12-29",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Wigmore Hall",
-  "category": "Chamber & recitals",
-  "title": "Jonathan Leibovitz & Eylam Keshet",
-  "performers": "Jonathan Leibovitz (clarinet); Eylam Keshet (piano)",
-  "programme": "",
-  "note": "",
-  "url": "https://www.wigmore-hall.org.uk/whats-on/202612291930"
- },
- {
   "id": "2026-12-30-st-lunchtime-recital-lucas-saraiva-cunha",
   "date": "2026-12-30",
   "end_date": null,
@@ -4410,6 +4382,20 @@
   "url": "https://www.wigmore-hall.org.uk/booking/61603"
  },
  {
+  "id": "2027-03-18-lse-lse-lunchtime-concert-khanh-nhi-luong",
+  "date": "2027-03-18",
+  "end_date": null,
+  "kind": "concert",
+  "time": "",
+  "venue": "LSE (Shaw Library)",
+  "category": "Chamber & recitals",
+  "title": "LSE lunchtime concert: Khanh Nhi Luong",
+  "performers": "Khanh Nhi Luong (piano)",
+  "programme": "Piano recital",
+  "note": "From LSE 2027 lunchtime programme page; time not stated there",
+  "url": "https://www.lse.ac.uk/events/khanh-nhi-luong-piano"
+ },
+ {
   "id": "2027-03-19-hackney-english-touring-opera-orpheus-eurydice",
   "date": "2027-03-19",
   "end_date": null,
@@ -4744,6 +4730,20 @@
   "programme": "Skryabin: 24 Preludes Op. 11; Piano Sonata No. 5; Le Poème de l'extase (transcr. Pavchinsky)",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703251930"
+ },
+ {
+  "id": "2027-03-25-lse-lse-lunchtime-concert-astatine-piano-trio",
+  "date": "2027-03-25",
+  "end_date": null,
+  "kind": "concert",
+  "time": "",
+  "venue": "LSE (Shaw Library)",
+  "category": "Chamber & recitals",
+  "title": "LSE lunchtime concert: Astatine Piano Trio",
+  "performers": "Astatine Piano Trio",
+  "programme": "Piano trio",
+  "note": "From LSE 2027 lunchtime programme page; time not stated there",
+  "url": "https://www.lse.ac.uk/events/astatine-piano-trio"
  },
  {
   "id": "2027-03-26-rfh-bach-choir-st-matthew-passion",
