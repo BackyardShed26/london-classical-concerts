@@ -14,48 +14,6 @@
   "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar"
  },
  {
-  "id": "2026-12-30-st-lunchtime-recital-lucas-saraiva-cunha",
-  "date": "2026-12-30",
-  "end_date": null,
-  "kind": "concert",
-  "time": "13:10",
-  "venue": "St James's Piccadilly",
-  "category": "Chamber & recitals",
-  "title": "Lunchtime recital: Lucas Saraiva Cunha (piano)",
-  "performers": "Lucas Saraiva Cunha (piano)",
-  "programme": "",
-  "note": "Free; Musical Odyssey Talent Unlimited Prize Winner",
-  "url": "https://www.sjp.org.uk/whats-on/musical-odyssey-talent-unlimited-prize-winner-lucas-saraiva-cunha-piano/"
- },
- {
-  "id": "2026-12-30-barbican-rachmaninov-s-piano-concerto-no",
-  "date": "2026-12-30",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Barbican Hall",
-  "category": "Orchestral",
-  "title": "Rachmaninov's Piano Concerto No.2",
-  "performers": "Philharmonia Orchestra; Toby Purser; Sam Armstrong (piano)",
-  "programme": "Rachmaninov Piano Concerto No.2",
-  "note": "",
-  "url": "https://philharmonia.co.uk/whats-on/rachmaninovs-piano-concerto-no-2/"
- },
- {
-  "id": "2026-12-30-wigmore-pavel-kolesnikov-piano-recital",
-  "date": "2026-12-30",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:30",
-  "venue": "Wigmore Hall",
-  "category": "Chamber & recitals",
-  "title": "Pavel Kolesnikov piano recital",
-  "performers": "Pavel Kolesnikov (piano)",
-  "programme": "",
-  "note": "",
-  "url": "https://www.wigmore-hall.org.uk/whats-on/202612301930"
- },
- {
   "id": "2026-12-31-wigmore-voces8-new-year-s-eve",
   "date": "2026-12-31",
   "end_date": null,
@@ -4690,6 +4648,20 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703241930"
  },
  {
+  "id": "2027-03-25-royal-festival-hall-philharmonia-chamber-players-two-octets",
+  "date": "2027-03-25",
+  "end_date": null,
+  "kind": "concert",
+  "time": "18:00",
+  "venue": "Royal Festival Hall",
+  "category": "Chamber & recitals",
+  "title": "Philharmonia Chamber Players: Two Octets",
+  "performers": "Philharmonia Chamber Players; Philharmonia Orchestra; Fabrizio Falasca, Eunsley Park, Joonas Pekonen, Rebecca Chan (violins); Scott Dickinson, Sylvain Séailles (violas); Ella Rundle, Richard Birchall (cellos)",
+  "programme": "Shostakovich: Two Pieces for String Octet, Op.11; Mendelssohn: String Octet, Op.20",
+  "note": "Free (ticketed), 45 minutes; before the 7.30pm Dvořák Cello Concerto concert",
+  "url": "https://philharmonia.co.uk/whats-on/two-octets/"
+ },
+ {
   "id": "2027-03-25-burgh-house-consone-quartet-late-quartets",
   "date": "2027-03-25",
   "end_date": null,
@@ -4758,6 +4730,20 @@
   "programme": "Bach St Matthew Passion (sung in English)",
   "note": "Good Friday",
   "url": "https://www.southbankcentre.co.uk/whats-on/the-bach-choir-st-matthew-passion/"
+ },
+ {
+  "id": "2027-03-26-smith-polyphony-oae-st-john-passion",
+  "date": "2027-03-26",
+  "end_date": null,
+  "kind": "concert",
+  "time": "14:30",
+  "venue": "Smith Square Hall",
+  "category": "Choral & carols",
+  "title": "Polyphony & OAE: Bach St John Passion",
+  "performers": "Polyphony; Orchestra of the Age of Enlightenment; Stephen Layton (conductor); Ruairi Bowen (Evangelist); Neal Davies (Christus); Hilary Cronin (soprano); Katie Bray (mezzo-soprano); Gwilym Bowen (tenor); James Atkinson (bass)",
+  "programme": "Bach: St John Passion",
+  "note": "Good Friday",
+  "url": "https://www.polyphony.co.uk/post/st-john-passion-at-smith-square-hall-26-march-2027"
  },
  {
   "id": "2027-03-26-barbican-aam-handel-brockes-passion",
@@ -4830,6 +4816,20 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703271500"
  },
  {
+  "id": "2027-03-27-cadogan-taiwan-philharmonic-1",
+  "date": "2027-03-27",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Cadogan Hall",
+  "category": "Orchestral",
+  "title": "Taiwan Philharmonic: Also sprach Zarathustra & The Planets",
+  "performers": "Taiwan Philharmonic; Jun Märkl (conductor)",
+  "programme": "Adams Short Ride in a Fast Machine; R. Strauss Also sprach Zarathustra; Holst The Planets (Mars, Jupiter); John Williams Star Wars Suite",
+  "note": "Zurich International Orchestra Series",
+  "url": "https://cadoganhall.com/whats-on/zios-2026-27-taiwan-philharmonic-1/"
+ },
+ {
   "id": "2027-03-27-st-martin-in-the-fields-encyclopedie-pergolesi-stabat-mater",
   "date": "2027-03-27",
   "end_date": null,
@@ -4870,5 +4870,19 @@
   "programme": "Takemitsu: Between Tides; Smetana: Piano Trio in G minor Op 15; Schubert: Piano Trio in B flat D898",
   "note": "",
   "url": "https://www.conwayhall.org.uk/whats-on/event/fidelio-trio-2/"
+ },
+ {
+  "id": "2027-03-30-cadogan-taiwan-philharmonic-2",
+  "date": "2027-03-30",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Cadogan Hall",
+  "category": "Orchestral",
+  "title": "Taiwan Philharmonic & Paul Huang: Bruch Violin Concerto",
+  "performers": "Taiwan Philharmonic; Jun Märkl (conductor); Paul Huang (violin)",
+  "programme": "Yuan-Chen Li Tao of Meinong; Bruch Violin Concerto No.1; Debussy Suite bergamasque; Prokofiev Romeo and Juliet Suites Nos.1 & 2 (excerpts)",
+  "note": "Zurich International Orchestra Series",
+  "url": "https://cadoganhall.com/whats-on/zios-2026-27-taiwan-philharmonic-2/"
  }
 ]
