@@ -14,20 +14,6 @@
   "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar"
  },
  {
-  "id": "2026-12-31-wigmore-voces8-new-year-s-eve",
-  "date": "2026-12-31",
-  "end_date": null,
-  "kind": "concert",
-  "time": "19:00",
-  "venue": "Wigmore Hall",
-  "category": "Choral & carols",
-  "title": "VOCES8 & Jonathan Dove: The Passing of the Year",
-  "performers": "VOCES8; Jonathan Dove",
-  "programme": "",
-  "note": "",
-  "url": "https://www.wigmore-hall.org.uk/whats-on/202612311900"
- },
- {
   "id": "2027-01-02-wigmore-hall-feldman-and-after-explore",
   "date": "2027-01-02",
   "end_date": null,
@@ -42,6 +28,76 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202701021100"
  },
  {
+  "id": "2027-01-02-wigmore-ha-gbsr-duo-taylor-maclennan",
+  "date": "2027-01-02",
+  "end_date": null,
+  "kind": "concert",
+  "time": "15:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "GBSR Duo & Taylor MacLennan",
+  "performers": "GBSR Duo; Taylor MacLennan (flutes)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701021500"
+ },
+ {
+  "id": "2027-01-02-wigmore-ha-feldman-and-after-explore-ense",
+  "date": "2027-01-02",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Feldman and After: Explore Ensemble (evening)",
+  "performers": "Explore Ensemble",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701021930"
+ },
+ {
+  "id": "2027-01-03-wigmore-ha-ignas-maknickas-piano-recital",
+  "date": "2027-01-03",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Ignas Maknickas piano recital",
+  "performers": "Ignas Maknickas (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701031130"
+ },
+ {
+  "id": "2027-01-03-wigmore-ha-juliet-fraser-newton-armstrong",
+  "date": "2027-01-03",
+  "end_date": null,
+  "kind": "concert",
+  "time": "15:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Juliet Fraser & Newton Armstrong",
+  "performers": "Juliet Fraser (soprano); Newton Armstrong (sound)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701031500"
+ },
+ {
+  "id": "2027-01-03-wigmore-ha-feldman-and-after-explore-ense",
+  "date": "2027-01-03",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Feldman and After: Explore Ensemble & Lotte Betts-Dean",
+  "performers": "Explore Ensemble; Lotte Betts-Dean (mezzo-soprano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701031930"
+ },
+ {
   "id": "2027-01-04-st-michaels-cornhill-organ-collyer",
   "date": "2027-01-04",
   "end_date": null,
@@ -54,6 +110,20 @@
   "programme": "Bach: Prelude & Fugue in E flat, BWV 552; In Dir ist Freude; Dupré: Cortège et Litanie, Nativité; Langlais: Pièce modale 1; Clara Schumann: Prelude in G minor; Demessieux: Te Deum",
   "note": "Free, retiring collection",
   "url": "https://www.st-michaels.org.uk/organ-recitals/"
+ },
+ {
+  "id": "2027-01-04-wigmore-ha-alec-frank-gemmill-daniel-grim",
+  "date": "2027-01-04",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Alec Frank-Gemmill & Daniel Grimwood",
+  "performers": "Alec Frank-Gemmill (horn); Daniel Grimwood (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701041300"
  },
  {
   "id": "2027-01-04-wigmore-benjamin-appl-james-baillieu",
@@ -82,6 +152,20 @@
   "programme": "",
   "note": "Free, retiring collection",
   "url": "https://www.stbrides.com/events/sungbin-cho-classical-guitar-2/"
+ },
+ {
+  "id": "2027-01-05-wigmore-ha-tenebrae",
+  "date": "2027-01-05",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Choral & carols",
+  "title": "Tenebrae",
+  "performers": "Tenebrae; Nigel Short (conductor)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701051930"
  },
  {
   "id": "2027-01-06-barbican-lso-half-six-fix-john-adams-at",
@@ -138,6 +222,20 @@
   "programme": "John Adams",
   "note": "",
   "url": "https://www.lso.co.uk/whats-on/john-adams-at-80-7-jan-27/"
+ },
+ {
+  "id": "2027-01-07-wigmore-ha-ilker-arcay-rek-ammiel-bushake",
+  "date": "2027-01-07",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Ilker Arcayürek & Ammiel Bushakevitz",
+  "performers": "Ilker Arcayürek (tenor); Ammiel Bushakevitz (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701071930"
  },
  {
   "id": "2027-01-08-lso-lso-free-friday-lunchtime-concert",
@@ -224,6 +322,34 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202701081930"
  },
  {
+  "id": "2027-01-09-wigmore-ha-tamara-stefanovich-piano-recit",
+  "date": "2027-01-09",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Tamara Stefanovich piano recital",
+  "performers": "Tamara Stefanovich (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701091930"
+ },
+ {
+  "id": "2027-01-10-wigmore-ha-caerus-ensemble",
+  "date": "2027-01-10",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "CAERUS Ensemble",
+  "performers": "CAERUS Ensemble",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701101130"
+ },
+ {
   "id": "2027-01-10-royal-mozart-requiem",
   "date": "2027-01-10",
   "end_date": null,
@@ -280,6 +406,48 @@
   "url": "https://www.lso.co.uk/whats-on/john-adams-at-80-10-jan-27/"
  },
  {
+  "id": "2027-01-10-wigmore-ha-peasmarsh-chamber-music-festiv",
+  "date": "2027-01-10",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Peasmarsh Chamber Music Festival at Wigmore Hall",
+  "performers": "Peasmarsh Chamber Music Festival",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701101930"
+ },
+ {
+  "id": "2027-01-11-wigmore-ha-bruno-philippe-tanguy-de-willi",
+  "date": "2027-01-11",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Bruno Philippe & Tanguy de Williencourt",
+  "performers": "Bruno Philippe (cello); Tanguy de Williencourt (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701111300"
+ },
+ {
+  "id": "2027-01-11-wigmore-ha-ll-r-williams-piano-recital",
+  "date": "2027-01-11",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Llŷr Williams piano recital",
+  "performers": "Llŷr Williams (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701111930"
+ },
+ {
   "id": "2027-01-12-st-lunchtime-recital-bone-voyage-trombone-quartet",
   "date": "2027-01-12",
   "end_date": null,
@@ -292,6 +460,34 @@
   "programme": "",
   "note": "Free lunchtime recital",
   "url": "https://www.stbrides.com/events/bone-voyage-trombone-quartet/"
+ },
+ {
+  "id": "2027-01-12-wigmore-ha-sol-gabetta-hana-chang-timothy",
+  "date": "2027-01-12",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Sol Gabetta, Hana Chang & Timothy Ridout",
+  "performers": "Sol Gabetta (cello); Hana Chang (violin); Timothy Ridout (viola)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701121930"
+ },
+ {
+  "id": "2027-01-13-wigmore-ha-yuxin-pu-piano-recital",
+  "date": "2027-01-13",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Yuxin Pu piano recital",
+  "performers": "Yuxin Pu (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701131300"
  },
  {
   "id": "2027-01-13-conway-hall-lunchtime-recital-pam-kijoran",
@@ -336,6 +532,20 @@
   "url": "https://leightonhouse.digitickets.co.uk/event-tickets/81776?catID=43345"
  },
  {
+  "id": "2027-01-13-wigmore-ha-wigmore-soloists",
+  "date": "2027-01-13",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Wigmore Soloists",
+  "performers": "Wigmore Soloists",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701131930"
+ },
+ {
   "id": "2027-01-14-wigmore-hall-armonico-consort-the-forgotten-scarlatti",
   "date": "2027-01-14",
   "end_date": null,
@@ -376,6 +586,20 @@
   "programme": "Handel: Belshazzar, HWV 61",
   "note": "",
   "url": "https://www.stmartin-in-the-fields.org/whats-on/dunedin-consort-handel-belshazzar/"
+ },
+ {
+  "id": "2027-01-14-wigmore-ha-julia-fischer-quartet",
+  "date": "2027-01-14",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Julia Fischer Quartet",
+  "performers": "Julia Fischer Quartet",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701141930"
  },
  {
   "id": "2027-01-14-lse-lse-lunchtime-concert-daniel-tong",
@@ -554,10 +778,38 @@
   "venue": "Wigmore Hall",
   "category": "Chamber & recitals",
   "title": "Nash Ensemble: Beethoven Re-Sounded",
-  "performers": "Nash Ensemble",
+  "performers": "Nash Ensemble; Roderick Williams (baritone)",
   "programme": "Beethoven",
   "note": "Also 5.30pm",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202701161930"
+ },
+ {
+  "id": "2027-01-16-st-james-s-rachmaninov-piano-concerto-no",
+  "date": "2027-01-16",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "St James's Piccadilly",
+  "category": "Orchestral",
+  "title": "Rachmaninov Piano Concerto No. 2",
+  "performers": "The Willow Orchestra; Bogdan Skrypka (conductor); Kerry Waller (piano)",
+  "programme": "Wagner: Tannhäuser Overture; Rachmaninov: Piano Concerto No. 2",
+  "note": "",
+  "url": "https://www.sjp.org.uk/whats-on/rachmaninov-piano-concerto-no-2/"
+ },
+ {
+  "id": "2027-01-17-wigmore-ha-vision-string-quartet-bryan-ch",
+  "date": "2027-01-17",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Vision String Quartet & Bryan Cheng",
+  "performers": "Vision String Quartet; Bryan Cheng (cello)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701171130"
  },
  {
   "id": "2027-01-17-kings-beethoven-by-heart-string-quartet-n",
@@ -616,6 +868,20 @@
   "url": "https://cadoganhall.com/whats-on/academy-of-st-martin-in-the-fields-and-joshua-bell-perform-dvorak-and-mendelssohn/"
  },
  {
+  "id": "2027-01-17-wigmore-ha-allan-clayton-brett-dean-james",
+  "date": "2027-01-17",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Allan Clayton, Brett Dean & James Baillieu",
+  "performers": "Allan Clayton (tenor); Brett Dean (viola); James Baillieu (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701171930"
+ },
+ {
   "id": "2027-01-18-st-michaels-cornhill-organ-hogan",
   "date": "2027-01-18",
   "end_date": null,
@@ -628,6 +894,20 @@
   "programme": "Ayres: Toccata; Saint-Saëns: Prelude & Fugue in B; Bach: Allein Gott, BWV 676; Cheryl Frances-Hoad: 2 Voluntaries; Willan: Introduction, Passacaglia & Fugue",
   "note": "Free, retiring collection",
   "url": "https://www.st-michaels.org.uk/organ-recitals/"
+ },
+ {
+  "id": "2027-01-18-wigmore-ha-matilda-lloyd-goldmund-quartet",
+  "date": "2027-01-18",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Matilda Lloyd & Goldmund Quartet",
+  "performers": "Matilda Lloyd (trumpet); Goldmund Quartet",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701181300"
  },
  {
   "id": "2027-01-18-wigmore-avi-avital",
@@ -686,6 +966,34 @@
   "url": "https://www.templemusic.org/concerts/the-soldier-s-tale"
  },
  {
+  "id": "2027-01-19-wigmore-ha-anna-lucia-richter-gerold-hube",
+  "date": "2027-01-19",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Anna Lucia Richter & Gerold Huber",
+  "performers": "Anna Lucia Richter (mezzo-soprano); Gerold Huber (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701191930"
+ },
+ {
+  "id": "2027-01-20-wigmore-ha-houses-by-the-lakes-a-holocaus",
+  "date": "2027-01-20",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Houses by the Lakes – A Holocaust Memorial Day Concert",
+  "performers": "",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701201300"
+ },
+ {
   "id": "2027-01-20-queen-lpo-with-martin-fr-st",
   "date": "2027-01-20",
   "end_date": null,
@@ -712,6 +1020,20 @@
   "programme": "Prokofiev Piano Concerto No.2; Beethoven Symphony No.5",
   "note": "",
   "url": "https://cadoganhall.com/whats-on/royal-philharmonic-orchestra-2026-27-vasily-petrenko-conducts-beethoven-5/"
+ },
+ {
+  "id": "2027-01-20-wigmore-ha-ariel-lanyi-piano-recital",
+  "date": "2027-01-20",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Ariel Lanyi piano recital",
+  "performers": "Ariel Lanyi (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701201930"
  },
  {
   "id": "2027-01-20-queen-elizabeth-hall-after-dark-martin",
@@ -775,12 +1097,12 @@
   "end_date": null,
   "kind": "concert",
   "time": "13:05",
-  "venue": "St Bartholomew the Great",
+  "venue": "St Giles Cripplegate",
   "category": "Chamber & recitals",
   "title": "Free lunchtime: Jeremy Chan",
   "performers": "Jeremy Chan (piano)",
   "programme": "Beethoven: Piano Sonata Op.54; Fanny Hensel: Capriccio H.349; Brahms: Klavierstücke Op.119; Barber: Piano Sonata Op.26",
-  "note": "Free; City Music Society",
+  "note": "Free; City Music Society; Moved from St Bartholomew the Great",
   "url": "https://citymusicsociety.org/concerts/2027-01-21"
  },
  {
@@ -798,6 +1120,20 @@
   "url": "https://www.barbican.org.uk/whats-on/2027/event/britten-sinfonia-macmillan-conducts-macmillan"
  },
  {
+  "id": "2027-01-21-wigmore-ha-doric-string-quartet-timothy-r",
+  "date": "2027-01-21",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Doric String Quartet & Timothy Ridout",
+  "performers": "Doric String Quartet; Timothy Ridout (viola)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701211930"
+ },
+ {
   "id": "2027-01-22-lso-kaleidoscope-chamber-collective",
   "date": "2027-01-22",
   "end_date": null,
@@ -810,6 +1146,20 @@
   "programme": "Héritte-Viardot; Dvořák",
   "note": "BBC Radio 3 lunchtime",
   "url": "https://www.lso.co.uk/whats-on/kaleidoscope-chamber-collective-22-jan-27/"
+ },
+ {
+  "id": "2027-01-22-wigmore-ha-the-astatine-trio",
+  "date": "2027-01-22",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "The Astatine Trio",
+  "performers": "The Astatine Trio",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701221300"
  },
  {
   "id": "2027-01-22-st-lunchtime-recital-olivia-en-shi-liu-piano",
@@ -840,6 +1190,34 @@
   "url": "https://www.barbican.org.uk/whats-on/2027/event/jasdeep-singh-degun-x-bbc-symphony-orchestra"
  },
  {
+  "id": "2027-01-22-kings-plac-phaedra-ensemble-ellis-island",
+  "date": "2027-01-22",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Kings Place",
+  "category": "Chamber & recitals",
+  "title": "Phaedra Ensemble: Ellis Island",
+  "performers": "Phaedra Ensemble",
+  "programme": "",
+  "note": "",
+  "url": "https://www.kingsplace.co.uk/whats-on/classical/phaedra-ensemble-ellis-island/"
+ },
+ {
+  "id": "2027-01-22-wigmore-ha-barbara-hannigan-bertrand-cham",
+  "date": "2027-01-22",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Barbara Hannigan & Bertrand Chamayou",
+  "performers": "Barbara Hannigan (soprano); Bertrand Chamayou (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701221930"
+ },
+ {
   "id": "2027-01-23-royal-good-sometimes-queen",
   "date": "2027-01-23",
   "end_date": "2027-01-29",
@@ -852,6 +1230,20 @@
   "programme": "Brett Dean: two dramatic song cycles (libretto Matthew Jocelyn)",
   "note": "Linbury Theatre; dir. Ola Ince",
   "url": "https://www.rbo.org.uk/production/good-sometimes-queen-ola-ince"
+ },
+ {
+  "id": "2027-01-23-wigmore-ha-osimun-quartet",
+  "date": "2027-01-23",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Osimun Quartet",
+  "performers": "Osimun Quartet",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701231300"
  },
  {
   "id": "2027-01-23-kings-place-aurora-orchestra-inside-beeth",
@@ -896,6 +1288,20 @@
   "url": "https://www.kingsplace.co.uk/whats-on/classical/aurora-orchestra-beethoven-septet/"
  },
  {
+  "id": "2027-01-23-wigmore-ha-belcea-quartet",
+  "date": "2027-01-23",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Belcea Quartet",
+  "performers": "Belcea Quartet",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701231930"
+ },
+ {
   "id": "2027-01-24-kings-bach-the-universe-and-everything-f",
   "date": "2027-01-24",
   "end_date": null,
@@ -908,6 +1314,34 @@
   "programme": "Bach: Cantata BWV 101; Dering: Ave virgo gloriosa",
   "note": "",
   "url": "https://www.kingsplace.co.uk/whats-on/classical/bach-the-universe-and-everything-first-light/"
+ },
+ {
+  "id": "2027-01-24-wigmore-ha-leonard-elschenbroich-alexei-g",
+  "date": "2027-01-24",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Leonard Elschenbroich & Alexei Grynyuk",
+  "performers": "Leonard Elschenbroich (cello); Alexei Grynyuk (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701241130"
+ },
+ {
+  "id": "2027-01-24-wigmore-ha-susato-trio",
+  "date": "2027-01-24",
+  "end_date": null,
+  "kind": "concert",
+  "time": "15:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Susato Trio",
+  "performers": "Susato Trio",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701241500"
  },
  {
   "id": "2027-01-24-the-ascension-church-plumstead-plumstead",
@@ -952,6 +1386,20 @@
   "url": "https://www.continuoconnect.com/events/trio-notturno-mozart-and-the-great-balloon-debate-stoke-newington-london-2027"
  },
  {
+  "id": "2027-01-24-wigmore-ha-zlatomir-fung-zitong-wang",
+  "date": "2027-01-24",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Zlatomir Fung & Zitong Wang",
+  "performers": "Zlatomir Fung (cello); Zitong Wang (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701241930"
+ },
+ {
   "id": "2027-01-24-st-london-chamber-music-society-rossetti",
   "date": "2027-01-24",
   "end_date": null,
@@ -966,6 +1414,20 @@
   "url": "https://www.londonchambermusic.org.uk/event-details-registration/rossetti-ensemble"
  },
  {
+  "id": "2027-01-25-wigmore-ha-sitkovetsky-trio",
+  "date": "2027-01-25",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Sitkovetsky Trio",
+  "performers": "Sitkovetsky Trio",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701251300"
+ },
+ {
   "id": "2027-01-25-cadogan-riot-at-the-theatre",
   "date": "2027-01-25",
   "end_date": null,
@@ -978,6 +1440,20 @@
   "programme": "Recreation of the 1913 Rite of Spring premiere programme",
   "note": "",
   "url": "https://cadoganhall.com/whats-on/odyssey-festival-orchestra-riot-at-the-theatre/"
+ },
+ {
+  "id": "2027-01-25-wigmore-ha-belcea-quartet",
+  "date": "2027-01-25",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Belcea Quartet",
+  "performers": "Belcea Quartet",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701251930"
  },
  {
   "id": "2027-01-26-st-bride-s-fleet-street-lunchtime-recital",
@@ -1022,6 +1498,20 @@
   "url": "https://www.templemusic.org/concerts/reflections-of-bohemia-trio-bohemo"
  },
  {
+  "id": "2027-01-26-wigmore-ha-pieter-wispelwey-piers-lane",
+  "date": "2027-01-26",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Pieter Wispelwey & Piers Lane",
+  "performers": "Pieter Wispelwey (cello); Piers Lane (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701261930"
+ },
+ {
   "id": "2027-01-27-st-piano-explored-with-howard-shelley-mozart",
   "date": "2027-01-27",
   "end_date": null,
@@ -1034,6 +1524,20 @@
   "programme": "Mozart: Piano Concerto No.25 in C, K.503",
   "note": "One-hour concert with talk",
   "url": "https://www.londonmozartplayers.com/event/piano-explored-with-howard-shelley-mozart/"
+ },
+ {
+  "id": "2027-01-27-wigmore-ha-mark-steinberg-jonathan-biss",
+  "date": "2027-01-27",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Mark Steinberg & Jonathan Biss",
+  "performers": "Mark Steinberg (violin); Jonathan Biss (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701271300"
  },
  {
   "id": "2027-01-27-1901-karin-fernandes-piano",
@@ -1058,7 +1562,7 @@
   "venue": "Cadogan Hall",
   "category": "Opera",
   "title": "The Mozartists: The Truth about Love",
-  "performers": "The Mozartists; Ian Page (conductor); Ava Dodd (soprano); Bella Marslen (soprano); Ellen Pearson (mezzo-soprano); Hugo Brady (tenor); Sam Hird (baritone)",
+  "performers": "The Mozartists; Ian Page (conductor); Ava Dodd (soprano); Bella Marslen (soprano); Ellen Pearson (mezzo-soprano); Hugo Brady (tenor); Sam Hird (baritone); Alex Jennings (reader)",
   "programme": "Arias and ensembles from Mozart's operas",
   "note": "",
   "url": "https://cadoganhall.com/whats-on/the-mozartists-the-truth-about-love/"
@@ -1078,17 +1582,31 @@
   "url": "https://lpo.org.uk/event/hilary-hahn-plays-mozart/"
  },
  {
+  "id": "2027-01-27-wigmore-ha-mark-steinberg-jonathan-biss-2",
+  "date": "2027-01-27",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Mark Steinberg & Jonathan Biss",
+  "performers": "Mark Steinberg (violin); Jonathan Biss (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701271930"
+ },
+ {
   "id": "2027-01-28-st-free-lunchtime-quartet-pneumatik",
   "date": "2027-01-28",
   "end_date": null,
   "kind": "concert",
   "time": "13:05",
-  "venue": "St Bartholomew the Great",
+  "venue": "St Giles Cripplegate",
   "category": "Chamber & recitals",
   "title": "Free lunchtime: Quartet Pneumatik",
   "performers": "Quartet Pneumatik",
   "programme": "",
-  "note": "Free; City Music Society",
+  "note": "Free; City Music Society; Moved from St Bartholomew the Great",
   "url": "https://citymusicsociety.org/concerts/2027-01-28"
  },
  {
@@ -1218,6 +1736,34 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202701291930"
  },
  {
+  "id": "2027-01-30-wigmore-ha-hebrides-ensemble-scottish-mus",
+  "date": "2027-01-30",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Hebrides Ensemble: Scottish music day (1/3)",
+  "performers": "Hebrides Ensemble",
+  "programme": "",
+  "note": "Day of Scottish contemporary music (Grime, MacRae, Musgrave, Weir)",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701301130"
+ },
+ {
+  "id": "2027-01-30-wigmore-ha-hebrides-ensemble-scottish-mus-2",
+  "date": "2027-01-30",
+  "end_date": null,
+  "kind": "concert",
+  "time": "15:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Hebrides Ensemble: Scottish music day (2/3)",
+  "performers": "Hebrides Ensemble; Ailish Tynan (soprano); Marcus Farnsworth (baritone)",
+  "programme": "",
+  "note": "Day of Scottish contemporary music (Grime, MacRae, Musgrave, Weir)",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701301500"
+ },
+ {
   "id": "2027-01-30-royal-philip-glass-at-90-music-in-12-parts",
   "date": "2027-01-30",
   "end_date": null,
@@ -1246,6 +1792,20 @@
   "url": "https://www.kingsplace.co.uk/whats-on/classical/the-tallis-scholars/"
  },
  {
+  "id": "2027-01-30-wigmore-ha-hebrides-ensemble-scottish-mus-3",
+  "date": "2027-01-30",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Hebrides Ensemble: Scottish music day (3/3)",
+  "performers": "Hebrides Ensemble; Joshua Ellicott (tenor)",
+  "programme": "",
+  "note": "Day of Scottish contemporary music (Grime, MacRae, Musgrave, Weir)",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701301930"
+ },
+ {
   "id": "2027-01-31-queen-philip-glass-at-90-brooklyn-rider",
   "date": "2027-01-31",
   "end_date": null,
@@ -1260,6 +1820,20 @@
   "url": "https://www.southbankcentre.co.uk/whats-on/philip-glass-at-90-brooklyn-rider-quartets/"
  },
  {
+  "id": "2027-01-31-wigmore-ha-eldbj-rg-hemsing-mishka-rushdi",
+  "date": "2027-01-31",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Eldbjørg Hemsing & Mishka Rushdie Momen",
+  "performers": "Eldbjørg Hemsing (violin); Mishka Rushdie Momen (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202701311130"
+ },
+ {
   "id": "2027-01-31-purcell-philip-glass-at-90-mancheste",
   "date": "2027-01-31",
   "end_date": null,
@@ -1272,6 +1846,20 @@
   "programme": "Trad. Kyrie eleison arr. Gleave; Glass String Quartet No.1 (Part 1); Edmund Finnis String Quartet No.3 'Devotions'; Rylan Gleave new work (London premiere); Glass String Quartet No.5",
   "note": "Part of Philip Glass at 90 weekend",
   "url": "https://www.southbankcentre.co.uk/whats-on/philip-glass-at-90-manchester-collective/"
+ },
+ {
+  "id": "2027-01-31-kings-plac-guitar-in-london-stefan-grasse",
+  "date": "2027-01-31",
+  "end_date": null,
+  "kind": "concert",
+  "time": "15:00",
+  "venue": "Kings Place",
+  "category": "Chamber & recitals",
+  "title": "Guitar in London: Stefan Grasse and The Fika Duo",
+  "performers": "Stefan Grasse (guitar); The Fika Duo",
+  "programme": "",
+  "note": "",
+  "url": "https://www.kingsplace.co.uk/whats-on/classical/guitar-in-london-2/"
  },
  {
   "id": "2027-01-31-royal-philip-glass-symphony-no-15-lincol",
@@ -1344,6 +1932,20 @@
   "url": "https://www.lso.co.uk/whats-on/symphonic-cinema-31-jan-27-7-45pm/"
  },
  {
+  "id": "2027-02-01-wigmore-ha-c-dric-tiberghien-piano-recita",
+  "date": "2027-02-01",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Cédric Tiberghien piano recital",
+  "performers": "Cédric Tiberghien (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702011300"
+ },
+ {
   "id": "2027-02-01-blackheath-lunchtime-st-james-s-chamber",
   "date": "2027-02-01",
   "end_date": null,
@@ -1400,6 +2002,20 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202702011930"
  },
  {
+  "id": "2027-02-02-wigmore-ha-kasparas-miku-is-piano-recital",
+  "date": "2027-02-02",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Kasparas Mikužis piano recital",
+  "performers": "Kasparas Mikužis (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702021300"
+ },
+ {
   "id": "2027-02-02-cadogan-voces8-let-s-fly-away",
   "date": "2027-02-02",
   "end_date": null,
@@ -1414,6 +2030,20 @@
   "url": "https://cadoganhall.com/whats-on/choral-at-cadogan-2026-27-voces8-lets-fly-away/"
  },
  {
+  "id": "2027-02-02-wigmore-ha-alexander-gadjiev-andrea-miazz",
+  "date": "2027-02-02",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Alexander Gadjiev & Andrea Miazzon",
+  "performers": "Alexander Gadjiev (piano); Andrea Miazzon (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702021930"
+ },
+ {
   "id": "2027-02-03-london-la-traviata",
   "date": "2027-02-03",
   "end_date": "2027-03-13",
@@ -1426,6 +2056,20 @@
   "programme": "Verdi, dir. Peter Konwitschny",
   "note": "Run",
   "url": "https://www.eno.org/events/la-traviata/"
+ },
+ {
+  "id": "2027-02-03-wigmore-ha-wigmore-soloists",
+  "date": "2027-02-03",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Wigmore Soloists",
+  "performers": "Wigmore Soloists",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702031300"
  },
  {
   "id": "2027-02-03-st-asmf-rush-hour-mozart-s-haffner",
@@ -1456,6 +2100,20 @@
   "url": "https://www.barbican.org.uk/whats-on/2027/event/philip-glass-dances"
  },
  {
+  "id": "2027-02-03-wigmore-ha-gautier-capu-on-frank-braley",
+  "date": "2027-02-03",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Gautier Capuçon & Frank Braley",
+  "performers": "Gautier Capuçon (cello); Frank Braley (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702031930"
+ },
+ {
   "id": "2027-02-04-lso-mahan-esfahani-tamsin-waley-cohen",
   "date": "2027-02-04",
   "end_date": null,
@@ -1482,6 +2140,20 @@
   "programme": "",
   "note": "Free with museum admission",
   "url": "https://philharmonia.co.uk/whats-on/foundling-museum-fellow-lunchtime-recital-14/"
+ },
+ {
+  "id": "2027-02-04-wigmore-ha-alena-baeva-joseph-havlat",
+  "date": "2027-02-04",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Alena Baeva & Joseph Havlat",
+  "performers": "Alena Baeva (violin); Joseph Havlat (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702041300"
  },
  {
   "id": "2027-02-04-st-free-lunchtime-piano-duet",
@@ -1512,6 +2184,20 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202702041930"
  },
  {
+  "id": "2027-02-04-kings-plac-symphonic-piano-the-rite-of-sp",
+  "date": "2027-02-04",
+  "end_date": null,
+  "kind": "concert",
+  "time": "20:00",
+  "venue": "Kings Place",
+  "category": "Chamber & recitals",
+  "title": "Symphonic Piano: The Rite of Spring",
+  "performers": "Charles Owen (piano); Katya Apekisheva (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.kingsplace.co.uk/whats-on/classical/symphonic-piano-the-rite-of-spring/"
+ },
+ {
   "id": "2027-02-04-lse-lse-lunchtime-concert-tim-horton",
   "date": "2027-02-04",
   "end_date": null,
@@ -1524,6 +2210,20 @@
   "programme": "Piano recital",
   "note": "Free lunchtime concert",
   "url": "https://www.lse.ac.uk/events/tim-horton-piano-2027"
+ },
+ {
+  "id": "2027-02-05-wigmore-ha-african-concert-series",
+  "date": "2027-02-05",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "African Concert Series",
+  "performers": "",
+  "programme": "",
+  "note": "Part of two days celebrating African classical music (Rebeca Omordia's African Concert Series, per Wigmore season press release); performers not listed in calendar",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702051300"
  },
  {
   "id": "2027-02-05-the-stoke-newington-early-music-festival-mystery",
@@ -1568,6 +2268,20 @@
   "url": "https://www.southbankcentre.co.uk/whats-on/across-generations-birtwistles-silbury-air/"
  },
  {
+  "id": "2027-02-05-wigmore-ha-cyrille-dubois-tristan-ra-s",
+  "date": "2027-02-05",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Cyrille Dubois & Tristan Raës",
+  "performers": "Cyrille Dubois (tenor); Tristan Raës (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702051930"
+ },
+ {
   "id": "2027-02-05-the-stoke-newington-early-music-festival-more-spl",
   "date": "2027-02-05",
   "end_date": null,
@@ -1580,6 +2294,34 @@
   "programme": "Ludford: Missa Videte miraculum",
   "note": "Candlemas programme; £20",
   "url": "https://www.continuoconnect.com/events/bruegel-consort-more-spendid-than-the-sun-stoke-newington-london-2027"
+ },
+ {
+  "id": "2027-02-06-wigmore-ha-african-concert-series-morning",
+  "date": "2027-02-06",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "African Concert Series (morning)",
+  "performers": "",
+  "programme": "",
+  "note": "Part of two days celebrating African classical music (Rebeca Omordia's African Concert Series, per Wigmore season press release); performers not listed in calendar",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702061130"
+ },
+ {
+  "id": "2027-02-06-wigmore-ha-african-concert-series-afterno",
+  "date": "2027-02-06",
+  "end_date": null,
+  "kind": "concert",
+  "time": "15:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "African Concert Series (afternoon)",
+  "performers": "",
+  "programme": "",
+  "note": "Part of two days celebrating African classical music (Rebeca Omordia's African Concert Series, per Wigmore season press release); performers not listed in calendar",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702061500"
  },
  {
   "id": "2027-02-06-purcell-room-the-hermes-experiment-the",
@@ -1608,6 +2350,48 @@
   "programme": "Unsuk Chin subito con forza; Beethoven Piano Concerto No.1; Tchaikovsky Symphony No.6",
   "note": "Minsoo Sohn replaces Lukas Sternath, who has withdrawn",
   "url": "https://lpo.org.uk/event/beethoven-and-tchaikovsky/"
+ },
+ {
+  "id": "2027-02-06-wigmore-ha-african-concert-series-evening",
+  "date": "2027-02-06",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "African Concert Series (evening)",
+  "performers": "",
+  "programme": "",
+  "note": "Part of two days celebrating African classical music (Rebeca Omordia's African Concert Series, per Wigmore season press release); performers not listed in calendar",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702061930"
+ },
+ {
+  "id": "2027-02-06-kings-plac-ben-goldscheider-ligeti-leith",
+  "date": "2027-02-06",
+  "end_date": null,
+  "kind": "concert",
+  "time": "20:00",
+  "venue": "Kings Place",
+  "category": "Chamber & recitals",
+  "title": "Ben Goldscheider: Ligeti, Leith & Simpson",
+  "performers": "Ben Goldscheider (horn)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.kingsplace.co.uk/whats-on/classical/ben-goldscheider/"
+ },
+ {
+  "id": "2027-02-07-wigmore-ha-arcadia-quartet",
+  "date": "2027-02-07",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Arcadia Quartet",
+  "performers": "Arcadia Quartet",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702071130"
  },
  {
   "id": "2027-02-07-royal-elgar-symphony-no-1-with-alexander",
@@ -1652,6 +2436,20 @@
   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestraalain-altinoglu"
  },
  {
+  "id": "2027-02-07-wigmore-ha-pavel-haas-quartet",
+  "date": "2027-02-07",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Pavel Haas Quartet",
+  "performers": "Pavel Haas Quartet",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702071930"
+ },
+ {
   "id": "2027-02-08-wigmore-hall-i-fagiolini",
   "date": "2027-02-08",
   "end_date": null,
@@ -1664,6 +2462,20 @@
   "programme": "Weelkes, Monteverdi, Joanna Marsh, Daniel-Lesur and more",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202702081300"
+ },
+ {
+  "id": "2027-02-08-wigmore-ha-jean-efflam-bavouzet-caroline",
+  "date": "2027-02-08",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Jean-Efflam Bavouzet, Caroline Pether & Hannah Roberts",
+  "performers": "Jean-Efflam Bavouzet (piano); Caroline Pether (violin); Hannah Roberts (cello)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702081930"
  },
  {
   "id": "2027-02-09-handel-hendrix-house-handel-s-salon-julian-perkins-handel-s-",
@@ -1818,6 +2630,20 @@
   "programme": "Ives The Unanswered Question; R Strauss Also sprach Zarathustra; Saint-Saëns Symphony No.3",
   "note": "",
   "url": "https://lpo.org.uk/event/strauss-saint-saens/"
+ },
+ {
+  "id": "2027-02-10-wigmore-ha-sergey-khachatryan-alexandre-k",
+  "date": "2027-02-10",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Sergey Khachatryan & Alexandre Kantorow",
+  "performers": "Sergey Khachatryan (violin); Alexandre Kantorow (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702101930"
  },
  {
   "id": "2027-02-11-lso-mahan-esfahani-solo",
@@ -1995,7 +2821,7 @@
   "time": "19:30",
   "venue": "Barbican Hall",
   "category": "Orchestral",
-  "title": "Simon Trpčeski plays Shostakovich's Second Piano Concerto",
+  "title": "Christian Karlsen conducts Stravinsky & Shostakovich",
   "performers": "BBC Symphony Orchestra; Christian Karlsen; Simon Trpčeski (piano)",
   "programme": "Orpheus ballet music, Gluck to Missy Mazzoli; Shostakovich Piano Concerto No.2",
   "note": "",
@@ -2016,6 +2842,20 @@
   "url": "https://www.brittensinfonia.com/events/max-richters-vivaldi-recomposed-union-chapel"
  },
  {
+  "id": "2027-02-12-wigmore-ha-giorgi-gigashvili-piano-recita",
+  "date": "2027-02-12",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Giorgi Gigashvili piano recital",
+  "performers": "Giorgi Gigashvili (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702121930"
+ },
+ {
   "id": "2027-02-13-london-breaking-the-waves",
   "date": "2027-02-13",
   "end_date": "2027-02-25",
@@ -2028,6 +2868,20 @@
   "programme": "Mazzoli: Breaking the Waves",
   "note": "Five performances; dir. Tinuke Craig",
   "url": "https://www.eno.org/events/breaking-the-waves/"
+ },
+ {
+  "id": "2027-02-13-wigmore-ha-tohi-harada-guitar-recital",
+  "date": "2027-02-13",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Tohi Harada guitar recital",
+  "performers": "Tohi Harada (guitar)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702131300"
  },
  {
   "id": "2027-02-13-conway-constella-philharmonic",
@@ -2070,6 +2924,20 @@
   "programme": "Beethoven",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202702131930"
+ },
+ {
+  "id": "2027-02-13-kings-plac-re-sounding-india-keval-shah-p",
+  "date": "2027-02-13",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Kings Place",
+  "category": "Chamber & recitals",
+  "title": "(Re)Sounding India: Keval Shah performs Reena Esmail",
+  "performers": "Keval Shah (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.kingsplace.co.uk/whats-on/classical/resounding-india-keval-shah-performs-reena-esmail/"
  },
  {
   "id": "2027-02-14-wigmore-nash-ensemble-beethoven-and-coun",
@@ -2142,6 +3010,20 @@
   "url": "https://www.londonchambermusic.org.uk/event-details-registration/lucilla-rose-mariotti-violin-and-alessio-enea-piano"
  },
  {
+  "id": "2027-02-15-wigmore-ha-the-astatine-trio",
+  "date": "2027-02-15",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "The Astatine Trio",
+  "performers": "The Astatine Trio",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702151300"
+ },
+ {
   "id": "2027-02-15-wigmore-o-modernt-with-evelyn-glennie",
   "date": "2027-02-15",
   "end_date": null,
@@ -2154,6 +3036,20 @@
   "programme": "Pérotin, Josquin, Tabakova, Stravinsky Concerto in D, Reich Nagoya Marimbas, Schnelzer",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202702151930"
+ },
+ {
+  "id": "2027-02-16-wigmore-ha-henk-neven-imogen-cooper",
+  "date": "2027-02-16",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Henk Neven & Imogen Cooper",
+  "performers": "Henk Neven (baritone); Imogen Cooper (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702161300"
  },
  {
   "id": "2027-02-16-royal-festival-hall-mitsuko-uchida-haydn",
@@ -2492,6 +3388,34 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202702201930"
  },
  {
+  "id": "2027-02-20-kings-plac-volt-duo",
+  "date": "2027-02-20",
+  "end_date": null,
+  "kind": "concert",
+  "time": "20:00",
+  "venue": "Kings Place",
+  "category": "Chamber & recitals",
+  "title": "Volt Duo",
+  "performers": "Volt Duo; Gus McQuade; Gonçalo Maia Caetano",
+  "programme": "",
+  "note": "",
+  "url": "https://www.kingsplace.co.uk/whats-on/classical/volt-duo/"
+ },
+ {
+  "id": "2027-02-20-kings-plac-zubin-kanga-satanic-panic",
+  "date": "2027-02-20",
+  "end_date": null,
+  "kind": "concert",
+  "time": "20:00",
+  "venue": "Kings Place",
+  "category": "Chamber & recitals",
+  "title": "Zubin Kanga: Satanic Panic",
+  "performers": "Zubin Kanga (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.kingsplace.co.uk/whats-on/classical/zubin-kanga-satanic-panic/"
+ },
+ {
   "id": "2027-02-21-kings-bach-the-universe-and-everything-w",
   "date": "2027-02-21",
   "end_date": null,
@@ -2504,6 +3428,20 @@
   "programme": "Bach cantata",
   "note": "",
   "url": "https://www.kingsplace.co.uk/whats-on/classical/bach-the-universe-and-everything-we-will-explore/"
+ },
+ {
+  "id": "2027-02-21-wigmore-ha-fibonacci-quartet",
+  "date": "2027-02-21",
+  "end_date": null,
+  "kind": "concert",
+  "time": "11:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Fibonacci Quartet",
+  "performers": "Fibonacci Quartet",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702211130"
  },
  {
   "id": "2027-02-21-the-ascension-church-plumstead-plumstead",
@@ -2590,6 +3528,20 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202702211930"
  },
  {
+  "id": "2027-02-22-wigmore-ha-juilliard-string-quartet",
+  "date": "2027-02-22",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Juilliard String Quartet",
+  "performers": "Juilliard String Quartet",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702221300"
+ },
+ {
   "id": "2027-02-22-1901-the-moment-the-world-turns",
   "date": "2027-02-22",
   "end_date": null,
@@ -2660,6 +3612,20 @@
   "url": "https://www.londonmozartplayers.com/event/piano-explored-with-howard-shelley-chopin/"
  },
  {
+  "id": "2027-02-24-wigmore-ha-bridget-yee-piano-recital",
+  "date": "2027-02-24",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Bridget Yee piano recital",
+  "performers": "Bridget Yee (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702241300"
+ },
+ {
   "id": "2027-02-24-conway-hall-lunchtime-recital-madeleine-brown",
   "date": "2027-02-24",
   "end_date": null,
@@ -2714,6 +3680,20 @@
   "programme": "",
   "note": "Residency",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202702241930"
+ },
+ {
+  "id": "2027-02-25-wigmore-ha-patricia-kopatchinskaja-polina",
+  "date": "2027-02-25",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Patricia Kopatchinskaja & Polina Leschenko",
+  "performers": "Patricia Kopatchinskaja (violin); Polina Leschenko (piano)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202702251300"
  },
  {
   "id": "2027-02-25-st-free-lunchtime-rcm-wind-ensemble",
@@ -3662,7 +4642,7 @@
   "venue": "Handel Hendrix House",
   "category": "Chamber & recitals",
   "title": "Handel's Salon: Palisander — The Cryes of London",
-  "performers": "Palisander (recorder quartet)",
+  "performers": "Palisander (Miriam Monaghan, Lydia Gosnell, Tabea Debus, Caoimhe de Paor, recorders)",
   "programme": "Handel, Purcell, Dowland, Holst and others",
   "note": "",
   "url": "https://handelhendrix.org/events/handels-salon-with-palisander"
@@ -4214,6 +5194,20 @@
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703161930"
  },
  {
+  "id": "2027-03-16-milton-cou-the-voces8-foundation-choir-he",
+  "date": "2027-03-16",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Milton Court",
+  "category": "Choral & carols",
+  "title": "The VOCES8 Foundation Choir: Hear My Prayer",
+  "performers": "VOCES8 Foundation Choir; Barnaby Smith (director)",
+  "programme": "Victoria, Briggs, Rheinberger, Pärt, Bach Jesu meine Freude, Palestrina Stabat Mater, Sheppard, Purcell, Casals, Elgar, MacMillan Miserere",
+  "note": "",
+  "url": "https://www.barbican.org.uk/whats-on/2027/event/the-voces8-foundation-choir-hear-my-prayer"
+ },
+ {
   "id": "2027-03-17-barbican-lso-half-six-fix-shostakovich-8",
   "date": "2027-03-17",
   "end_date": null,
@@ -4340,6 +5334,20 @@
   "url": "https://www.wigmore-hall.org.uk/booking/61603"
  },
  {
+  "id": "2027-03-18-barbican-h-tabita-berglund-conducts-brahm",
+  "date": "2027-03-18",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Barbican Hall",
+  "category": "Orchestral",
+  "title": "Tabita Berglund conducts Brahms's First Piano Concerto",
+  "performers": "BBC Symphony Orchestra; Tabita Berglund (conductor); Martin Helmchen (piano)",
+  "programme": "Brahms: Piano Concerto No. 1; Grieg: Peer Gynt (selections)",
+  "note": "",
+  "url": "https://www.barbican.org.uk/whats-on/2027/event/tabita-berglund-conducts-brahmss-first-piano-concerto"
+ },
+ {
   "id": "2027-03-18-lse-lse-lunchtime-concert-khanh-nhi-luong",
   "date": "2027-03-18",
   "end_date": null,
@@ -4352,6 +5360,20 @@
   "programme": "Piano recital",
   "note": "From LSE 2027 lunchtime programme page; time not stated there",
   "url": "https://www.lse.ac.uk/events/khanh-nhi-luong-piano"
+ },
+ {
+  "id": "2027-03-19-milton-cou-isabelle-faust-solo-bach-marat",
+  "date": "2027-03-19",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:00",
+  "venue": "Milton Court",
+  "category": "Chamber & recitals",
+  "title": "Isabelle Faust: Solo Bach Marathon",
+  "performers": "Isabelle Faust (violin)",
+  "programme": "Bach Sonatas and Partitas for solo violin BWV 1001–1006",
+  "note": "",
+  "url": "https://www.barbican.org.uk/whats-on/2027/event/isabelle-faust-solo-bach-marathon"
  },
  {
   "id": "2027-03-19-hackney-english-touring-opera-orpheus-eurydice",
@@ -4380,6 +5402,20 @@
   "programme": "Prokofiev: Visions fugitives; Schumann: Carnaval; Musorgsky: Pictures from an Exhibition",
   "note": "",
   "url": "https://www.wigmore-hall.org.uk/whats-on/202703191930"
+ },
+ {
+  "id": "2027-03-19-kings-plac-chineke-voices-my-heart-be-bra",
+  "date": "2027-03-19",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Kings Place",
+  "category": "Choral & carols",
+  "title": "Chineke! Voices: My Heart Be Brave",
+  "performers": "Chineke! Voices; Chineke! Chamber Ensemble",
+  "programme": "",
+  "note": "",
+  "url": "https://www.kingsplace.co.uk/whats-on/classical/chineke-voices/"
  },
  {
   "id": "2027-03-20-wigmore-arditti-quartet-jake-arditti",
@@ -4506,6 +5542,20 @@
   "programme": "Bach: Sinfonia from BWV 42; Cantata BWV 151 Süsser Trost, mein Jesus kommt; Orchestral Suite No 2 in B minor, BWV 1067; Easter Oratorio, BWV 249",
   "note": "",
   "url": "https://www.continuoconnect.com/events/a-celebration-of-js-bach-wigmore-hall-21-march-2027"
+ },
+ {
+  "id": "2027-03-22-royal-oper-k-a-kabanov",
+  "date": "2027-03-22",
+  "end_date": "2027-04-10",
+  "kind": "run",
+  "time": "various",
+  "venue": "Royal Opera House",
+  "category": "Opera",
+  "title": "Káťa Kabanová",
+  "performers": "The Royal Opera; Jakub Hrůša (conductor); Richard Jones (director); Corinne Winters; Nicky Spence",
+  "programme": "Janáček",
+  "note": "Revival; runs to 10 April",
+  "url": "https://www.rbo.org.uk/production/kata-kabanova-richard-jones"
  },
  {
   "id": "2027-03-22-wigmore-hall-doric-string-quartet",
@@ -4760,6 +5810,20 @@
   "url": "https://www.barbican.org.uk/whats-on/2027/event/handel-brockes-passion"
  },
  {
+  "id": "2027-03-26-wigmore-fretwork-theile-st-matthew-passion",
+  "date": "2027-03-26",
+  "end_date": null,
+  "kind": "concert",
+  "time": "15:00",
+  "venue": "Wigmore Hall",
+  "category": "Choral & carols",
+  "title": "Fretwork: Johann Theile St Matthew Passion",
+  "performers": "Fretwork; Richard Boothby (director); Jan Kobow (Evangelist); Jimmy Holliday (Jesus); Lucy Cox (soprano); Eleanor Minnie (soprano); Elisabeth Paul (alto); Simon Wall (tenor); Tom Herring (bass); Silas Wollston (organ)",
+  "programme": "Johann Theile St Matthew Passion",
+  "note": "Early Music at Wigmore Hall",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703261500"
+ },
+ {
   "id": "2027-03-26-st-georges-hanover-square-lhf-bach-st-matthew-passion",
   "date": "2027-03-26",
   "end_date": null,
@@ -4788,18 +5852,32 @@
   "url": "https://www.stmartin-in-the-fields.org/whats-on/bach-st-john-passion-by-candlelight/"
  },
  {
-  "id": "2027-03-26-wigmore-fretwork-theile-st-matthew-passion",
+  "id": "2027-03-26-kings-plac-festival-voices-phaedra-ensemb",
   "date": "2027-03-26",
   "end_date": null,
   "kind": "concert",
   "time": "19:30",
-  "venue": "Wigmore Hall",
+  "venue": "Kings Place",
   "category": "Choral & carols",
-  "title": "Fretwork: Johann Theile St Matthew Passion",
-  "performers": "Fretwork; Richard Boothby (director); Jan Kobow (Evangelist); Jimmy Holliday (Jesus); Lucy Cox (soprano); Eleanor Minnie (soprano); Elisabeth Paul (alto); Simon Wall (tenor); Tom Herring (bass); Silas Wollston (organ)",
-  "programme": "Johann Theile St Matthew Passion",
-  "note": "Early Music at Wigmore Hall",
-  "url": "https://www.continuoconnect.com/events/johann-theile-st-matthew-passion-26-march-2027"
+  "title": "Festival Voices & Phaedra Ensemble: MacMillan Seven Last Words from the Cross",
+  "performers": "Festival Voices; Phaedra Ensemble",
+  "programme": "Byrd Ne irascaris Domine; Reich Know What Is Above You; Vivek Haria The Imperishable (world premiere); Mazzoli Vesper Sparrow; MacMillan Seven Last Words from the Cross",
+  "note": "",
+  "url": "https://www.kingsplace.co.uk/whats-on/classical/festival-voices-macmillan-seven-last-words-from-the-cross/"
+ },
+ {
+  "id": "2027-03-26-royal-albe-messiah-on-good-friday",
+  "date": "2027-03-26",
+  "end_date": null,
+  "kind": "concert",
+  "time": "",
+  "venue": "Royal Albert Hall",
+  "category": "Choral & carols",
+  "title": "Messiah on Good Friday",
+  "performers": "Royal Choral Society",
+  "programme": "Handel Messiah",
+  "note": "",
+  "url": "https://www.royalalberthall.com/tickets/events/2027/messiah-on-good-friday"
  },
  {
   "id": "2027-03-27-wigmore-english-concert-bach-st-matthew-passion",
@@ -4872,6 +5950,48 @@
   "url": "https://www.conwayhall.org.uk/whats-on/event/fidelio-trio-2/"
  },
  {
+  "id": "2027-03-29-wigmore-ha-nicolas-altstaedt-maxim-emelya",
+  "date": "2027-03-29",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Nicolas Altstaedt & Maxim Emelyanychev",
+  "performers": "Nicolas Altstaedt (cello); Maxim Emelyanychev (piano)",
+  "programme": "Beethoven Cello Sonata Op. 5 No. 1; Britten Cello Sonata Op. 65; Schumann Fantasiestücke Op. 73",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703291300"
+ },
+ {
+  "id": "2027-03-29-wigmore-ha-gihoon-kim-simon-lepper",
+  "date": "2027-03-29",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Gihoon Kim & Simon Lepper",
+  "performers": "Gihoon Kim (baritone); Simon Lepper (piano)",
+  "programme": "Rachmaninov songs; Ibert 4 Chansons de Don Quichotte; contemporary Korean kagok songs (Wonju Lee, Hyeyoung Cho)",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703291930"
+ },
+ {
+  "id": "2027-03-30-wigmore-ha-margaret-fingerhut-hommage-hay",
+  "date": "2027-03-30",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Margaret Fingerhut: Hommage à Haydn – a Parisian Snapshot",
+  "performers": "Margaret Fingerhut (piano)",
+  "programme": "Haydn Variations in F minor; Debussy, Dukas, Hahn, d'Indy, Ravel, Widor homages to Haydn and other pieces",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703301300"
+ },
+ {
   "id": "2027-03-30-cadogan-taiwan-philharmonic-2",
   "date": "2027-03-30",
   "end_date": null,
@@ -4884,5 +6004,75 @@
   "programme": "Yuan-Chen Li Tao of Meinong; Bruch Violin Concerto No.1; Debussy Suite bergamasque; Prokofiev Romeo and Juliet Suites Nos.1 & 2 (excerpts)",
   "note": "Zurich International Orchestra Series",
   "url": "https://cadoganhall.com/whats-on/zios-2026-27-taiwan-philharmonic-2/"
+ },
+ {
+  "id": "2027-03-31-st-paul-s-piano-explored-with-howard-she",
+  "date": "2027-03-31",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "St Paul's, Knightsbridge",
+  "category": "Orchestral",
+  "title": "Piano Explored with Howard Shelley: Beethoven",
+  "performers": "London Mozart Players; Howard Shelley (piano/conductor)",
+  "programme": "",
+  "note": "",
+  "url": "https://www.londonmozartplayers.com/event/piano-explored-with-howard-shelley-beethoven/"
+ },
+ {
+  "id": "2027-03-31-wigmore-ha-th-otime-langlois-de-swarte-ju",
+  "date": "2027-03-31",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Wigmore Hall",
+  "category": "Chamber & recitals",
+  "title": "Théotime Langlois de Swarte & Justin Taylor: A French Dynasty",
+  "performers": "Théotime Langlois de Swarte (violin); Justin Taylor (harpsichord)",
+  "programme": "Francoeur & Rebel, Anet, L. Francoeur, Rameau; Corelli Sonata Op. 5 No. 12 'La Follia'",
+  "note": "",
+  "url": "https://www.wigmore-hall.org.uk/whats-on/202703311930"
+ },
+ {
+  "id": "2027-04-01-foundling-philharmonia-fellow-lunchtime",
+  "date": "2027-04-01",
+  "end_date": null,
+  "kind": "concert",
+  "time": "13:00",
+  "venue": "Foundling Museum",
+  "category": "Chamber & recitals",
+  "title": "Philharmonia Fellow Lunchtime Recital",
+  "performers": "Tom Donkin (bassoon); Philharmonia Orchestra fellows",
+  "programme": "",
+  "note": "Free, no ticket required",
+  "url": "https://philharmonia.co.uk/whats-on/foundling-museum-fellow-lunchtime-recital-16/"
+ },
+ {
+  "id": "2027-04-01-cadogan-ha-the-sixteen-britten-sinfonia-m",
+  "date": "2027-04-01",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Cadogan Hall",
+  "category": "Choral & carols",
+  "title": "The Sixteen & Britten Sinfonia: MacMillan Stabat Mater",
+  "performers": "The Sixteen; Britten Sinfonia; Harry Christophers (conductor)",
+  "programme": "Palestrina Stabat Mater; Shostakovich Chamber Symphony Op. 110a; MacMillan Stabat Mater",
+  "note": "",
+  "url": "https://cadoganhall.com/whats-on/choral-at-cadogan-2026-27-the-sixteen-and-britten-sinfonia-james-macmillan-stabat-mater/"
+ },
+ {
+  "id": "2027-04-01-royal-fest-sibelius-lemmink-inen-with-san",
+  "date": "2027-04-01",
+  "end_date": null,
+  "kind": "concert",
+  "time": "19:30",
+  "venue": "Royal Festival Hall",
+  "category": "Orchestral",
+  "title": "Sibelius Lemminkäinen with Santtu-Matias Rouvali",
+  "performers": "Philharmonia Orchestra; Santtu-Matias Rouvali (conductor); Beatrice Rana (piano)",
+  "programme": "Sibelius: Lemminkäinen Suite",
+  "note": "",
+  "url": "https://philharmonia.co.uk/whats-on/sibelius-lemminkainen-with-santtu-matias-rouvali/"
  }
 ]
